@@ -35,7 +35,7 @@ your first game.
 | `games/root.html` | Root, 16 points, complete |
 | `games/sleeping-gods-distant-skies.html` | Sleeping Gods: Distant Skies, 14 points, complete |
 | `games/camel-up.html` | Camel Up (second edition), 13-step teacher's guide |
-| `games/castles-of-burgundy.html` | The Castles of Burgundy, 14 points, complete |
+| `games/castles-of-burgundy.html` | The Castles of Burgundy, 13-step teacher's guide |
 | `games/death-on-the-cards.html` | Agatha Christie's Death on the Cards, 14 points, complete |
 | `games/wyrmspan.html` | Wyrmspan, 14 points, complete |
 | `games/lost-ruins-of-arnak.html` | Lost Ruins of Arnak, 14 points, complete |
@@ -118,7 +118,7 @@ hands you two working production wheels to spin; `through-the-ages.html` fills a
 bank of population cubes as you read; `seasons.html` turns a season wheel in the
 rail; `taverns-of-tiefenthal.html` chalks up a bar tab; `root.html` tints each
 point with the faction it belongs to; `castles-of-burgundy.html` fills a honeycomb
-estate in the rail, one hex per point;
+estate in the rail, one hex per teaching step;
 `architects-of-the-west-kingdom.html` sends a worker out of the crew in the rail for every teaching step;
 `camel-up.html` races five camels down the rail, one die per teaching step, stacking as they go;
 `death-on-the-cards.html` burns one card off the draw pile per point until the murderer escapes;

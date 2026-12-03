@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Castles of Burgundy: Learn It Properly</title>
-<meta name="description" content="Learn what The Castles of Burgundy actually is: fourteen points on the hex estate, the two dice, and the bonus that shrinks while you dawdle.">
+<title>The Castles of Burgundy: Teach It Properly</title>
+<meta name="description" content="How to teach The Castles of Burgundy to a table that has never played: a thirteen-step script with setup, what to say, what to show, and how to coach the first phase.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Karla:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -137,6 +137,19 @@ table{border-collapse:collapse;width:100%;min-width:440px;font-size:16px}
 th,td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600}
 td.n{font-family:var(--mono);color:var(--gold-pale)}
+/* teach beats */
+.beat{margin:22px 0;max-width:62ch;padding:14px 20px 14px 18px;border-left:3px solid}
+.beat > b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.beat p{margin:0 0 10px}
+.beat p:last-child{margin:0}
+.beat ol{margin:0;padding-left:22px}
+.beat ol li{margin:0 0 8px}
+.say{border-color:var(--gold);background:rgba(201,162,39,.09)}
+.say > b{color:var(--gold-pale)}
+.setup{border-color:var(--dim);background:rgba(242,234,217,.05)}
+.setup > b{color:var(--vellum)}
+.do{font-family:var(--mono);font-size:.78em;color:var(--river);letter-spacing:.02em}
+td.cue{font-style:italic}
 footer{margin:64px 0 0;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
 a{color:var(--gold)}
 @media(max-width:620px){body{font-size:17px}#estate{max-width:190px;height:32px}}
@@ -149,8 +162,8 @@ a{color:var(--gold)}
 <div class="rail">
   <div class="rail-in">
     <span class="rail-lab">your estate</span>
-    <svg id="estate" viewBox="0 0 300 38" role="img" aria-label="Progress through the briefing" preserveAspectRatio="xMinYMid meet"></svg>
-    <span class="rail-count" id="count">1 / 14</span>
+    <svg id="estate" viewBox="0 0 300 38" role="img" aria-label="Progress through the teach" preserveAspectRatio="xMinYMid meet"></svg>
+    <span class="rail-count" id="count">1 / 13</span>
   </div>
 </div>
 
@@ -159,20 +172,39 @@ a{color:var(--gold)}
 <a class="backlink" href="../">&larr; the shelf</a>
 
 <header class="top">
-  <p class="eyebrow">Learn it properly &middot; 14 points</p>
+  <p class="eyebrow">Teach it properly &middot; 13 steps &middot; about 15 minutes</p>
   <h1><small>The Castles of</small>Burgundy</h1>
-  <p class="lede">A honeycomb of thirty-seven empty spaces in front of you, two dice a turn, and twenty-five turns to fill it. Everything about this game is gentle, polite and quietly ruthless.</p>
+  <p class="lede">A script for whoever is teaching: what to say, what to point at, what to leave until it comes up, and how to coach the first phase.</p>
 </header>
 
 <article class="pt">
-  <p class="num"><b>1</b> The big picture</p>
-  <h2>You are filling in a map, and every tile you lay pays you twice.</h2>
+  <p class="num"><b>1</b> Before they sit down</p>
+  <h2>Set up in advance, and give everyone the same estate.</h2>
 
-  <p>Castles of Burgundy is a fifteenth century Loire valley in the fiction and a very tight efficiency puzzle in practice. In front of you is your <strong>estate</strong>: a honeycomb of hex spaces grouped into coloured regions. Rivers are blue, cities are beige, pastures are light green, mines grey, castles dark green, knowledge yellow. Every space also carries a number from 1 to 6.</p>
+  <div class="beat setup">
+    <b>Set up</b>
+    <ol>
+      <li><strong>Estates:</strong> everyone uses estate board <strong>1</strong> for a first game, so anyone can help anyone. Put a dark green castle on the central castle space of each.</li>
+      <li><strong>Shop:</strong> fill the six numbered depots and the central black depot with hex tiles, as the rulebook's table shows for your player count.</li>
+      <li><strong>Goods:</strong> shuffle the goods tiles and put five face down on the round spaces for phase A; fill the depot goods spaces as the rules show.</li>
+      <li><strong>Bonus tiles</strong> go on their colour spaces on the main board.</li>
+      <li><strong>Each player:</strong> two dice in their colour, a silverling, three random goods tiles, and workers by seat (one for the first player, two for the second, and so on).</li>
+      <li><strong>Turn order:</strong> random.</li>
+    </ol>
+  </div>
 
-  <p>You take hex tiles from a shared board and lay them into that honeycomb. Two things then happen, and understanding both is understanding the game. First, <strong>the tile does something the instant it lands</strong>: a ship fetches you goods, a pasture pays out points, a building does you a favour. Second, when a tile fills the last empty space of its coloured region, <strong>the whole region scores</strong>, and it scores far more than any single tile ever did.</p>
+  <p>Keep one of each tile colour nearby, picked from the box rather than the shop, to hold up in step 9.</p>
+</article>
 
-  <p>So a good turn is never just "I placed a thing". It is "I placed a thing, it did a job on the way in, and it brought a region one space closer to paying out."</p>
+<article class="pt">
+  <p class="num"><b>2</b> The pitch</p>
+  <h2>Every tile pays twice. Say that first.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"We're each building an estate in fifteenth century France. <span class="do">[Point at a player's board.]</span> This honeycomb is yours, split into coloured regions. We take tiles from the shared board and lay them here."</p>
+    <p>"Each tile does something the moment it lands. And when you fill the last space of a region, the whole region scores, much more than any single tile. Most points at the end wins. Nobody can attack your estate; it's a race to use your turns best."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 780 250" role="img" aria-labelledby="est1t est1d">
@@ -236,116 +268,40 @@ a{color:var(--gold)}
     </svg>
     <figcaption>THE ESTATE: COLOURED REGIONS OF ONE TO EIGHT HEXES, EVERY HEX NUMBERED 1 TO 6.</figcaption>
   </figure>
+</article>
 
-  <p class="aside">Nobody attacks you and nobody can block your board. The competition is for the tiles in the shared shop, for turn order, and for the bonuses that go to whoever finishes a colour first. Everything else is you against your own inefficiency.</p>
+<article class="pt">
+  <p class="num"><b>3</b> The two boards</p>
+  <h2>Show that every number in the game is a die face.</h2>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Every tile pays twice: <strong>once when it lands, once when it completes its region</strong>. The second payment is the bigger one.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Point at the depots.]</span> "The middle board is a shop. Six depots, numbered one to six. To take a tile from depot 4, you need a 4."</p>
+    <p><span class="do">[Point at estate spaces.]</span> "Every space on your estate has a number too. To put a tile on a 4 space, you also need a 4. That's the whole game: the numbers one to six, used two ways."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>2</b> The two boards</p>
-  <h2>One board is the shop and the clock. The other one is you.</h2>
+  <p class="num"><b>4</b> A turn</p>
+  <h2>Set two dice to 2 and 5, and walk one turn.</h2>
 
-  <p>The board in the middle of the table is not a map and nothing moves across it. It is a <strong>shop</strong>: six numbered depots, each holding a handful of face-up tiles and a pile of goods. The number on a depot is the die face you need to buy from it. Around the edge that same board keeps the time, the turn order and the score, which is why it looks more complicated than it is.</p>
-
-  <p>Your own board is the estate, plus a small clerical corner: three spaces where tiles wait before you place them, room for your goods, your coins and your workers, and a parking spot for dice you have already spent. Nothing in that corner scores. It is all working space.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Depot numbers are die faces. Estate space numbers are die faces. <strong>The entire game is the numbers 1 to 6</strong>, used two different ways.</p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>3</b> The clock</p>
-  <h2>Five phases of five rounds, and the reward for finishing shrinks in every one.</h2>
-
-  <p>The game is five phases long, each five rounds, which gives you twenty-five turns and no more. At the start of each phase the shop is wiped and restocked, so the tile you were saving up for is gone. Within a phase, everybody rolls at the same time and then plays in turn order.</p>
-
-  <p>The important thing is not the structure, it is the decay running through it. The bonus for completing a region is <strong>10 points in the first phase and 2 in the last</strong>, dropping by two each time. Nothing else in this game punishes dawdling so directly. A region sitting one hex short of finished is not "nearly there", it is losing you two points a phase.</p>
-
-  <figure>
-    <svg viewBox="0 0 780 210" role="img" aria-labelledby="t4t t4d">
-      <title id="t4t">The five phases and the shrinking completion bonus</title>
-      <desc id="t4d">Five phases labelled A to E, each five rounds long. The bonus for completing a region falls from 10 victory points in phase A to 8, 6, 4 and 2 in phases B, C, D and E.</desc>
-      <g font-family="Karla, sans-serif" fill="#F2EAD9">
-        <g font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="1" fill="#A2977F">
-          <text x="14" y="20">EACH PHASE = 5 ROUNDS = 5 TURNS EACH</text>
-        </g>
-        <g>
-          <rect x="14" y="128" width="140" height="40" fill="rgba(201,162,39,.55)"/>
-          <rect x="166" y="136" width="140" height="32" fill="rgba(201,162,39,.44)"/>
-          <rect x="318" y="144" width="140" height="24" fill="rgba(201,162,39,.34)"/>
-          <rect x="470" y="152" width="140" height="16" fill="rgba(201,162,39,.24)"/>
-          <rect x="622" y="160" width="140" height="8" fill="rgba(201,162,39,.16)"/>
-        </g>
-        <g font-size="15" text-anchor="middle" font-weight="600">
-          <text x="84" y="112" fill="#E8D48A">+10</text>
-          <text x="236" y="112" fill="#E8D48A">+8</text>
-          <text x="388" y="112" fill="#E8D48A">+6</text>
-          <text x="540" y="112" fill="#E8D48A">+4</text>
-          <text x="692" y="112" fill="#E8D48A">+2</text>
-        </g>
-        <g font-family="Cormorant Garamond, serif" font-size="26" font-weight="700" text-anchor="middle">
-          <text x="84" y="196">A</text><text x="236" y="196">B</text><text x="388" y="196">C</text>
-          <text x="540" y="196">D</text><text x="692" y="196">E</text>
-        </g>
-        <g font-size="12.5" text-anchor="middle" fill="#A2977F">
-          <text x="84" y="76">turns 1&ndash;5</text><text x="236" y="76">6&ndash;10</text><text x="388" y="76">11&ndash;15</text>
-          <text x="540" y="76">16&ndash;20</text><text x="692" y="76">21&ndash;25</text>
-        </g>
-        <path d="M14 90 H762" stroke="rgba(242,234,217,.18)" stroke-width="1"/>
-      </g>
-    </svg>
-    <figcaption>THE BONUS FOR FINISHING A REGION SHRINKS EVERY PHASE. THE GAME IS A HURRY IN DISGUISE.</figcaption>
-  </figure>
-
-  <p>There is one small piece of design worth admiring. Each round begins with a goods tile being dealt onto the board, five per phase, so the goods still waiting to be dealt tell you exactly how many rounds are left. You never have to ask how long the game has to run. It is sitting there in front of you.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Everyone rolls at once, so <strong>plan while other people are playing</strong>. And the longer a region stays open, the less it will ever pay you.</p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>4</b> Your turn</p>
-  <h2>Two dice, two actions, four things they can be.</h2>
-
-  <p>A turn is over fast. You have two dice, each buys exactly one action, in either order, and doing the same thing twice is fine. There are only four actions in the entire game:</p>
-
-  <ul class="clean">
-    <li><strong>Take a tile</strong> from the depot matching your die, into your storage</li>
-    <li><strong>Place a tile</strong> from storage onto an estate space matching your die</li>
-    <li><strong>Sell goods</strong> of the colour matching your die</li>
-    <li><strong>Take workers</strong>, which any die can do, whatever it shows</li>
-  </ul>
-
-  <p>Read that list again and notice what it does to you. A tile takes <strong>two dice to get onto your board</strong>: one to buy it, one to place it. Fifty dice actions in the whole game, and every tile eats two of them. You will place roughly twenty tiles all game, so treat each one as the expensive thing it is.</p>
-
-  <div class="eg">
-    <b>At the table</b>
-    <p>You roll a <strong>2</strong> and a <strong>5</strong>. In your storage sits a ship you bought last turn, and your estate has an empty blue 5 next to a tile you have already placed.</p>
-    <p>The obvious line: spend the 5 <strong>placing the ship</strong>, which fetches you a pile of goods and moves you up the queue, then spend the 2 <strong>taking a tile</strong> from depot 2, ready for next turn.</p>
-    <p class="out">Two dice, one tile built and one tile bought. That is a good turn, and it is about as much as a turn can hold.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"You roll two dice, and each one does one thing. <strong>Take</strong> a tile from the matching depot into your storage. <strong>Place</strong> a tile from storage on a matching space. <strong>Sell</strong> goods of the matching number. Or, with any die at all, <strong>take two workers</strong>."</p>
+    <p><span class="do">[Set the dice.]</span> "Say I roll this. I use the 5 to place the ship I bought last turn, and the 2 to take a tile from depot 2 for next time. Notice it takes two dice to get one tile onto your estate: one to buy, one to place."</p>
   </div>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Buying and building are separate actions. <strong>A tile you cannot place is half a turn already spent</strong> and nothing to show for it.</p>
-  </div>
+  <p class="aside">Mention that everyone rolls at the same time, so you can plan while others play.</p>
 </article>
 
 <article class="pt">
   <p class="num"><b>5</b> Workers</p>
-  <h2>The dice tell you what you rolled. The workers tell you what you meant.</h2>
+  <h2>Workers are how you fix a bad roll.</h2>
 
-  <p>This is the rule that stops a dice game from being a dice game. A worker turns one die up or down by a pip, you can spend several on the same die, and the wheel wraps, so a 6 becomes a 1 for a single worker. Rolled badly? Pay your way out of it.</p>
-
-  <p>The catch is the exchange rate. Workers arrive two at a time and cost a whole die to fetch, which is half a turn, and at the end of the game two leftover workers are worth a single point. So workers are not savings. They are a lubricant, and the only bad worker is one still sitting on your board when the game ends.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Each worker you spend turns a die up or down by one, and it wraps round, so a 6 becomes a 1. Getting workers costs a whole die, and leftovers are nearly worthless at the end. So spend them."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 780 182" role="img" aria-labelledby="wkt wkd">
@@ -402,58 +358,27 @@ a{color:var(--gold)}
     </svg>
     <figcaption>THREE WORKERS TURN ANY DIE INTO ANY OTHER DIE. THAT IS THE WHOLE ANSWER TO A BAD ROLL.</figcaption>
   </figure>
-
-  <div class="eg">
-    <b>At the table</b>
-    <p>You need a <strong>1</strong> to finish a region this turn, and your dice show 3 and 6.</p>
-    <p>The 6 is one worker away from a 1, because the wheel wraps. The 3 is two workers away. <strong>Pay one worker, use the 6, close the region</strong>, and spend the 3 on something else entirely.</p>
-    <p class="out">Always count the distance both ways round. Half the time the ugly die is the closer one.</p>
-  </div>
-
-  <div class="trap">
-    <b>The trap</b>
-    <p>Finishing with a tidy pile of eight workers. That is two dice spent to earn four points. <strong>Spend them the moment they buy you a placement you actually wanted.</strong></p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Workers are how you stop apologising for your dice. They are worth far more mid-game than they will ever be worth at the end.</p>
-  </div>
 </article>
 
 <article class="pt">
   <p class="num"><b>6</b> Storage</p>
-  <h2>Three chairs in the waiting room, and a full room is a real problem.</h2>
+  <h2>Point at the three storage spaces and say "only three".</h2>
 
-  <p>Tiles you buy do not go into your estate. They go to a holding area with exactly <strong>three spaces</strong>, where they wait for a future die to match the space you want them on. Take a fourth tile and one of the old ones is thrown out of the game entirely.</p>
-
-  <p>Three sounds generous until you remember what a tile needs before it can leave the waiting room: the right number, on a space of the right colour, next to something you have already built. A tile that fails any of those is furniture.</p>
-
-  <div class="eg">
-    <b>At the table</b>
-    <p>Your three spaces hold a mine, a church and a beautiful 4-cow pasture tile. The cow needs an empty green 3 and your only green 3 is on the far side of the estate, four tiles away from anything you own.</p>
-    <p>Then a knowledge tile you actually want appears in depot 5. Something has to be burned, and it is the cow, which cost you half a turn and returned nothing.</p>
-    <p class="out">The tile was never the problem. Buying it before there was anywhere to put it was.</p>
-  </div>
-
-  <div class="trap">
-    <b>The trap</b>
-    <p>Hoovering up gorgeous tiles because they were there. If you cannot point at the space a tile is going to live on, do not buy it. <strong>Every discarded tile is half a turn you paid for and set on fire.</strong></p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Buy for next turn, not for one day. <strong>Storage is a waiting room, not a collection.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Tiles you buy wait here. Three spaces. Take a fourth and one goes back in the box. So don't buy a tile unless you can point at where it will go."</p>
   </div>
 </article>
 
 <article class="pt">
   <p class="num"><b>7</b> Placing</p>
-  <h2>Number, colour, neighbour. All three, every single time.</h2>
+  <h2>Three locks: number, colour, neighbour. Demo all three on one estate.</h2>
 
-  <p>Placing is the heart of the game and it has three locks on it. The die says <strong>which numbered space</strong> you may fill. The tile's colour must match <strong>that space's colour</strong>. And the space must touch something you have already built, which at the start of the game means it must touch the castle sitting in the middle of your estate.</p>
-
-  <p>That third lock is the one beginners underrate. Your estate grows outward like frost across a window and it never jumps a gap, so if you build hard in one direction the far side of the board stays unreachable for hours. Once a tile is down it never moves again.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"To place a tile, three things must be true. The die matches the space's <strong>number</strong>. The tile matches the space's <strong>colour</strong>. And the space <strong>touches</strong> something you've already built, which at the start means your castle. <span class="do">[Point at a space next to the castle, then one far away.]</span> This one, yes. That one, not yet."</p>
+    <p>"Your estate grows outward and never jumps a gap, so grow in more than one direction."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 780 352" role="img" aria-labelledby="t8t t8d">
@@ -490,299 +415,153 @@ a{color:var(--gold)}
     </svg>
     <figcaption>NUMBER, COLOUR, NEIGHBOUR. THE ESTATE GROWS OUT FROM THE CASTLE AND NEVER JUMPS A GAP.</figcaption>
   </figure>
+</article>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Number, colour, neighbour. <strong>Grow in two directions early</strong>, or you will sit holding perfect tiles with nowhere legal to put them.</p>
+<article class="pt">
+  <p class="num"><b>8</b> Regions and the clock</p>
+  <h2>Show the region scores, then the bonus that shrinks.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Fill a region and it scores by size. <span class="do">[Point at the table on the board.]</span> One space is 1 point; eight spaces is 36. On top of that you get a bonus for finishing it at all."</p>
+    <p>"The game is five phases of five rounds, twenty-five turns in all. That finishing bonus is 10 in the first phase, then 8, 6, 4, and 2. So a region one tile short is losing you points every phase. Finish things."</p>
+    <p><span class="do">[Point at the goods tiles on the round spaces.]</span> "One of these is turned over each round, so you can always see how many rounds are left in the phase."</p>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 780 210" role="img" aria-labelledby="t4t t4d">
+      <title id="t4t">The five phases and the shrinking completion bonus</title>
+      <desc id="t4d">Five phases labelled A to E, each five rounds long. The bonus for completing a region falls from 10 victory points in phase A to 8, 6, 4 and 2 in phases B, C, D and E.</desc>
+      <g font-family="Karla, sans-serif" fill="#F2EAD9">
+        <g font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="1" fill="#A2977F">
+          <text x="14" y="20">EACH PHASE = 5 ROUNDS = 5 TURNS EACH</text>
+        </g>
+        <g>
+          <rect x="14" y="128" width="140" height="40" fill="rgba(201,162,39,.55)"/>
+          <rect x="166" y="136" width="140" height="32" fill="rgba(201,162,39,.44)"/>
+          <rect x="318" y="144" width="140" height="24" fill="rgba(201,162,39,.34)"/>
+          <rect x="470" y="152" width="140" height="16" fill="rgba(201,162,39,.24)"/>
+          <rect x="622" y="160" width="140" height="8" fill="rgba(201,162,39,.16)"/>
+        </g>
+        <g font-size="15" text-anchor="middle" font-weight="600">
+          <text x="84" y="112" fill="#E8D48A">+10</text>
+          <text x="236" y="112" fill="#E8D48A">+8</text>
+          <text x="388" y="112" fill="#E8D48A">+6</text>
+          <text x="540" y="112" fill="#E8D48A">+4</text>
+          <text x="692" y="112" fill="#E8D48A">+2</text>
+        </g>
+        <g font-family="Cormorant Garamond, serif" font-size="26" font-weight="700" text-anchor="middle">
+          <text x="84" y="196">A</text><text x="236" y="196">B</text><text x="388" y="196">C</text>
+          <text x="540" y="196">D</text><text x="692" y="196">E</text>
+        </g>
+        <g font-size="12.5" text-anchor="middle" fill="#A2977F">
+          <text x="84" y="76">turns 1&ndash;5</text><text x="236" y="76">6&ndash;10</text><text x="388" y="76">11&ndash;15</text>
+          <text x="540" y="76">16&ndash;20</text><text x="692" y="76">21&ndash;25</text>
+        </g>
+        <path d="M14 90 H762" stroke="rgba(242,234,217,.18)" stroke-width="1"/>
+      </g>
+    </svg>
+    <figcaption>THE BONUS FOR FINISHING A REGION SHRINKS EVERY PHASE. THE GAME IS A HURRY IN DISGUISE.</figcaption>
+  </figure>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Region size</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr></thead>
+      <tbody><tr><td>Points</td><td class="n">1</td><td class="n">3</td><td class="n">6</td><td class="n">10</td><td class="n">15</td><td class="n">21</td><td class="n">28</td><td class="n">36</td></tr></tbody>
+    </table>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>8</b> Completing regions</p>
-  <h2>This is where the points are, and they leak away while you admire your board.</h2>
+  <p class="num"><b>9</b> The six kinds of tile</p>
+  <h2>Hold up one of each and give it one sentence.</h2>
 
-  <p>Fill every space of one coloured region and it scores at once, in two helpings. The first depends on how big the region was, and the curve is savage: one space is worth 1 point, but a region of eight is worth 36. The second is the phase bonus from point 3, the same for every region regardless of size, falling from 10 to 2 as the game runs out.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Blue.]</span> "A <strong>ship</strong> takes all the goods from one depot and moves you up in turn order."</p>
+    <p><span class="do">[Light green.]</span> "A <strong>pasture</strong> scores its animals, and re-scores every tile of the same animal already in that pasture. Keep one kind of animal per pasture."</p>
+    <p><span class="do">[Beige.]</span> "A <strong>building</strong> does what it shows the moment it lands. One rule: no two of the same building in one city."</p>
+    <p><span class="do">[Dark green.]</span> "A <strong>castle</strong> gives you an extra action with any number you like."</p>
+    <p><span class="do">[Grey.]</span> "A <strong>mine</strong> pays a coin at the end of every phase, so build it early."</p>
+    <p><span class="do">[Yellow.]</span> "A <strong>knowledge</strong> tile bends a rule or scores at the end. Each one says what it does."</p>
+  </div>
+
+  <p class="aside">Don't read out all eight building types or the knowledge tiles. Players read them when they're in the shop.</p>
+</article>
+
+<article class="pt">
+  <p class="num"><b>10</b> Goods and coins</p>
+  <h2>Two short rules about selling and spending.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"When you sell, you sell <strong>every</strong> good of that number at once: a coin for the sale, plus points per tile. So let a pile grow before you sell it."</p>
+    <p>"Coins buy tiles. Once a turn, pay two to take a tile from the black depot in the middle, without using a die."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>11</b> Park the rest</p>
+  <h2>Name what's coming later, and move on.</h2>
 
   <div class="scroll">
     <table>
-      <thead>
-        <tr><th>Region size</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr>
-      </thead>
+      <thead><tr><th>Leave out</th><th>Explain it when</th></tr></thead>
       <tbody>
-        <tr><td>Points when finished</td><td class="n">1</td><td class="n">3</td><td class="n">6</td><td class="n">10</td><td class="n">15</td><td class="n">21</td><td class="n">28</td><td class="n">36</td></tr>
+        <tr><td>Bonuses for completing every region of a colour</td><td class="cue">Someone gets close to finishing a colour.</td></tr>
+        <tr><td>Each building's effect</td><td class="cue">The building is bought.</td></tr>
+        <tr><td>Knowledge tile texts</td><td class="cue">The tile is bought.</td></tr>
+        <tr><td>Turn order ties on the ship track</td><td class="cue">The first ship lands on an occupied space.</td></tr>
+        <tr><td>End-game leftovers</td><td class="cue">The last phase.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>12</b> Three tips</p>
+  <h2>Give three, then roll.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Finish small regions early; the bonus shrinks every phase. Build mines and castles early; they pay over and over. And only buy a tile when you know where it's going."</p>
+  </div>
+
+  <div class="trap">
+    <b>The trap for teachers</b>
+    <p>Explaining the building chains that make strong turns. They're the joy of game two. For now, let players find one by accident.</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>13</b> The first phase</p>
+  <h2>Coach out loud through phase A, then step back.</h2>
+
+  <p>When you see one of these, a single question usually fixes it:</p>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>You see</th><th>Ask</th></tr></thead>
+      <tbody>
+        <tr><td>A tile bought with nowhere to go</td><td class="cue">"Which space will that go on?"</td></tr>
+        <tr><td>A die wasted on a near miss</td><td class="cue">"Could a worker turn that into what you need?"</td></tr>
+        <tr><td>Building in one direction only</td><td class="cue">"How will you reach the far side?"</td></tr>
+        <tr><td>Regions started, none finished</td><td class="cue">"Which one could you close this phase?"</td></tr>
+        <tr><td>Goods sold one at a time</td><td class="cue">"What if you waited for a bigger pile?"</td></tr>
+        <tr><td>Always last in turn order</td><td class="cue">"Is there a ship you could use?"</td></tr>
       </tbody>
     </table>
   </div>
 
-  <figure>
-    <svg viewBox="0 0 780 250" role="img" aria-labelledby="cmpt cmpd">
-      <title id="cmpt">Completing a four-space river</title>
-      <desc id="cmpd">The same estate with the four-space blue river picked out and the rest greyed. Three of its hexes hold ships; the fourth, numbered 6, is empty and drawn as a dashed outline. Filling it in phase B scores 10 for the size plus 8 for the phase, and in phase E only 10 plus 2.</desc>
-      <g font-family="Cormorant Garamond, serif" font-weight="700" font-size="24" text-anchor="middle">
-        <polygon points="46.1,90.0 72.1,105.0 72.1,135.0 46.1,150.0 20.1,135.0 20.1,105.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="72.1,135.0 98.0,150.0 98.0,180.0 72.1,195.0 46.1,180.0 46.1,150.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="98.0,180.0 124.0,195.0 124.0,225.0 98.0,240.0 72.1,225.0 72.1,195.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="72.1,45.0 98.0,60.0 98.0,90.0 72.1,105.0 46.1,90.0 46.1,60.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="98.0,90.0 124.0,105.0 124.0,135.0 98.0,150.0 72.1,135.0 72.1,105.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="124.0,135.0 150.0,150.0 150.0,180.0 124.0,195.0 98.0,180.0 98.0,150.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="150.0,180.0 176.0,195.0 176.0,225.0 150.0,240.0 124.0,225.0 124.0,195.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="98.0,0.0 124.0,15.0 124.0,45.0 98.0,60.0 72.1,45.0 72.1,15.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="124.0,45.0 150.0,60.0 150.0,90.0 124.0,105.0 98.0,90.0 98.0,60.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="150.0,90.0 176.0,105.0 176.0,135.0 150.0,150.0 124.0,135.0 124.0,105.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="176.0,135.0 202.0,150.0 202.0,180.0 176.0,195.0 150.0,180.0 150.0,150.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="202.0,180.0 227.9,195.0 227.9,225.0 202.0,240.0 176.0,225.0 176.0,195.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="150.0,0.0 176.0,15.0 176.0,45.0 150.0,60.0 124.0,45.0 124.0,15.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="176.0,45.0 202.0,60.0 202.0,90.0 176.0,105.0 150.0,90.0 150.0,60.0" fill="#4E8FBE" stroke="#12161C" stroke-width="2"/>
-        <polygon points="202.0,90.0 227.9,105.0 227.9,135.0 202.0,150.0 176.0,135.0 176.0,105.0" fill="#4E8FBE" stroke="#12161C" stroke-width="2"/>
-        <polygon points="227.9,135.0 253.9,150.0 253.9,180.0 227.9,195.0 202.0,180.0 202.0,150.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="202.0,0.0 227.9,15.0 227.9,45.0 202.0,60.0 176.0,45.0 176.0,15.0" fill="rgba(242,234,217,.05)" stroke="rgba(242,234,217,.22)" stroke-width="1.5"/>
-        <polygon points="227.9,45.0 253.9,60.0 253.9,90.0 227.9,105.0 202.0,90.0 202.0,60.0" fill="none" stroke="#4E8FBE" stroke-width="2.5" stroke-dasharray="6 5"/>
-        <polygon points="253.9,90.0 279.9,105.0 279.9,135.0 253.9,150.0 227.9,135.0 227.9,105.0" fill="#4E8FBE" stroke="#12161C" stroke-width="2"/>
-        <text x="46.1" y="130.8" fill="rgba(242,234,217,.30)">4</text>
-        <text x="72.1" y="175.8" fill="rgba(242,234,217,.30)">3</text>
-        <text x="98.0" y="220.8" fill="rgba(242,234,217,.30)">6</text>
-        <text x="72.1" y="85.8" fill="rgba(242,234,217,.30)">5</text>
-        <text x="98.0" y="130.8" fill="rgba(242,234,217,.30)">2</text>
-        <text x="124.0" y="175.8" fill="rgba(242,234,217,.30)">6</text>
-        <text x="150.0" y="220.8" fill="rgba(242,234,217,.30)">1</text>
-        <text x="98.0" y="40.8" fill="rgba(242,234,217,.30)">1</text>
-        <text x="124.0" y="85.8" fill="rgba(242,234,217,.30)">4</text>
-        <text x="150.0" y="130.8" fill="rgba(242,234,217,.30)">6</text>
-        <text x="176.0" y="175.8" fill="rgba(242,234,217,.30)">2</text>
-        <text x="202.0" y="220.8" fill="rgba(242,234,217,.30)">5</text>
-        <text x="150.0" y="40.8" fill="rgba(242,234,217,.30)">3</text>
-        <text x="176.0" y="85.8" fill="#12161C">2</text>
-        <text x="202.0" y="130.8" fill="#12161C">5</text>
-        <text x="227.9" y="175.8" fill="rgba(242,234,217,.30)">4</text>
-        <text x="202.0" y="40.8" fill="rgba(242,234,217,.30)">1</text>
-        <text x="227.9" y="85.8" fill="#4E8FBE">6</text>
-        <text x="253.9" y="130.8" fill="#12161C">3</text>
-      </g>
-      <g font-family="IBM Plex Mono, monospace" font-size="11.5" letter-spacing="1" fill="#A2977F">
-        <text x="330" y="50">THREE SHIPS DOWN, ONE HEX LEFT,</text>
-        <text x="330" y="72">AND IT WANTS A 6.</text>
-      </g>
-      <g font-family="Karla, sans-serif" font-size="15" fill="#F2EAD9">
-        <text x="330" y="120">Finish it in phase B and the river pays</text>
-        <text x="330" y="148" font-size="20" fill="#E8D48A">10 for the size + 8 for the phase = 18</text>
-        <text x="330" y="188">Dawdle to phase E and the same four tiles pay</text>
-        <text x="330" y="216" font-size="20" fill="#E8D48A">10 + 2 = 12</text>
-      </g>
-    </svg>
-    <figcaption>THE SAME FOUR TILES, SIX POINTS APART. THE ONLY DIFFERENCE IS HOW LONG YOU TOOK.</figcaption>
-  </figure>
-
-  <p>Put the two together and you have the real clock of the game. A five-space region finished early is 25 points. The identical region finished in the last phase is 17. Same tiles, same work, eight points poorer.</p>
-
-  <div class="trap">
-    <b>The trap</b>
-    <p>Spreading tiles evenly across a beautiful, balanced, half-finished estate. <strong>An unfinished region has paid you almost nothing at all.</strong> Close the small ones early and the big ones before the bonus rots.</p>
-  </div>
+  <p>When phase B begins and the shop restocks, step back. The shrinking bonus will do the rest of the coaching.</p>
 
   <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Big regions are worth enormously more, and every region is worth less the longer you leave it. <strong>Finish things.</strong></p>
+    <span class="lab">The whole teach in one line</span>
+    <p>Every tile pays twice; every number is a die face. <strong>Walk one turn, show the three placement locks, the shrinking bonus and one tile of each colour, then coach phase A.</strong></p>
   </div>
 </article>
 
-<article class="pt">
-  <p class="num"><b>9</b> Ships</p>
-  <h2>Blue tiles buy you goods and shove you up the queue.</h2>
-
-  <p>Place a ship and two things happen. You sweep up the goods piled on any one depot you like, which are your future money and points. Then you move up the turn order track, landing on top of whoever was there, which means you jump ahead of them.</p>
-
-  <p>That second half is why experienced players fight over ships. Turn order matters much more than it looks in a game where everyone shops from the same six depots: the first player sees them untouched, and by the fourth player the tile you needed is usually gone. A ship early in a phase can hand you the pick of the shop for the rest of it.</p>
-
-  <figure>
-    <svg viewBox="0 0 780 268" role="img" aria-labelledby="tot tod">
-      <title id="tot">A ship moving you up the turn order</title>
-      <desc id="tod">A turn order track of four spaces running from later on the left to earlier on the right. Two player discs are stacked in the leftmost space; your gold disc leaves that stack and lands one space to the right, on its own, which puts you ahead of both of them next round.</desc>
-      <g font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="1" fill="#A2977F">
-        <text x="60" y="22">LATER</text>
-        <text x="690" y="22" text-anchor="end">EARLIER</text>
-      </g>
-      <path d="M60 32 H690" stroke="rgba(242,234,217,.18)"/>
-      <g fill="none" stroke="rgba(242,234,217,.22)" stroke-width="1.5">
-        <rect x="60" y="50" width="120" height="120" rx="6"/>
-        <rect x="230" y="50" width="120" height="120" rx="6"/>
-        <rect x="400" y="50" width="120" height="120" rx="6"/>
-        <rect x="570" y="50" width="120" height="120" rx="6"/>
-      </g>
-      <g stroke="#12161C" stroke-width="2">
-        <circle cx="120" cy="86" r="21" fill="#8FBB5F"/>
-        <circle cx="120" cy="132" r="21" fill="#4E8FBE"/>
-        <circle cx="290" cy="110" r="21" fill="#C9A227"/>
-      </g>
-      <path d="M148 160 C 196 186, 244 158, 272 128" stroke="#C9A227" stroke-width="1.8" stroke-dasharray="5 5" fill="none"/>
-      <path d="M272 128 l3 -11 -10 3 z" fill="#C9A227"/>
-      <g font-family="Karla, sans-serif" font-size="14" text-anchor="middle">
-        <text x="120" y="196" fill="#A2977F">two others, stacked</text>
-        <text x="290" y="196" fill="#E8D48A">you, one space along</text>
-      </g>
-      <g font-family="Karla, sans-serif" font-size="15" fill="#F2EAD9">
-        <text x="60" y="232">A ship moves you one space right, and you land on top of anyone already there.</text>
-        <text x="60" y="256" fill="#A2977F">Further right goes first; the top of a stack goes before the discs underneath it.</text>
-      </g>
-    </svg>
-    <figcaption>THE SHOP IS SHARED, SO THE ORDER YOU SHOP IN IS WORTH REAL MONEY.</figcaption>
-  </figure>
-
-  <div class="eg">
-    <b>At the table</b>
-    <p>You are last in turn order and depot 4 is holding <strong>three goods tiles</strong> that nobody has cleared. You place a ship.</p>
-    <p>You take all three goods at once, whatever die you used to place the ship, and your disc slides one space along and lands on top of the two players sitting there.</p>
-    <p class="out">Next round you shop first, and three goods of one colour are now one sale away from a fat pile of points.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Take the fattest pile of goods, not the tidy one. And remember that <strong>a ship is a queue jump</strong>, which in a game about a shared shop is worth real money.</p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>10</b> Animals</p>
-  <h2>A pasture pays for the whole herd again every time you add to it.</h2>
-
-  <p>Light green tiles show two to four animals of one kind. Place one and you score points for the animals on it. Here is the good part: if that pasture already holds animals <strong>of the same kind</strong>, every one of those tiles scores all over again.</p>
-
-  <p>So pastures reward concentration, not variety. Four cows into an empty pasture is a modest four points. Four more cows into that same pasture pays for the new tile and the old one together. Do it a third time and you are collecting for the entire herd for the third time.</p>
-
-  <figure>
-    <svg viewBox="0 0 780 250" role="img" aria-labelledby="t12t t12d">
-      <title id="t12t">How a pasture rescores as it grows</title>
-      <desc id="t12d">A pasture holding a three-animal tile. Adding a four-animal tile of the same kind scores four plus three, for seven points. Adding another four-animal tile later scores four plus four plus three, for eleven points.</desc>
-      <g stroke="rgba(14,19,25,.7)" stroke-width="2" fill="#8FBB5F">
-        <polygon points="60,60 105,86 105,138 60,164 15,138 15,86"/>
-        <polygon points="150,60 195,86 195,138 150,164 105,138 105,86" opacity=".55"/>
-        <polygon points="330,60 375,86 375,138 330,164 285,138 285,86"/>
-        <polygon points="420,60 465,86 465,138 420,164 375,138 375,86"/>
-        <polygon points="510,60 555,86 555,138 510,164 465,138 465,86" opacity=".55"/>
-        <polygon points="645,60 690,86 690,138 645,164 600,138 600,86"/>
-        <polygon points="735,60 780,86 780,138 735,164 690,138 690,86"/>
-      </g>
-      <g font-family="Cormorant Garamond, serif" font-weight="700" font-size="28" text-anchor="middle" fill="#12161C">
-        <text x="60" y="122">3</text>
-        <text x="330" y="122">3</text><text x="420" y="122">4</text>
-        <text x="645" y="122">3</text><text x="735" y="122">4</text>
-      </g>
-      <g font-family="IBM Plex Mono, monospace" font-size="11.5" letter-spacing="1" text-anchor="middle" fill="#A2977F">
-        <text x="105" y="42">ONE TILE DOWN</text>
-        <text x="420" y="42">ADD A 4</text>
-        <text x="690" y="42">ADD ANOTHER 4</text>
-        <text x="105" y="196" fill="#E8D48A">SCORED 3</text>
-        <text x="420" y="196" fill="#E8D48A">SCORE 4 + 3 = 7</text>
-        <text x="690" y="196" fill="#E8D48A">SCORE 4 + 4 + 3 = 11</text>
-      </g>
-      <g font-family="Karla, sans-serif" font-size="13" text-anchor="middle" fill="#A2977F">
-        <text x="390" y="232">same animal, same pasture: the whole herd scores again</text>
-      </g>
-    </svg>
-    <figcaption>PASTURES REWARD REPETITION. THE THIRD COW TILE IS WORTH FAR MORE THAN THE FIRST.</figcaption>
-  </figure>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>One species per pasture, as many tiles as will fit. <strong>A mixed pasture throws most of the points away.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>11</b> Buildings</p>
-  <h2>A city is a set, not a pile.</h2>
-
-  <p>Beige tiles are buildings, and they are the flexible, opportunistic part of the game. Each does its job the instant it is placed and none of them needs a die to fire: a bank hands you coins, a boarding house hands you workers, a watchtower simply hands you points, and three of them reach onto the shared board and pull a tile off it for free.</p>
-
-  <p>The rule that shapes everything is this: <strong>within one city, no two buildings may be the same type</strong>. There are eight types, so a five-space city needs five different ones. You cannot simply build the good one over and over.</p>
-
-  <p>Two are worth naming. The <strong>city hall</strong> places another tile out of your storage immediately, any colour, with all of its effects, which can chain into a second building and occasionally a third. The <strong>carpenter's workshop</strong> fetches another building off the board without spending a die. Both quietly break the "two dice per turn" ceiling, and that is the whole trick of a strong Burgundy turn.</p>
-
-  <div class="eg">
-    <b>At the table</b>
-    <p>One die places a <strong>city hall</strong>. The city hall immediately places a <strong>carpenter's workshop</strong> out of your storage. The carpenter reaches onto the board and pulls a free building into your storage.</p>
-    <p>You have spent one die, put two tiles into your city, and are holding a third for next turn.</p>
-    <p class="out">This is what a strong Burgundy turn looks like: not a clever placement, a chain of them.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Decide which types a city will hold before you start filling it. <strong>The buildings that give you extra actions are worth more than the ones that give you things.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>12</b> Castles, mines and knowledge</p>
-  <h2>An extra action, a wage packet, and a rule you get to bend.</h2>
-
-  <p>The three remaining colours are few in number and large in effect.</p>
-
-  <p><strong>Castles</strong>, the dark green ones, hand you an extra action with a die of whatever value you choose. That is not a small favour. It is a third action in a game of two, and because you pick the number it is always exactly the placement you could not otherwise reach.</p>
-
-  <p><strong>Mines</strong>, the grey ones, do nothing whatsoever when placed. They pay you a coin at the end of every phase, which means their entire value is decided by when you build them. A mine built in the first phase pays five times. A mine built in the last phase pays once and then the game ends.</p>
-
-  <p><strong>Knowledge</strong>, the yellow ones, are the toy box: twenty-six of them, no two alike. Some bend a rule for the rest of the game, some improve your dice or your income permanently, and some sit there quietly and pay out at the end for things you were doing anyway. Read them when they appear, because the rule-benders change how your whole engine runs.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Castles are extra turns and mines are a salary, so <strong>both want to be on your board early</strong>. A last-phase mine is one coin and a wasted space.</p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>13</b> The three currencies</p>
-  <h2>Goods, coins and workers all turn into a trickle of points, and all are worth more spent.</h2>
-
-  <p>Goods arrive by ship and pile up in your storage by colour. Selling is one of your four actions, and it is all or nothing: the die names a colour and every tile of that colour goes at once. You get a single coin for the sale no matter how big it was, plus points for each tile. The shape of that tells you exactly how to play it. <strong>Let a colour stack up, then sell the tall pile</strong>, because the coin is a flat fee and the points are per tile.</p>
-
-  <p>Coins are the quiet powerhouse. Twice a turn is impossible, but once a turn you may pay two of them for a tile from the central pool without spending a die at all. That is the only place in the game where money turns straight into board position, and it is why a bank early is better than a bank late.</p>
-
-  <p>At the end, leftovers all convert into a thin dribble of points: a coin is one, a couple of workers is one, an unsold good is one. Tiles still sitting in storage are worth nothing at all.</p>
-
-  <div class="eg">
-    <b>At the table</b>
-    <p>You are holding four green goods. Sold one at a time, that is <strong>four dice</strong>, four coins and the same points. Sold in one go, it is <strong>one die</strong>, one coin and every one of those points at once.</p>
-    <p class="out">Three whole actions saved, and the coin you gave up is worth a single point.</p>
-  </div>
-
-  <div class="trap">
-    <b>The trap</b>
-    <p>Arriving at the end with a full purse and a full storage rack. Those were tiles, placements and extra actions you declined to take. <strong>The last phase is for converting, not saving.</strong></p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Everything you hold is worth about one point. <strong>Everything you spend is worth a turn.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>14</b> Your first game</p>
-  <h2>How not to lose it.</h2>
-
-  <p>Everything in Castles of Burgundy is mild, legal and reasonable, which is exactly why beginners lose by forty points without ever spotting where it went. Five habits fix most of it.</p>
-
-  <h3>1. Finish regions, do not decorate the estate</h3>
-  <p>A half-filled estate has paid you almost nothing. Pick two or three regions, close them, then start the next. The size curve is steep and the phase bonus is draining at two points a phase while you think about it.</p>
-
-  <h3>2. Engines belong at the start</h3>
-  <p>Mines, castles and the knowledge tiles are machinery, and machinery bought late barely runs. Anything that pays out repeatedly wants to be on your board in the first two phases.</p>
-
-  <h3>3. Never let storage clog</h3>
-  <p>Three chairs, and every tile needs a specific number on a specific colour beside something you already own. If you cannot name the space it is going to, do not take it.</p>
-
-  <h3>4. Spend the coins and spend the workers</h3>
-  <p>Held to the end they are worth a point each, or less. Spent mid-game, two coins are a whole tile and three workers are any die face you like. A fat purse at the finish means you played the last hour poorer than you had to.</p>
-
-  <h3>5. Watch the queue</h3>
-  <p>Four players want the same tile out of the same depot and the last one gets what is left. Ships move you up. If you are permanently last, a ship is worth more than the tile you were saving that die for.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Close regions, build engines early, keep the storage moving, spend what you hold, and buy your way up the queue. <strong>Efficiency is the entire game; nobody is coming to stop you.</strong></p>
-  </div>
-</article>
-
-<footer>A teaching walkthrough of The Castles of Burgundy by Stefan Feld (alea / Ravensburger, 2011). This page teaches what the game is and how it thinks; the rulebook in the box has the exact numbers, limits and edge cases. <a href="../">Back to the shelf</a>.</footer>
+<footer>A teaching guide for The Castles of Burgundy by Stefan Feld (alea / Ravensburger, 2011). This page is about how to teach the game; the rulebook in the box has the exact numbers, limits and edge cases. <a href="../">Back to the shelf</a>.</footer>
 
 </div>
 
@@ -826,7 +605,7 @@ a{color:var(--gold)}
       c.style.fill = on ? colours[i % colours.length] : 'transparent';
     });
     count.textContent = n + ' / ' + pts.length;
-    svg.setAttribute('aria-label', 'Point ' + n + ' of ' + pts.length);
+    svg.setAttribute('aria-label', 'Step ' + n + ' of ' + pts.length);
   }
 
   var ticking = false;
