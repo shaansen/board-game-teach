@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Breach Mage Training: Aeon's End</title>
-<meta name="description" content="A field manual that teaches Aeon's End in ten points, for someone who has never played it.">
+<title>Breach Mage Instruction: How to Teach Aeon's End</title>
+<meta name="description" content="How to teach Aeon's End to a table that has never played: a twelve-step script with setup, what to say, what to show, what to hold back, and how to coach the first round.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;600;800&family=Karla:ital,wght@0,400;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -151,6 +151,35 @@
     padding:2px 7px;font-size:13px;
   }
 
+  /* ---------- the teach beats ---------- */
+  .beat{margin:20px 0;padding:14px 18px;border-left:2px solid}
+  .beat > b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;margin-bottom:8px;font-weight:700}
+  .beat p{margin:0 0 .7em}
+  .beat p:last-child{margin:0}
+  .beat ul{margin:0}
+  .beat ol{margin:0;padding-left:22px}
+  .beat ol li{margin-bottom:.55em}
+  .say{border-color:var(--aether);background:rgba(127,216,255,.07)}
+  .say > b{color:var(--aether)}
+  .say p{color:#F4F0FB}
+  .show{border-color:var(--breach);background:rgba(185,131,255,.08)}
+  .show > b{color:var(--breach)}
+  .ask{border-color:#8BE0B0;background:rgba(139,224,176,.07)}
+  .ask > b{color:#8BE0B0}
+  .ask .q{font-style:italic}
+  .park{border-color:var(--bone-dim);background:rgba(169,156,196,.07)}
+  .park > b{color:var(--bone-dim)}
+  .setup{border-color:var(--bone);background:rgba(233,227,246,.04)}
+  .setup > b{color:var(--bone)}
+  .trap{border-color:var(--ember);background:rgba(255,122,89,.09)}
+  .trap > b{color:var(--ember)}
+  .when{font-family:var(--mono);font-size:.8em;color:var(--aether)}
+  .scroll{overflow-x:auto;margin:18px 0}
+  table{border-collapse:collapse;width:100%;min-width:440px;font-size:15.5px}
+  th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--edge);vertical-align:top}
+  th{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-dim);font-weight:400}
+  td.cue{font-style:italic;color:#F4F0FB}
+
   footer{
     margin-top:46px;text-align:center;
     font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;
@@ -175,239 +204,348 @@
   <a class="backlink" href="../">&larr; the shelf</a>
 
   <header>
-    <div class="eyebrow">Field manual · Gravehold</div>
-    <h1>Breach&nbsp;Mage <em>Training</em></h1>
-    <p class="tagline">Learning Aeon's End one breach at a time. Each point you learn opens a new breach below.</p>
+    <div class="eyebrow">Instructor's manual · Gravehold</div>
+    <h1>Breach&nbsp;Mage <em>Instruction</em></h1>
+    <p class="tagline">How to teach Aeon's End to a table that has never played: what to say, what to show, what to hold back, and how to run the first round together.</p>
   </header>
 
   <div class="status">
     <span class="rule"></span>
-    <span>Breaches opened: <b>10</b></span>
+    <span>12 steps · about <b>15 minutes</b></span>
     <span class="rule"></span>
   </div>
 
-  <!-- ===== POINT 1 ===== -->
+  <!-- ===== STEP 1 ===== -->
   <section class="breach">
     <div class="glyph"><span>I</span></div>
-    <div class="label">Point 01 · The situation</div>
-    <h2>You're defending the last city on Earth, and you're doing it together.</h2>
+    <div class="label">Step 01 · Before anyone sits down</div>
+    <h2>Set it all up, and lay one mage's deck out face up.</h2>
 
-    <p>The world already lost. Everything above ground belongs to monsters called <strong>The Nameless</strong>, who crawl out of a place called the Void. What's left of humanity hides in <strong>Gravehold</strong>, an underground city.</p>
+    <p>Aeon's End has a lot of small piles. A table that watches you build them gets nervous before you've said a word, so do it before people arrive.</p>
 
-    <p>You play a <strong>breach mage</strong>: a magic user who tears open little rips in reality (breaches) and fires spells through them. Right now, one enormous Nameless creature, called the <span class="bad">nemesis</span>, has found Gravehold and is trying to smash it open.</p>
+    <div class="beat setup">
+      <b>Set up</b>
+      <ol>
+        <li><strong>Pick the nemesis for them.</strong> Use the lowest difficulty number printed on the nemesis mats in your box. Put its mat out, set its life to the number on the mat, and do any setup the mat asks for.</li>
+        <li><strong>Build the nemesis deck in three tiers.</strong> Mix that nemesis's own cards with the basic nemesis cards, tier by tier, using the player-count table in the rulebook. Shuffle each tier separately and stack them: tier 3 at the bottom, tier 1 on top.</li>
+        <li><strong>Set Gravehold to 30 life.</strong></li>
+        <li><strong>Lay out the supply:</strong> nine piles, three gems, two relics and four spells. For a first game use a suggested market from the rulebook, if yours prints one, rather than random cards; it's chosen to be readable.</li>
+        <li><strong>Give each player a mage</strong>, its mat and its starting cards, and set their life to 10. Lay the starting hand and deck exactly as the mat shows, and turn the four breaches to the positions printed on the mat.</li>
+        <li><strong>Build the turn order deck:</strong> the two nemesis cards plus the player cards for your player count (with two players, each mage has two cards; with four, one each). Shuffle it face down.</li>
+      </ol>
+    </div>
 
-    <p>Here's the important part: <strong>Aeon's End is cooperative.</strong> There is no winner at the table. You and the other mages either all win or all lose, so talking, planning, and arguing about strategy out loud is part of the game.</p>
-
-    <ul>
-      <li><strong>You win</strong> by knocking the nemesis's life down to 0. (There's also a rarer way: outlasting it until its whole deck is gone.)</li>
-      <li><span class="bad">You lose</span> if Gravehold's life hits 0; the city has its own health, starting at 30.</li>
-      <li><span class="bad">You also lose</span> if every mage is knocked out at once. Each mage starts with 10 life.</li>
-    </ul>
-
-    <p>So you're juggling three health bars at all times: the monster's (get it down), the city's (keep it up), and your own (don't be a hero and die).</p>
+    <div class="beat show">
+      <b>For the teach</b>
+      <ul>
+        <li>Take one spare starting deck and spread it <strong>face up in its printed order</strong> in the middle of the table. You'll use it in step 4.</li>
+        <li>Put the nemesis mat, Gravehold's life dial and a mage's life dial in a line where everyone can see all three. That line is your step 3.</li>
+      </ul>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>Big monster attacks your city. You and your friends are wizards. Kill it before it flattens the city or flattens all of you.</p>
+      <span class="k">Before you start</span>
+      <p>Choose mages with simple abilities for new players. If a mat needs a paragraph to explain, save it for game two.</p>
     </div>
   </section>
 
-  <!-- ===== POINT 2 ===== -->
-  <section class="breach" style="animation-delay:.05s">
+  <!-- ===== STEP 2 ===== -->
+  <section class="breach">
     <div class="glyph"><span>II</span></div>
-    <div class="label">Point 02 · The weird one</div>
-    <h2>Your deck is never shuffled. Not once. Not ever.</h2>
+    <div class="label">Step 02 · The pitch</div>
+    <h2>One minute: the world ended, and we're all on the same side.</h2>
 
-    <p>Every mage starts with a <strong>10-card deck</strong>, stacked in an exact order printed on your mage board. Mostly <strong>Crystals</strong> (play one, get 1 Aether; that's the money) and <strong>Sparks</strong> (a basic spell that deals 1 damage), plus a card or two unique to your mage.</p>
+    <p>Say "cooperative" in the first breath. Players who think they're competing will hide information, and this game is built on everyone talking.</p>
 
-    <p>In almost every other deck-building game, when your deck runs out you shuffle your discard pile. Here you just <strong>flip the discard pile over</strong> and that's your new deck, in exactly the order the cards went in.</p>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"The monsters already won. What's left of humanity is hiding in an underground city, Gravehold, and one huge monster, the <strong>nemesis</strong>, has found it. We're mages who tear holes in reality and fire spells through them."</p>
+      <p>"We all win together or we all lose together. Talk the whole time; tell each other what you're planning. That's not cheating, it's the game."</p>
+    </div>
 
-    <p>Which means you control the future. At the end of your turn you put the cards you played onto your discard pile <strong>in any order you want</strong>, and cards you buy land on top of the pile. So you can deliberately bury a weak card at the bottom and stack your best cards so they come back together in one monster turn.</p>
+    <div class="beat ask">
+      <b>The question you'll get</b>
+      <p class="q">"Can I show people my hand?"</p>
+      <p>Yes. Talk about it freely. Some groups lay hands face up for the first game; that's fine too.</p>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>No luck of the shuffle. If you draw a garbage hand, that's on you: you built that order five turns ago.</p>
+      <span class="k">Check before moving on</span>
+      <p>Ask: "Who are we playing against?" You want "the nemesis", not "each other".</p>
     </div>
   </section>
 
-  <!-- ===== POINT 3 ===== -->
-  <section class="breach" style="animation-delay:.1s">
+  <!-- ===== STEP 3 ===== -->
+  <section class="breach">
     <div class="glyph"><span>III</span></div>
-    <div class="label">Point 03 · The chaos</div>
-    <h2>Nobody knows who goes next. Including the monster.</h2>
+    <div class="label">Step 03 · Three health bars</div>
+    <h2>Point at the three life totals, left to right, and that's how you win and lose.</h2>
 
-    <p>Since your deck is totally predictable, the game makes something else unpredictable: <strong>turn order</strong>.</p>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"This is the nemesis. Get it to zero and we <strong>win</strong>. This is Gravehold, 30 life. If it hits zero, we <strong>lose</strong>. And each of us has 10. If all of us drop to zero at once, we lose too."</p>
+      <p>"So we're always watching three things: push that one down, keep that one up, and don't all die."</p>
+    </div>
 
-    <p>There's a small facedown <strong>turn order deck</strong> holding a card for each player plus exactly <strong>two nemesis cards</strong>. Flip the top card: whoever it names takes a turn. Then flip the next one. When the deck runs out, shuffle the discards and start again.</p>
-
-    <p>You're not allowed to peek. So the nemesis might go once, or you might flip <span class="bad">two nemesis cards back to back</span> and eat two monster turns in a row before anyone can react. That double-turn is the thing that kills teams.</p>
+    <div class="beat show">
+      <b>Show</b>
+      <p>Touch each dial as you name it. Then pick up the nemesis deck and say "there's also a second way to win: survive until this whole deck is gone." One sentence, then move on.</p>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>Always leave a little defense in the tank. "The nemesis just went, we're safe" is a lie.</p>
+      <span class="k">Check before moving on</span>
+      <p>Ask: "City or mage, which has more life?" They'll answer the city, which plants the seed for step 10.</p>
     </div>
   </section>
 
-  <!-- ===== POINT 4 ===== -->
-  <section class="breach" style="animation-delay:.15s">
+  <!-- ===== STEP 4 ===== -->
+  <section class="breach">
     <div class="glyph"><span>IV</span></div>
-    <div class="label">Point 04 · Your toolkit</div>
-    <h2>Three kinds of cards, and only one of them is complicated.</h2>
+    <div class="label">Step 04 · The hook</div>
+    <h2>Show them the deck that never gets shuffled.</h2>
 
-    <ul>
-      <li><strong>Gems</strong>: play them, get <strong>Aether</strong> (the sparkly blue currency). Aether is money, and it's gone at the end of your turn if you don't spend it.</li>
-      <li><strong>Relics</strong>: play them, get a one-time useful effect, done.</li>
-      <li><strong>Spells</strong>: your damage. These <em>cannot</em> just be played. They have to go through a breach first. That's Point 5.</li>
-    </ul>
+    <p>Teach this early and with the face-up deck from step 1. It's the thing that makes Aeon's End different from every other deck-builder, and anyone who has played one will make the wrong assumption unless you stop them.</p>
 
-    <p>In the middle of the table sits the <strong>supply</strong>: 9 piles of cards everyone can buy from, usually about 3 gems, 2 relics and 4 spells. Spend Aether, take the top card of a pile, and it goes straight onto <strong>top of your discard pile</strong>, not into your hand. You'll use it in a future turn, not this one.</p>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"You start with ten cards in an exact order. Mostly <strong>crystals</strong>, which are money, and <strong>sparks</strong>, which deal one damage."</p>
+      <p>"When your deck runs out, you don't shuffle. You <strong>flip your discard pile over</strong> and that's your new deck, in the same order. And at the end of your turn, you put your cards on the discard pile <strong>in any order you like</strong>."</p>
+      <p>"So nothing is luck. You're setting up your future hands, five turns ahead."</p>
+    </div>
+
+    <div class="beat show">
+      <b>Show</b>
+      <p>Sweep the face-up deck into a discard pile, flip it, and deal the top five. Then do it again having put two sparks together, and show they come back together.</p>
+    </div>
+
+    <div class="beat ask">
+      <b>The question you'll get</b>
+      <p class="q">"Wait, never? Not even once?"</p>
+      <p>Never. Say it twice if you need to. Experienced deck-builder players will try to shuffle on their first loop.</p>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>Gems and relics do their thing instantly. Spells are the ones with the delay, and the delay is the whole game.</p>
+      <span class="k">Check before moving on</span>
+      <p>Ask: "Your deck runs out. What do you do?" You want "flip the discard pile", with no hands reaching to shuffle.</p>
     </div>
   </section>
 
-  <!-- ===== POINT 5 ===== -->
-  <section class="breach" style="animation-delay:.2s">
+  <!-- ===== STEP 5 ===== -->
+  <section class="breach">
     <div class="glyph"><span>V</span></div>
-    <div class="label">Point 05 · The signature move</div>
-    <h2>Breaches: load the spell this turn, fire it next turn.</h2>
+    <div class="label">Step 05 · The supply</div>
+    <h2>Three kinds of card in the market, and only one is complicated.</h2>
 
-    <p>Each mage has <strong>four breaches</strong> next to their board. Some start open, the rest start closed. To attack, you <strong>prep</strong> a spell (lay the spell card face up on an open breach) and then it just sits there. You <strong>cast</strong> it at the start of your <em>next</em> turn.</p>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"<strong>Gems</strong> make <strong>Aether</strong>, our money. Unspent Aether disappears at the end of your turn. <strong>Relics</strong> do something useful once and they're done. <strong>Spells</strong> are your damage, and they're special. I'll show you why next."</p>
+      <p>"Buy a card and it goes on top of your discard pile, not into your hand. You'll use it later, not this turn."</p>
+    </div>
 
-    <p>So every attack you make is a decision you made a turn ago. That's the tension of the whole game.</p>
+    <div class="beat show">
+      <b>Show</b>
+      <p>Point at one pile of each type. Read one card's cost and effect out loud, a gem, so they hear what "gain 2 Aether" sounds like.</p>
+    </div>
 
-    <p>Closed breaches can be dealt with two ways, and both cost Aether:</p>
-    <ul>
-      <li><strong>Focus</strong> (cheap): rotate the breach 90° clockwise. Progress is permanent, and four rotations opens it for good. Bonus: you may prep a spell to it <em>this turn only</em>.</li>
-      <li><strong>Open</strong> (expensive): flip it fully open right now, forever.</li>
-    </ul>
-
-    <p>One catch: a spell sitting on a proper <strong>open</strong> breach can wait as long as you like: hold it for the perfect moment. A spell prepped to a breach you only <strong>focused</strong> is unstable and <span class="bad">must</span> be cast on your next turn.</p>
+    <div class="beat park">
+      <b>Hold back for now</b>
+      <p>Reading every card in the market. Let each player read the supply during their own first main phase. <span class="when">They'll ask about cards when they can afford them.</span></p>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>Breaches are your gun barrels. More open breaches = more spells in the air at once. Getting a second and third breach open early is usually a great idea.</p>
+      <span class="k">Check before moving on</span>
+      <p>Ask: "You buy a spell. Where does it go?" Top of your discard pile.</p>
     </div>
   </section>
 
-  <!-- ===== POINT 6 ===== -->
-  <section class="breach" style="animation-delay:.25s">
+  <!-- ===== STEP 6 ===== -->
+  <section class="breach">
     <div class="glyph"><span>VI</span></div>
-    <div class="label">Point 06 · Your turn</div>
-    <h2>Cast, then spend, then draw. Same three steps every time.</h2>
+    <div class="label">Step 06 · Breaches</div>
+    <h2>Load a spell this turn, fire it next turn. Show it with a real spell.</h2>
 
-    <ul>
-      <li><strong>1. Casting phase.</strong> Cast the spells prepped on your breaches and deal the damage. Spells on unstable (focused) breaches must be cast now; spells on open breaches are your choice. Cast spells go to your discard pile.</li>
-      <li><strong>2. Main phase.</strong> The busy part: do any of these, any number of times, in any order: play gems and relics for Aether, buy cards from the supply, focus or open breaches, charge your ability, and prep spells from your hand onto breaches.</li>
-      <li><strong>3. Draw phase.</strong> Everything you played, plus anything still in your hand, goes on top of your discard pile <strong>in the order you choose</strong>. Then draw back up to 5 cards.</li>
-    </ul>
+    <p>This is the hardest step and the one worth the most time. Use a player's actual mat.</p>
 
-    <p>Notice that step 3 is where Point 2 pays off. That "in the order you choose" is not filler: it's the single most skill-heavy moment of your turn.</p>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"You can't just play a spell. You put it on one of your <strong>breaches</strong> (we call that <strong>prepping</strong>) and it fires at the start of your <strong>next</strong> turn. Every attack you make, you decided a turn ago."</p>
+      <p>"Some breaches start closed. You can pay Aether to <strong>focus</strong> one: turn it a quarter. Four turns and it opens for good, and when you focus it you can use it this turn. Or pay more to <strong>open</strong> it outright."</p>
+      <p>"One catch. A spell on a breach that's properly open can wait as long as you like. A spell on a breach you only focused <strong>has to fire</strong> next turn."</p>
+    </div>
+
+    <div class="beat show">
+      <b>Show</b>
+      <p>Put a spark on the open breach of the nearest mat. Then turn a closed breach one quarter and put a second spark on it. Point at each: "this one can wait, this one can't."</p>
+    </div>
+
+    <div class="beat ask">
+      <b>The question you'll get</b>
+      <p class="q">"Can I prep more than one spell on a breach?"</p>
+      <p>No, one per breach. That's why more open breaches means more damage, and why opening them matters.</p>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>Fire what you loaded. Shop and reload. Stack your discard pile like you're setting a trap for future-you.</p>
+      <span class="k">Check before moving on</span>
+      <p>Ask: "You prep a spell now. When does it hit?" Start of your next turn.</p>
     </div>
   </section>
 
-  <!-- ===== POINT 7 ===== -->
-  <section class="breach" style="animation-delay:.3s">
+  <!-- ===== STEP 7 ===== -->
+  <section class="breach">
     <div class="glyph"><span>VII</span></div>
-    <div class="label">Point 07 · The monster's turn</div>
-    <h2>The nemesis doesn't think. It just gets worse.</h2>
+    <div class="label">Step 07 · A turn</div>
+    <h2>Cast, then spend, then draw. Walk one whole turn with someone's real hand.</h2>
 
-    <p>When a nemesis turn order card flips, three things happen in order:</p>
-    <ul>
-      <li><strong>Unleash</strong>: the nemesis mat has one signature nasty effect that triggers every single nemesis turn. It's different for each monster.</li>
-      <li><strong>Resolve what's already on the table</strong>: minions attack again, and every power card ticks down one token.</li>
-      <li><strong>Flip the top nemesis card</strong> and resolve it.</li>
-    </ul>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"Every turn is three steps. <strong>One</strong>: cast what's on your breaches. <strong>Two</strong>: the main part. Play gems for Aether, buy, focus or open breaches, charge your power, prep spells, in any order. <strong>Three</strong>: everything you used and anything left in your hand goes on your discard pile, <strong>in the order you choose</strong>, and you draw up to five."</p>
+    </div>
 
-    <p>That flipped card is one of three types:</p>
-    <ul>
-      <li><span class="bad">Attack</span>: happens right now, then gets discarded. Usually damage to Gravehold or to a mage.</li>
-      <li><span class="bad">Minion</span>: a smaller creature that stays on the table with its own life total and hurts you <em>every</em> nemesis turn until you kill it. Your spells can target minions instead of the boss.</li>
-      <li><span class="bad">Power</span>: a doomsday timer. It arrives with a number of tokens, loses one per nemesis turn, and when it hits zero something horrible happens. Some can be cancelled early if you meet a condition.</li>
-    </ul>
+    <div class="beat show">
+      <b>Show</b>
+      <p>Take the player to your left through their opening hand without committing to anything. Play their crystals, count the Aether out loud, and show two or three things it could buy. Then pause on step three and say, "this is the moment that matters most: the order you stack these in."</p>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>Powers are countdowns, minions are leaks, attacks are punches. Ignoring a countdown feels fine right up until it doesn't.</p>
+      <span class="k">Check before moving on</span>
+      <p>Ask: "What do you do with cards you didn't play?" They go on the discard pile too, in your chosen order.</p>
     </div>
   </section>
 
-  <!-- ===== POINT 8 ===== -->
-  <section class="breach" style="animation-delay:.35s">
+  <!-- ===== STEP 8 ===== -->
+  <section class="breach">
     <div class="glyph"><span>VIII</span></div>
-    <div class="label">Point 08 · Your special move</div>
-    <h2>Every mage has one signature ability, and you have to save up for it.</h2>
+    <div class="label">Step 08 · Who goes next</div>
+    <h2>Show the turn order deck, then ask the table what could go wrong.</h2>
 
-    <p>Your mage board has a unique ability with a charge cost. During your main phase you may spend <strong>2 Aether to gain 1 charge token</strong> (once per turn). Once you've stacked up enough charges, discard them all to fire the ability.</p>
+    <p>After step 4 they know their own decks are predictable. This step is the twist: the turn order isn't. Let them find the danger themselves.</p>
 
-    <p>These are the game-swinging moments: healing Gravehold, blasting every minion at once, letting a teammate cast a spell out of nowhere. Many abilities can be used on <em>anyone's</em> turn, which makes them perfect emergency buttons, so it's often better to sit on a fully charged ability than to spend it the second it's ready.</p>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"There's no fixed turn order. This little deck has our cards and <strong>two nemesis cards</strong>. We flip one, whoever it shows takes a turn, then we flip the next. When it's empty, we shuffle and start again."</p>
+      <p>Then ask: <strong>"What's the worst thing that could happen?"</strong> Wait. Someone will get there: both nemesis cards in a row. Two monster turns back to back, maybe one at the end of a cycle and one at the start of the next.</p>
+    </div>
+
+    <div class="beat show">
+      <b>Show</b>
+      <p>Fan the turn order cards face up so they see the two nemesis cards, then shuffle it face down in front of them.</p>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>It's your ultimate. Charge it early, hold it, and use it on the turn everything is about to go wrong.</p>
+      <span class="k">Check before moving on</span>
+      <p>Ask: "The nemesis just went. Are we safe?" You want "...not necessarily."</p>
     </div>
   </section>
 
-  <!-- ===== POINT 9 ===== -->
-  <section class="breach" style="animation-delay:.4s">
+  <!-- ===== STEP 9 ===== -->
+  <section class="breach">
     <div class="glyph"><span>IX</span></div>
-    <div class="label">Point 09 · Getting hurt</div>
-    <h2>You're the shield. Being knocked out is bad, but it isn't the end.</h2>
+    <div class="label">Step 09 · The monster's turn</div>
+    <h2>Teach the nemesis turn in one sentence, and the three card types in three.</h2>
 
-    <p>Every nemesis card tells you exactly who takes the damage: Gravehold, one mage, or everyone. When a mage hits <strong>0 life</strong>, they become <span class="bad">exhausted</span>, and all of this happens:</p>
-    <ul>
-      <li>Gravehold immediately suffers 2 damage.</li>
-      <li>That mage destroys one of their own breaches, along with any spell prepped on it.</li>
-      <li>They lose all their charge tokens.</li>
-      <li>They can never gain life again for the rest of the game.</li>
-    </ul>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"On its turn the nemesis does its signature move from this mat, everything it already has in play acts, and then it flips a card."</p>
+      <p>"An <strong>attack</strong> happens now and goes away. A <strong>minion</strong> stays and hurts us every nemesis turn until we kill it, and we can aim spells at it. A <strong>power</strong> is a countdown: it loses a token every nemesis turn, and at zero something terrible happens."</p>
+    </div>
 
-    <p>But they <strong>keep taking turns</strong>: buying, prepping, casting, all of it. The catch is that from then on, any damage they would take is <span class="bad">doubled and dealt to Gravehold instead</span>. Which is why an exhausted mage is a slow bleed the whole team pays for.</p>
+    <div class="beat show">
+      <b>Show</b>
+      <p>Read the nemesis mat's unleash text aloud. Don't flip a nemesis card for a demo; the first real one does that job, and you'll read it together.</p>
+    </div>
 
-    <p>Still, with 10 life each and a city on 30, mages are the cheaper resource. Soaking a hit yourself to spare Gravehold is often correct.</p>
+    <div class="beat park">
+      <b>Hold back for now</b>
+      <p>That the deck gets harder as it goes (the tiers), and the specific nemesis's extra rules beyond its unleash. <span class="when">Mention the tiers when the first tier 2 card flips.</span></p>
+    </div>
 
     <div class="plain">
-      <span class="k">In plain words</span>
-      <p>Take hits early to protect the city. Just don't get so used to it that you hit zero, because after that you're a liability.</p>
+      <span class="k">Check before moving on</span>
+      <p>Ask: "Which is the scary one if we ignore it?" Either powers or minions is right. Both is better.</p>
     </div>
   </section>
 
-  <!-- ===== POINT 10 ===== -->
-  <section class="breach" style="animation-delay:.45s">
+  <!-- ===== STEP 10 ===== -->
+  <section class="breach">
     <div class="glyph"><span>X</span></div>
-    <div class="label">Point 10 · How to not lose your first game</div>
-    <h2>Six things new mages get wrong.</h2>
+    <div class="label">Step 10 · Powers and pain</div>
+    <h2>Each player reads their own power; you explain the two ideas around it.</h2>
 
-    <ul>
-      <li><strong>Buy a better gem early.</strong> A deck full of 1-Aether Crystals can never afford the good spells. Money first, muscle second.</li>
-      <li><strong>Get a second breach open fast.</strong> One open breach means one spell per turn forever. That's not enough damage to win.</li>
-      <li><strong>Don't buy something just because you have the Aether.</strong> A junk card is in your deck permanently, clogging every future hand.</li>
-      <li><strong>Kill minions.</strong> They look small. They hit every single nemesis turn, and they add up faster than the boss does.</li>
-      <li><strong>Read the power countdowns out loud.</strong> Say what's going to happen and in how many turns, so the whole table is planning around the same clock.</li>
-      <li><strong>Talk constantly.</strong> It's co-op. Tell people what's prepped, what your ability does and when you'll fire it. The game is genuinely balanced expecting you to coordinate.</li>
-    </ul>
+    <p>Don't read four mage abilities aloud yourself. Hand that to each player: they'll remember their own far better than yours.</p>
+
+    <div class="beat say">
+      <b>Say</b>
+      <p>"Each of you has a special ability on your mat. In your main phase you can pay <strong>2 Aether for 1 charge</strong>, once a turn. When you have enough, you can fire it, and many can be fired on someone else's turn. Read yours out to us now."</p>
+      <p>"And on getting hurt: the city has 30, we have 10. Taking a hit yourself to protect the city is often right. Just don't hit zero, because then you start costing the city instead."</p>
+    </div>
+
+    <div class="beat park">
+      <b>Hold back for now</b>
+      <p>The full rules for an <strong>exhausted</strong> mage (losing a breach and charges, damage doubling onto Gravehold). <span class="when">Explain them the first time a mage drops to 3 or less.</span></p>
+    </div>
 
     <div class="plain">
-      <span class="k">The one-sentence version</span>
-      <p>Stack your discard pile on purpose, open your breaches early, and always play like the nemesis is about to take two turns in a row, because sooner or later, it will.</p>
+      <span class="k">Check before moving on</span>
+      <p>Go round the table: "When would you use yours?" Any answer with a moment in it ("when the city's in trouble") is good.</p>
     </div>
   </section>
 
-  <section class="breach" style="animation-delay:.5s">
-    <div class="glyph"><span>✦</span></div>
-    <div class="label">Field manual complete</div>
-    <h2>That's the whole game. Everything else is just cards.</h2>
-    <p>Genuinely, those ten points cover the rules. Every mage, spell, and nemesis you meet from here is a variation on what's above, and the box has a rulebook if a specific card ever argues with you.</p>
-    <p>Gravehold is counting on you. Try not to mention that the city has 30 life and you have 10.</p>
+  <!-- ===== STEP 11 ===== -->
+  <section class="breach">
+    <div class="glyph"><span>XI</span></div>
+    <div class="label">Step 11 · Three warnings</div>
+    <h2>Give three tips out loud, and then stop teaching.</h2>
+
+    <div class="beat say">
+      <b>Say</b>
+      <p>"One: <strong>buy a better gem early</strong>. Crystals alone never afford the good spells."</p>
+      <p>"Two: <strong>open a second breach soon</strong>. One spell a turn won't kill anything."</p>
+      <p>"Three: <strong>kill minions and read the countdowns out loud</strong>. Small threats add up faster than the boss does."</p>
+    </div>
+
+    <div class="beat trap">
+      <b>Where co-op teaches go wrong</b>
+      <p>The experienced player tells everyone what to do on every turn. It wins the first game and loses the table. Offer options and ask questions; let each player make their own call, even a weaker one.</p>
+    </div>
+
+    <div class="plain">
+      <span class="k">Check before moving on</span>
+      <p>None. Flip the first turn order card.</p>
+    </div>
   </section>
 
-  <footer>10 of 10 · All breaches open · <a href="../">back to the shelf</a></footer>
+  <!-- ===== STEP 12 ===== -->
+  <section class="breach">
+    <div class="glyph"><span>XII</span></div>
+    <div class="label">Step 12 · Coach the first round</div>
+    <h2>Play one full cycle of the turn order deck with everyone thinking out loud.</h2>
+
+    <p>The first cycle is the rest of the teach. Read every nemesis card aloud the moment it flips, and say who it hurts. Then watch for these:</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>You see</th><th>Say</th></tr></thead>
+        <tbody>
+          <tr><td>Someone reaching to shuffle</td><td class="cue">"Flip it. Same order as you put them in."</td></tr>
+          <tr><td>Discards dropped in any old order</td><td class="cue">"What do you want your next hand to look like?"</td></tr>
+          <tr><td>A spell played straight to the nemesis</td><td class="cue">"Which breach is that going on?"</td></tr>
+          <tr><td>Aether left unspent at end of turn</td><td class="cue">"Could that be a charge, or a focus?"</td></tr>
+          <tr><td>A minion being ignored</td><td class="cue">"How much has that done to us so far?"</td></tr>
+          <tr><td>A power card about to go off</td><td class="cue">"That goes off in one nemesis turn. Who can stop it?"</td></tr>
+          <tr><td>Everyone spending everything</td><td class="cue">"What if the nemesis goes twice?"</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>After the first reshuffle of the turn order deck, step back. Answer questions; stop prompting.</p>
+
+    <div class="plain">
+      <span class="k">The whole teach in one line</span>
+      <p>Three health bars, the deck that never shuffles, spells that fire a turn late, and a turn order nobody controls. Let them discover the double nemesis turn, park exhaustion until it's close, and coach the first cycle.</p>
+    </div>
+  </section>
+
+  <footer>A teaching guide · 12 steps · <a href="../">back to the shelf</a></footer>
 
 </div>
 </body>

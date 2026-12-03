@@ -17,7 +17,7 @@ your first game.
 | `games/arkham-horror-lcg.html` | Arkham Horror: The Card Game, 15 points, complete |
 | `games/spirit-island.html` | Spirit Island, 12 pieces, complete |
 | `games/troyes.html` | Troyes, 14 chapters, complete |
-| `games/aeons-end.html` | Aeon's End, 10 points, complete |
+| `games/aeons-end.html` | Aeon's End, 12-step teacher's guide |
 | `games/obsession.html` | Obsession, 22 points, complete |
 | `games/paperback.html` | Paperback, 10 points, complete |
 | `games/fate-of-the-fellowship.html` | The Lord of the Rings: Fate of the Fellowship, 14 points, complete |
@@ -30,7 +30,7 @@ your first game.
 | `games/taverns-of-tiefenthal.html` | The Taverns of Tiefenthal, 14 points, complete, with the exact rules folded in |
 | `games/patchwork.html` | Patchwork, 12 points, complete |
 | `games/parks.html` | PARKS (first edition), 14 points, complete |
-| `games/power-grid.html` | Power Grid, 13-step teacher's guide (pilot of the new format) |
+| `games/power-grid.html` | Power Grid, 13-step teacher's guide |
 | `games/ra.html` | Ra, 14 points, complete |
 | `games/root.html` | Root, 16 points, complete |
 | `games/sleeping-gods-distant-skies.html` | Sleeping Gods: Distant Skies, 14 points, complete |
@@ -94,7 +94,7 @@ The thing that makes these work is the format, so keep it:
 - **Explain the why.** Never "you get three actions" alone, always "you get three
   actions, it's never enough, and that's the game."
 - **Teach the concept, not the rulebook.** Use whatever real numbers make an idea
-  concrete, and stop there. No setup checklists, no edge cases, no rulebook
+  concrete, and stop there. No edge cases, no rulebook
   citations: the publisher's rulebook does that job better and the reader has one.
 - **Second person, plain words.** No jargon before it's defined. Say "monster", not
   "non-player enemy unit".
@@ -111,7 +111,7 @@ learned one page can read them all. `arkham-horror-lcg.html` works this way.
 **Bring your own.** If the game deserves a different shape on the page, write a
 self-contained page with its own `<style>` block. `spirit-island.html` is a vertical
 spine of numbered entries; `troyes.html` is a parchment chronicle with a cathedral
-progress bar; `aeons-end.html` is a run of glowing breaches in the Void;
+progress bar; `aeons-end.html` is a run of glowing breaches in the Void, one per teaching step;
 `obsession.html` is a single card you deal through from a servants' bell board;
 `paperback.html` is a stack of pulp novels on a shelf; `glass-road.html`
 hands you two working production wheels to spin; `through-the-ages.html` fills a
