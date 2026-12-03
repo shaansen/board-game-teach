@@ -14,7 +14,7 @@ your first game.
 | --- | --- |
 | `index.html` | The shelf: the landing page, with a search box that filters the briefings |
 | `games/architects-of-the-west-kingdom.html` | Architects of the West Kingdom, 12-step teacher's guide |
-| `games/arkham-horror-lcg.html` | Arkham Horror: The Card Game, 15 points, complete |
+| `games/arkham-horror-lcg.html` | Arkham Horror: The Card Game, 13-step teacher's guide |
 | `games/spirit-island.html` | Spirit Island, 12 pieces, complete |
 | `games/troyes.html` | Troyes, 14 chapters, complete |
 | `games/aeons-end.html` | Aeon's End, 12-step teacher's guide |
