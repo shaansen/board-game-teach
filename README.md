@@ -36,7 +36,7 @@ your first game.
 | `games/sleeping-gods-distant-skies.html` | Sleeping Gods: Distant Skies, 14 points, complete |
 | `games/camel-up.html` | Camel Up (second edition), 13-step teacher's guide |
 | `games/castles-of-burgundy.html` | The Castles of Burgundy, 13-step teacher's guide |
-| `games/death-on-the-cards.html` | Agatha Christie's Death on the Cards, 14 points, complete |
+| `games/death-on-the-cards.html` | Agatha Christie's Death on the Cards, 13-step teacher's guide |
 | `games/wyrmspan.html` | Wyrmspan, 14 points, complete |
 | `games/lost-ruins-of-arnak.html` | Lost Ruins of Arnak, 14 points, complete |
 | `games/the-manhattan-project.html` | The Manhattan Project, 14 points, complete |
@@ -121,7 +121,7 @@ point with the faction it belongs to; `castles-of-burgundy.html` fills a honeyco
 estate in the rail, one hex per teaching step;
 `architects-of-the-west-kingdom.html` sends a worker out of the crew in the rail for every teaching step;
 `camel-up.html` races five camels down the rail, one die per teaching step, stacking as they go;
-`death-on-the-cards.html` burns one card off the draw pile per point until the murderer escapes;
+`death-on-the-cards.html` burns one card off the draw pile per teaching step until the murderer escapes;
 `power-grid.html` wires up and lights one city per teaching step, with a minute marker for pacing;
 `ra.html` sends the sun across the sky once per epoch as you read;
 `patchwork.html` sews one quilt square into the rail per point;
