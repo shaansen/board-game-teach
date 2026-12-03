@@ -13,7 +13,7 @@ your first game.
 | Path | What it is |
 | --- | --- |
 | `index.html` | The shelf: the landing page, with a search box that filters the briefings |
-| `games/architects-of-the-west-kingdom.html` | Architects of the West Kingdom, 14 points, complete |
+| `games/architects-of-the-west-kingdom.html` | Architects of the West Kingdom, 12-step teacher's guide |
 | `games/arkham-horror-lcg.html` | Arkham Horror: The Card Game, 15 points, complete |
 | `games/spirit-island.html` | Spirit Island, 12 pieces, complete |
 | `games/troyes.html` | Troyes, 14 chapters, complete |
@@ -119,8 +119,7 @@ bank of population cubes as you read; `seasons.html` turns a season wheel in the
 rail; `taverns-of-tiefenthal.html` chalks up a bar tab; `root.html` tints each
 point with the faction it belongs to; `castles-of-burgundy.html` fills a honeycomb
 estate in the rail, one hex per point;
-`architects-of-the-west-kingdom.html` sends a worker out of the crew in the rail for
-every point;
+`architects-of-the-west-kingdom.html` sends a worker out of the crew in the rail for every teaching step;
 `camel-up.html` races five camels down the rail, one die per point, stacking as they go;
 `death-on-the-cards.html` burns one card off the draw pile per point until the murderer escapes;
 `power-grid.html` wires up and lights one city per teaching step, with a minute marker for pacing;

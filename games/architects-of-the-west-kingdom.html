@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Architects of the West Kingdom: Learn It Properly</title>
-<meta name="description" content="Learn what Architects of the West Kingdom actually is: fourteen points on the twenty workers you never get back, the neighbours who take them, and the virtue you are only judged on at the end.">
+<title>Architects of the West Kingdom: Teach It Properly</title>
+<meta name="description" content="How to teach Architects of the West Kingdom to a table that has never played: a twelve-step script with setup, what to say, what to point at, and how to coach the first turns.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -135,6 +135,19 @@ table{border-collapse:collapse;width:100%;min-width:440px;font-size:17px}
 th,td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600}
 td.n{font-family:var(--mono);color:var(--azure)}
+/* teach beats */
+.beat{margin:22px 0;max-width:62ch;padding:14px 20px 14px 18px;border-left:3px solid}
+.beat > b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.beat p{margin:0 0 10px}
+.beat p:last-child{margin:0}
+.beat ol{margin:0;padding-left:22px}
+.beat ol li{margin:0 0 8px}
+.say{border-color:var(--azure);background:var(--azure-pale)}
+.say > b{color:var(--azure)}
+.setup{border-color:var(--gold);background:rgba(255,252,244,.6)}
+.setup > b{color:var(--ink-2)}
+.do{font-family:var(--mono);font-size:.78em;color:var(--moss);letter-spacing:.02em}
+td.cue{font-style:italic}
 footer{margin:64px 0 0;padding-top:24px;border-top:3px double var(--line);color:var(--dim);font-size:16px}
 a{color:var(--azure)}
 @media(max-width:620px){body{font-size:18px}#crew{max-width:200px;height:26px}}
@@ -148,7 +161,7 @@ a{color:var(--azure)}
   <div class="rail-in">
     <span class="rail-lab">workers sent out</span>
     <svg id="crew" viewBox="0 0 300 30" role="img" aria-label="Progress through the briefing" preserveAspectRatio="xMinYMid meet"></svg>
-    <span class="rail-count" id="count">1 / 14</span>
+    <span class="rail-count" id="count">1 / 12</span>
   </div>
 </div>
 
@@ -157,57 +170,61 @@ a{color:var(--azure)}
 <a class="backlink" href="../">&larr; the shelf</a>
 
 <header class="top">
-  <p class="eyebrow">Learn it properly &middot; 14 points</p>
+  <p class="eyebrow">Teach it properly &middot; 12 steps &middot; about 15 minutes</p>
   <h1><small>Architects of the</small>West Kingdom</h1>
-  <p class="lede">Twenty workers, one placed per turn, and no round ever ends to give them back. The person who takes them off the board is sitting opposite you, and they are doing you a favour by accident.</p>
+  <p class="lede">A script for whoever is teaching: what to say, what to point at, what to leave until it comes up, and how to coach the first turns.</p>
 </header>
 
 <article class="pt">
-  <p class="num"><b>1</b> The big picture</p>
-  <h2>A worker placement game where nothing is blocked and nothing comes back on its own.</h2>
+  <p class="num"><b>1</b> Before they sit down</p>
+  <h2>Set up in advance, and seed each location so you can point at it.</h2>
 
-  <p>You are a royal architect in the Carolingian west, around 850 AD, competing to build landmarks for a king who is not paying much attention. Points come from <strong>buildings you construct</strong> and <strong>levels of the cathedral you fund</strong>, with a trickle from gold, marble and silver at the end.</p>
+  <div class="beat setup">
+    <b>Set up</b>
+    <ol>
+      <li><strong>Board:</strong> cover or uncover the Guildhall spaces for your player count, as the rulebook shows. Fewer players, fewer spaces, same length of game.</li>
+      <li><strong>Black Market:</strong> shuffle its cards and lay out the first offers on the three spaces.</li>
+      <li><strong>Apprentices:</strong> shuffle and deal the Workshop row face up.</li>
+      <li><strong>Cathedral:</strong> shuffle the reward cards and place them beside the levels.</li>
+      <li><strong>Players:</strong> a player board, 20 workers and the starting silver and goods for their seat, from the rulebook's table. Every virtue marker goes on <strong>7</strong>.</li>
+      <li><strong>Building plans:</strong> each player drafts their starting three.</li>
+    </ol>
+  </div>
 
-  <p>Two things make it unlike the worker placement game you have played before. First, <strong>locations are not exclusive</strong>. Everyone can pile onto the forest at once, and the more of your own workers stand there, the more wood you take. Nobody can block you out of a space.</p>
+  <p>Then put a spare worker or two of an unused colour beside the board. You'll use them to demo stacking and capture without touching anyone's real crew.</p>
+</article>
 
-  <p>Second, and this is the whole game: <strong>there are no rounds</strong>. No phase ever comes along to hand your workers back. You have twenty of them, you place one per turn, and once one is standing in the forest it stands there until somebody physically removes it. Usually that somebody is an opponent, hiring thugs at the Town Centre to march your crew off the board.</p>
+<article class="pt">
+  <p class="num"><b>2</b> The pitch</p>
+  <h2>Name the scoring and the twist in the same minute.</h2>
 
-  <p>Running alongside all of it is a <strong>virtue track</strong>. Shortcuts are freely available: rob the tax pot, deal on the black market, throw people in prison for pocket money. None of it is punished when you do it. All of it is judged in one lump at the end.</p>
-
-  <p class="aside">You are not fighting for spaces, because there are always spaces. You are fighting over labour, over the small pot of tax silver, and over how many turns are left before the Guildhall fills up and the game stops.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Workers are not a renewable resource on a timer. They are <strong>capital you invest and then have to go and recover</strong>. Every other rule in the game is downstream of that.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"We're architects for a king. We score by putting up <strong>buildings</strong> and by funding the <strong>cathedral</strong>. Along the way we'll be tempted to cut corners, and how honest we were, our <strong>virtue</strong>, is judged once, at the very end."</p>
+    <p>"The game ends when the Guildhall fills up. <span class="do">[Point at it.]</span> Every building and every cathedral level puts a worker there, so the more we score, the sooner it ends."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>2</b> Your turn</p>
-  <h2>Place one worker. That is the entire turn.</h2>
+  <p class="num"><b>3</b> A turn</p>
+  <h2>One worker per turn, and no round ever gives it back.</h2>
 
-  <p>On your turn you take one worker from your player board, put it on a location, and resolve that location. Then it is the next player's turn. There is no second action, no bonus phase, no card play step. A four player game is four people each doing that, over and over, for about a hundred turns between them.</p>
-
-  <p>Because the turn is so small, the game is fast at the table and slow in your head. The only decision you ever make is <em class="t">where</em>, and the reason that is hard is that every placement is also a commitment: that worker is out of your hand for a long time, possibly forever.</p>
-
-  <h3>The one exception</h3>
-  <p>If you start your turn with <strong>no workers left on your board</strong>, your entire turn is spent walking one worker home from the main board, and you do not get to place it until next turn. You cannot fetch one from the Guildhall, the Black Market, the Prison, or from an opponent's board, so it has to come from a location you actually wanted it standing in.</p>
-
-  <p>That turn is the worst turn in the game. You spend a full turn to undo a previous turn and gain nothing. New players walk into it around the middle of the game, having placed nineteen workers without ever thinking about how any of them get back.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Running out of workers is not a soft limit, it is a <strong>penalty turn</strong>. Plan your recovery before you are down to your last two.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Hold up your twenty workers.]</span> "Your turn is tiny: put one worker on a location and do what it says. That's it. Nobody gets blocked; we can all pile onto the same spot."</p>
+    <p>"But there are no rounds, so nothing ever hands your workers back. Once a worker is out there, it stays until somebody removes it. Remember that; it's the whole game."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>3</b> Worker investment</p>
-  <h2>The second worker at a location is worth more than the first one was.</h2>
+  <p class="num"><b>4</b> Stacking</p>
+  <h2>Show that the second worker pays more than the first.</h2>
 
-  <p>The four resource locations pay you by <strong>how many of your own workers are standing there once you have placed</strong>, opponents' workers being irrelevant. Your first worker in the forest gets 1 wood. Your second gets 2 wood. Your third gets 3 wood. You are not paid for the trip, you are paid for the size of the crew.</p>
-
-  <p>That single rule creates the tension the whole game runs on. Spreading one worker across four locations is four turns for four items. Stacking four workers into one location is four turns for ten items. Concentration is dramatically better, and concentration is exactly what makes a fat, tempting target for the neighbour with a purse of silver.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"The resource spots pay for how many of <strong>your own</strong> workers are standing there. <span class="do">[Place a spare worker in the forest.]</span> One worker, one wood. <span class="do">[Place a second.]</span> Two workers, two wood. Four turns spread over four spots each pay a little. Four turns stacked in the forest pay one, two, three, four: ten wood."</p>
+    <p>"Forest is wood, the quarry stone, the silversmith silver, and the mines clay or gold. Gold is a point each at the end."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 760 250" role="img" aria-labelledby="inv-t inv-d">
@@ -254,30 +271,18 @@ a{color:var(--azure)}
     </svg>
     <figcaption>THE SAME FOUR TURNS. THE STACK PAYS NEARLY DOUBLE AND ADVERTISES ITSELF.</figcaption>
   </figure>
-
-  <div class="scroll"><table>
-    <tr><th>Location</th><th>What you take</th><th>The shape of it</th></tr>
-    <tr><td>Forest</td><td class="n">1 wood per worker there</td><td>Cheapest bulk material, wanted by almost every building</td></tr>
-    <tr><td>Quarry</td><td class="n">1 stone, plus 1 per worker</td><td>Stone and wood are also the cathedral's lower levels</td></tr>
-    <tr><td>Silversmith</td><td class="n">1 silver, plus 1 per worker</td><td>Silver is not points, it is permission: apprentices, captures, debts</td></tr>
-    <tr><td>Mines</td><td class="n">clay: 1 plus 1 per worker<br>or gold: 1 per 2 workers</td><td>Pick one, never both. Gold is 1 VP each and wanted by the best buildings</td></tr>
-  </table></div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Returns grow with the size of the crew, so <strong>a location you visit once was probably a wasted turn</strong>. Go somewhere with intent, or do not go.</p>
-  </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>4</b> Capture</p>
-  <h2>The main way workers come home is that somebody takes them.</h2>
+  <p class="num"><b>5</b> Getting them back</p>
+  <h2>Teach capture as the reload button, not an attack.</h2>
 
-  <p>The Town Centre is where you hire locals to seize workers. For each of your own workers standing at the Town Centre, you may spend 1 silver to <strong>capture one whole colour group from one location</strong>: not one worker, the entire stack of that colour standing there. Captured workers of another colour go onto the top of your player board, where they sit as hostages.</p>
-
-  <p>Now the part that reframes the game. <strong>You may capture your own workers</strong>, and when you do they go straight back into your supply, ready to place again. That is not a spiteful move, it is the standard recall action. You spend one turn and a coin, and four workers walk home in a single trip.</p>
-
-  <p>So the loop is: invest workers into a stack, harvest the growing returns for as long as you can stand it, then spend one turn at the Town Centre to bring the whole stack back. The stack is both your income and your labour pool.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"So how do workers come home? The <strong>Town Centre</strong>. For each of your workers there, pay one silver to capture a whole stack of one colour from one location. <span class="do">[Lift both spare workers out of the forest.]</span> If it's your own stack, they go straight back to your board. One turn, four workers home."</p>
+    <p>"If it's someone else's, they sit on your board as prisoners. Later, at the <strong>Guardhouse</strong>, you can jail them for a silver each, or free your own from jail, or buy back your workers from other players."</p>
+    <p>"If you ever start a turn with no workers at all, you spend the whole turn walking one home. It's the worst turn in the game, so recall before you run dry."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 760 300" role="img" aria-labelledby="cyc-t cyc-d">
@@ -336,49 +341,18 @@ a{color:var(--azure)}
     <figcaption>FOUR PLACES A WORKER CAN BE. ONLY ONE OF THEM IS PERMANENT.</figcaption>
   </figure>
 
-  <p>With two or three players you may capture from up to two locations in a turn; with four or more, only one. The first silver you spend on capturing is <strong>tax</strong>, which does not go back to the bank but onto the tax pot, and point 7 explains why that matters.</p>
-
-  <div class="trap">
-    <b>The trap</b>
-    <p>New players read capture as an attack and feel rude doing it. It is mostly logistics. If you never visit the Town Centre you will spend the second half of the game taking penalty turns walking workers home one at a time.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Capturing your own stack is <strong>the efficient way to reload</strong>. Capturing someone else's is a bonus you take on the way past.</p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>5</b> Prison and the Guardhouse</p>
-  <h2>Hostages are worth a coin each, and the person you took them from has to spend a turn.</h2>
-
-  <p>Captured workers sitting on your board are not points. To cash them in you go to the Guardhouse and <strong>send them to prison, gaining 1 silver each</strong>. It is small money, but it is money you got from someone else's turns.</p>
-
-  <p>The Guardhouse gives you one action for each of your own workers there, from this list:</p>
-
-  <ul class="clean">
-    <li><strong>Jail your hostages</strong>: send all captured workers on your board to the prison, 1 silver each.</li>
-    <li><strong>Bail yourself out</strong>: take all of your own workers out of the prison, free, back onto your board.</li>
-    <li><strong>Ransom</strong>: pay 5 silver, or take a debt and lose 1 virtue, to reclaim all your workers sitting on opponents' boards.</li>
-    <li><strong>Clear a debt</strong>: pay 6 silver to flip one debt card over, which also gains you 1 virtue.</li>
-  </ul>
-
-  <p>So captivity is annoying rather than fatal: your workers come back, but only when you spend a turn on it. The genuine cost is the prison itself, which bites twice. Every two of your workers sitting in prison at the end is <strong>minus 1 VP</strong>, and having three or more of them in there when a Black Market Reset happens costs you virtue, or a debt if you are the worst offender.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Being captured costs you a turn. <strong>Being left in prison costs you points.</strong> Clear the cells before the reckoning, not after.</p>
-  </div>
+  <p class="aside">New players feel rude capturing. Say plainly that capturing your own crew is the normal way to reload, and capturing others' is a bonus on the way past.</p>
 </article>
 
 <article class="pt">
   <p class="num"><b>6</b> Virtue</p>
-  <h2>A dial from 0 to 14 that is not a morality meter. It is a choice of lane.</h2>
+  <h2>Present the track as a choice of lane, not a conscience.</h2>
 
-  <p>Everyone starts at <strong>7</strong>, the exact middle. Dozens of actions nudge you up or down: hire a certain apprentice, build a certain building, rob the tax stand, take a black market deal, pay off a debt. Nothing happens at the moment you move. The track only cashes out at the end, and it cashes out hard, from a fat bonus at the top to a punishing loss at the bottom.</p>
-
-  <p>The clever part is that the track is also a set of gates, and they point in opposite directions:</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"We all start at 7. Lots of actions push you up or down, and nothing happens until the end, when the top pays well and the bottom hurts."</p>
+    <p><span class="do">[Point along the track.]</span> "But it also opens and shuts doors. At 3 or below you stop paying tax, so everything gets cheaper. At 4 or below the cathedral is closed to you. At 10 or above the Black Market won't serve you. Stay at 7 and you get none of it. Pick a direction early."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 760 230" role="img" aria-labelledby="vir-t vir-d">
@@ -423,144 +397,43 @@ a{color:var(--azure)}
     </svg>
     <figcaption>THE GATES POINT BOTH WAYS. THE MIDDLE OF THE TRACK IS THE ONLY PLACE THAT PAYS NOTHING.</figcaption>
   </figure>
-
-  <p>Down at 3 or less you stop paying tax, which makes every apprentice and every capture cheaper for the rest of the game. Up at 10 or more the black market shuts its door to you, but the cathedral and the endgame flags are yours. Sitting at 7 gives you neither the discount nor the bonus.</p>
-
-  <div class="trap">
-    <b>The trap</b>
-    <p>Drifting. Most first games end with two players at 6 or 8, having scored roughly zero from the track while paying full price for everything all game. Pick a direction in the first few turns and lean on it.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Virtue is a <strong>commitment, not a conscience</strong>. Low virtue is a live discount all game; high virtue is a lump sum at the end. Half measures buy neither.</p>
-  </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>7</b> Tax</p>
-  <h2>The honest players fill a pot, and anyone is allowed to walk off with it.</h2>
+  <p class="num"><b>7</b> Tax and the Black Market</p>
+  <h2>Two temptations, taught together, because both pull virtue down.</h2>
 
-  <p>Some costs are marked in red coins. Those are <strong>tax</strong>, and they do not go back to the bank, they go into a space above the Tax Stand. Hiring an apprentice costs 4 silver of which 2 are tax. Your first capture each turn is taxed. Paying off a debt is 6 silver of which 3 are tax.</p>
-
-  <p>The Tax Stand is a location like any other. Put a worker there and you <strong>take every coin in the pot and lose 2 virtue</strong>. Nothing else. Early it might be 5 silver, and by the middle of a busy game it can be a dozen or more, which is an enormous swing for one turn.</p>
-
-  <div class="eg">
-    <b>What that feels like</b>
-    <p>Three players have been hiring apprentices for six turns. The pot is at 11. You are already down at virtue 4, so you were not going to score from the top of the track anyway.</p>
-    <p class="out">One worker, 11 silver, virtue 4 to 2. And now you also stop paying tax entirely.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Some costs are in red coins. That's <strong>tax</strong>, and it piles up here at the Tax Stand. <span class="do">[Point.]</span> Anyone can send a worker there, take the whole pot, and drop 2 virtue."</p>
+    <p>"The <strong>Black Market</strong> has three single spaces with cheap deals, the fastest marble in the game, and each one costs virtue. When the third space fills, the market resets and every worker in it goes to prison. Leaving workers in prison costs points at the end."</p>
   </div>
 
-  <p>This is why the low road is a real strategy rather than a stumble. Falling down the track pays you twice: once in the pot, and once in every tax you never pay again. The cost is a bad number on the flag at the end, so the low player has to convert that silver into buildings fast enough to outrun it.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The pot is a shared clock nobody is watching. <strong>Look at it every turn</strong>, and know who is low enough on virtue not to care about taking it.</p>
-  </div>
+  <p class="aside">Leave out the reset penalties (virtue loss and debt for crowded cells) until the first reset happens; by then they'll have a worker in jail to make it concrete.</p>
 </article>
 
 <article class="pt">
-  <p class="num"><b>8</b> The Black Market</p>
-  <h2>Three chairs, cheap goods, and a raid that empties them into the cells.</h2>
+  <p class="num"><b>8</b> The Workshop and the Storehouse</p>
+  <h2>Apprentices are permission to build. Show one skill icon on a building, then the same icon on an apprentice.</h2>
 
-  <p>The Black Market has exactly three single spaces, unlike everywhere else on the board. One worker per space, first come first served. Each buys a bundle at a discount: silver plus 1 virtue for a fistful of marble, gold and stone, or the pick of any faceup apprentice, or a dig through five building plans to keep the best one.</p>
-
-  <p>These are genuinely good deals, and they are the fastest route to marble in the game. They cost virtue every time, and you are locked out entirely once you sit at 10 or more.</p>
-
-  <h3>The reset</h3>
-  <p>When the third space fills, or when a worker lands on one of the trigger spaces in the Guildhall, there is a <strong>Black Market Reset</strong>. Every worker in the market goes to the prison, and the market refreshes with a new, larger set of offers. Then the accounting: anyone with three or more workers in prison loses a virtue, and whoever has the most in there takes a debt.</p>
-
-  <p>So a black market worker is not stranded, it is <strong>pre-committed to prison</strong>, and the only question is when. If your cells are already crowded, taking the third chair yourself hands you the fine you were trying to avoid.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Every black market deal is a worker you have already sent to jail. Take the deal <strong>when the prison is empty</strong>, and clear the cells before someone fills the third chair.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"At the <strong>Workshop</strong> you hire apprentices or draw building plans. <span class="do">[Point at a skill icon on a building card, then the matching one on an apprentice.]</span> Many buildings need a skill, carpentry, tiling or masonry, and you need an apprentice with it to build them. Your first worker there can only hire from this first column; more workers reach further."</p>
+    <p>"The <strong>Storehouse</strong> is the honest trade desk: turn spare wood and stone into marble, or spare goods into virtue."</p>
   </div>
+
+  <p class="aside">Let each player read their own apprentices when they hire them. Reading the whole row aloud now is the quickest way to lose the table.</p>
 </article>
 
 <article class="pt">
-  <p class="num"><b>9</b> The King's Storehouse</p>
-  <h2>The honest conversion desk: bulk goods into marble, or into virtue.</h2>
+  <p class="num"><b>9</b> Scoring and the clock</p>
+  <h2>Points come from the Guildhall, and every point brings the end closer.</h2>
 
-  <p>The Storehouse pays you one <strong>action per worker you have there</strong>, and you may repeat the same one. The two printed options are to trade 2 of the common goods for 1 virtue, or 3 wood and stone for 1 marble.</p>
-
-  <p>That is the counterweight to the black market. Wood and stone are the things you gather fastest and in the largest heaps, and on their own they only buy the cheaper buildings. The Storehouse turns that surplus into the two things that are otherwise scarce: <strong>marble</strong>, which is 1 VP each and the price of the fancier buildings, and <strong>virtue</strong>, which you can buy in bulk with goods rather than begging for it from cards.</p>
-
-  <p>It is also where several apprentices plug in, adding extra trades to the list, so a Storehouse stack with the right hires becomes a small factory rather than a single conversion.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Virtue is <strong>purchasable</strong>. If you want the top of the track, you do not need to be nice, you need a pile of clay and a few workers standing in the Storehouse.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"A worker in the <strong>Guildhall</strong> either builds a plan from your hand, paying its goods and showing its skills, or climbs the cathedral one level. Only one of us can stand on each cathedral level. Workers placed here never come back."</p>
+    <p>"When the last Guildhall space fills, everyone gets one more turn. Then you score buildings, cathedral level and virtue, plus a point per gold and marble. Lose points for debts and prisoners. Other goods are worth nothing, so spend them."</p>
   </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>10</b> Apprentices</p>
-  <h2>They are not bonuses. They are permission slips.</h2>
-
-  <p>The Workshop does two jobs. The first is hiring apprentices, at 4 silver each, of which 2 is tax. The catch is reach: your <strong>first worker at the Workshop can only hire from the leftmost column</strong>, your second from the first two, and so on, so a deep Workshop stack sees the whole row. In a hurry you can pay 1 silver to shove aside a card you do not want, and whoever hires that card later pockets the coin.</p>
-
-  <p>You may have at most five apprentices at a time, though you can discard one to make room. Some abilities are ongoing, some fire on a Black Market Reset, some add trades at the Storehouse. Several move your virtue the moment you hire them, and discarding does not undo that.</p>
-
-  <p>The part first time players miss: apprentices carry the three <strong>craft skills</strong>, carpentry, tiling and masonry, and many of the good buildings simply cannot be constructed unless you have hired an apprentice with the matching skill. The apprentice is not spent when you build, it just has to be there.</p>
-
-  <div class="trap">
-    <b>The trap</b>
-    <p>Holding a beautiful 12 point building card all game and discovering at the Guildhall that you never hired a mason. Read your building plans first, then go shopping for the skills they demand.</p>
-  </div>
-
-  <p>The Workshop's other action is drawing new building plans: 1 card, plus 1 more for every 2 workers you have there, up to a hand limit of 6.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Apprentices are the <strong>gate on which half of the deck you are allowed to build</strong>. Hire early, while the cheap turns are still cheap.</p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>11</b> Buildings</p>
-  <h2>Where most of your points come from, paid for in the goods you have been hoarding.</h2>
-
-  <p>You draft 3 building plans before the first turn and collect more at the Workshop and the black market. A plan is just a card in hand until you take it to the Guildhall, pay its resource cost, satisfy any skill icons, and lay it faceup in front of you.</p>
-
-  <p>Buildings score straightforwardly and heavily. The cheap ones are a couple of wood and stone for a few points; the expensive ones want gold, marble and all three skills, and pay double figures with a bonus attached, such as points for the workers you jailed. Many also swing your virtue on construction, up for a chapel, sharply down for a keep or a gate, which is another reason your lane on the track has to be chosen and not stumbled into.</p>
-
-  <div class="eg">
-    <b>Two ends of the deck</b>
-    <p>A well needs no skills at all: 2 wood, 2 stone, worth 3 VP, and it hands you 4 clay the moment it lands.</p>
-    <p>A keep needs carpentry, tiling and masonry, plus 5 wood, 2 stone and 2 gold, drops you 2 virtue, and is worth 12 VP with more on top for prisoners.</p>
-    <p class="out">Same one turn at the Guildhall. Everything before it is the difference.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Resources are not points, buildings are. <strong>A tidy pile of goods at the end is a pile of turns you wasted.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>12</b> The Cathedral</p>
-  <h2>A public ladder where only one architect can stand on each rung.</h2>
-
-  <p>Instead of building for yourself, a Guildhall worker can advance the cathedral. You pay the cost of the level directly above your marker, discard a building card from your hand, move up one level, and turn over a reward card for an immediate gift. At the end you score the number printed on the level you reached, and the higher levels are worth serious points.</p>
-
-  <p>Three things make it more interesting than a points track. First, the cost is in bulk goods, mostly wood and stone in any mix, so it is the natural sink for the material a big forest stack produces. Second, <strong>each level holds one player</strong>, so if someone is sitting on the rung above you, you are stuck until they climb. Third, you are barred from cathedral work entirely at <strong>4 virtue or less</strong>.</p>
-
-  <p>That last rule is what makes the two lanes genuinely different games. The saintly player builds the cathedral and takes the flag at the top of the virtue track. The crooked player cannot touch it and has to win on buildings, stolen tax and cheap black market goods instead.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The cathedral is a <strong>queue, not a track</strong>. Waiting for a better turn can mean the rung is gone and the door has closed behind your own falling virtue.</p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>13</b> The Guildhall</p>
-  <h2>Every point you score also burns the clock, and the clock is the Guildhall.</h2>
-
-  <p>There is no round track and no scoring rounds. The game ends when the <strong>last worker space in the Guildhall is filled</strong>, after which everyone including that player takes one final turn.</p>
-
-  <p>Read that against the previous two points. Constructing a building takes a Guildhall space. Advancing the cathedral takes a Guildhall space. Those are the only two ways to score real points, and they are the only two things that shorten the game. Workers laid down there are laid flat and <strong>never come back</strong>: they cannot be captured, cannot be recalled, and are gone from your twenty for good.</p>
 
   <figure>
     <svg viewBox="0 0 760 200" role="img" aria-labelledby="gh-t gh-d">
@@ -605,50 +478,66 @@ a{color:var(--azure)}
     </svg>
     <figcaption>THE ONLY TWO SCORING ACTIONS ARE ALSO THE ONLY TWO THINGS THAT END THE GAME.</figcaption>
   </figure>
+</article>
 
-  <p>Which means the length of the game is set by whoever is building. If three players are laying down cheap buildings every few turns, the Guildhall fills quickly and your slow, beautiful engine never gets to run. Count the empty spaces the way you would count a deck running out.</p>
+<article class="pt">
+  <p class="num"><b>10</b> Park the rest</p>
+  <h2>Promise to call the remaining rules when they come up.</h2>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Nobody announces the last round. <strong>The Guildhall announces it, several turns in advance, in plain sight.</strong></p>
+  <div class="scroll"><table>
+    <thead><tr><th>Leave out</th><th>Explain it when</th></tr></thead>
+    <tbody>
+      <tr><td>Black Market reset penalties</td><td class="cue">The first reset.</td></tr>
+      <tr><td>Debts and paying them off</td><td class="cue">Someone takes a debt.</td></tr>
+      <tr><td>Capturing from two locations</td><td class="cue">The first capture in a two- or three-player game.</td></tr>
+      <tr><td>Paying to push an apprentice aside</td><td class="cue">Someone wants a card further along the row.</td></tr>
+      <tr><td>Guildhall spaces that trigger a reset</td><td class="cue">A worker lands on one.</td></tr>
+    </tbody>
+  </table></div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>11</b> Three tips</p>
+  <h2>Give three, then stop teaching.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Stack your workers, don't spread them, and capture your own stack to bring them home. Pick a virtue lane in your first few turns. And read your building plans before you hire, so you know which skills you need."</p>
+  </div>
+
+  <div class="trap">
+    <b>The trap for teachers</b>
+    <p>Explaining every apprentice and black market card. The table needs the shape of the game, not the deck. They'll read cards when they can afford them.</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>14</b> Your first game</p>
-  <h2>How not to lose it.</h2>
+  <p class="num"><b>12</b> The first ten turns</p>
+  <h2>Coach out loud until everyone has recalled a stack once.</h2>
 
-  <p>Everything up to here is the game. This is the part where the habits from other games betray you.</p>
-
-  <ul class="clean">
-    <li><strong>Do not spread your workers one per location.</strong> That instinct is correct in a game with blocking, and here it converts your twenty workers into twenty single items.</li>
-    <li><strong>Go to the Town Centre and capture your own crew.</strong> It is not aggression, it is the reload button, and there is no other cheap one.</li>
-    <li><strong>Pick a lane on the virtue track in the first five turns.</strong> Ending at 7 is scoring nothing from a track that swings by well over ten points.</li>
-    <li><strong>Watch the tax pot.</strong> If it is fat and someone at the table is sitting low on virtue, it is already theirs. If it is fat and you are low on virtue, take it.</li>
-    <li><strong>Empty your prison cells.</strong> Two workers in there is a point, and three of them is a virtue loss at the next reset.</li>
-    <li><strong>Read your building plans before you hire.</strong> Skills gate construction, and an apprentice you needed can be two visits away when the Guildhall is nearly full.</li>
-    <li><strong>Spend your goods.</strong> Gold and marble are 1 VP each, but clay, wood and stone are worth precisely nothing in your supply at the end.</li>
-    <li><strong>Count the Guildhall.</strong> The moment there are only a few spaces left, stop developing and start converting everything you own into cards on the table.</li>
-  </ul>
+  <p>The game has no round one, so coach until each player has used the Town Centre to bring their own workers home. When you see one of these, a single question usually fixes it:</p>
 
   <div class="scroll"><table>
-    <tr><th>At the end you score</th><th>Which mostly means</th></tr>
-    <tr><td class="n">buildings, plus their bonuses</td><td>The bulk of any decent score</td></tr>
-    <tr><td class="n">your cathedral level</td><td>Real points, if virtue let you climb</td></tr>
-    <tr><td class="n">your virtue flag, up or down</td><td>The swing that decides close games</td></tr>
-    <tr><td class="n">1 per gold, 1 per marble</td><td>A reason not to spend the last two</td></tr>
-    <tr><td class="n">1 per 10 silver</td><td>Silver is for using, not saving</td></tr>
-    <tr><td class="n">minus 2 per unpaid debt</td><td>The bill for borrowing</td></tr>
-    <tr><td class="n">minus 1 per 2 workers in prison</td><td>The bill for forgetting</td></tr>
+    <thead><tr><th>You see</th><th>Ask</th></tr></thead>
+    <tbody>
+      <tr><td>One worker on every location</td><td class="cue">"What does your second forest worker pay?"</td></tr>
+      <tr><td>Four or fewer workers left on a board</td><td class="cue">"How are you getting those back?"</td></tr>
+      <tr><td>Virtue drifting around 6 to 8</td><td class="cue">"Which end of the track are you heading for?"</td></tr>
+      <tr><td>A fat tax pot nobody mentions</td><td class="cue">"Who's low enough on virtue not to mind taking that?"</td></tr>
+      <tr><td>A building plan with no matching skill</td><td class="cue">"Who can build that for you yet?"</td></tr>
+      <tr><td>Goods piling up late in the game</td><td class="cue">"How many Guildhall spaces are left?"</td></tr>
+    </tbody>
   </table></div>
 
+  <p>After that, step back. The Guildhall will start filling, and they'll feel the clock on their own.</p>
+
   <div class="note">
-    <span class="lab">The whole game in one line</span>
-    <p>Twenty workers, one turn each, and the only questions that matter are <strong>how big your stacks get before you recall them</strong> and <strong>which end of the virtue track you meant to be standing at</strong> when the Guildhall fills.</p>
+    <span class="lab">The whole teach in one line</span>
+    <p>One worker a turn, stacks that pay more and more, and capture as the way home. <strong>Then the virtue lanes, the temptations, the skills, and the Guildhall clock that every point moves forward.</strong></p>
   </div>
 </article>
 
-<footer>A teaching walkthrough of Architects of the West Kingdom by Shem Phillips and S J Macdonald (Garphill Games, 2018). This page teaches what the game is and how it thinks; the rulebook in the box has the exact numbers, limits and edge cases. <a href="../">Back to the shelf</a>.</footer>
+<footer>A teaching guide for Architects of the West Kingdom by Shem Phillips and S J Macdonald (Garphill Games, 2018). This page is about how to teach the game; the rulebook in the box has the exact numbers, limits and edge cases. <a href="../">Back to the shelf</a>.</footer>
 
 </div>
 
@@ -687,7 +576,7 @@ a{color:var(--azure)}
     at = n;
     cells.forEach(function(c, i){ c.classList.toggle('on', i < n); });
     count.textContent = n + ' / ' + pts.length;
-    svg.setAttribute('aria-label', 'Point ' + n + ' of ' + pts.length);
+    svg.setAttribute('aria-label', 'Step ' + n + ' of ' + pts.length);
   }
 
   var ticking = false;
