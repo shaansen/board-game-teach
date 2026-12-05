@@ -39,7 +39,7 @@ your first game.
 | `games/castles-of-burgundy.html` | The Castles of Burgundy, 13-step teacher's guide |
 | `games/death-on-the-cards.html` | Agatha Christie's Death on the Cards, 13-step teacher's guide |
 | `games/wyrmspan.html` | Wyrmspan, 14 points, complete |
-| `games/lost-ruins-of-arnak.html` | Lost Ruins of Arnak, 14 points, complete |
+| `games/lost-ruins-of-arnak.html` | Lost Ruins of Arnak, 13-step teacher's guide |
 | `games/the-manhattan-project.html` | The Manhattan Project, 14 points, complete |
 | `games/terra-mystica.html` | Terra Mystica, 14 points, complete |
 | `games/gaia-project.html` | Gaia Project, 14 points, complete |
@@ -130,7 +130,7 @@ estate in the rail, one hex per teaching step;
 `wyrmspan.html` lights one cave chamber per point and walks an adventurer along them;
 `harvest.html` ripens a field of seedlings in the rail;
 `hollywood-1947.html` exposes one frame of a filmstrip per teaching step;
-`lost-ruins-of-arnak.html` fills the moon a little further with every point;
+`lost-ruins-of-arnak.html` fills the moon a little further with every teaching step;
 `the-manhattan-project.html` machines one bomb core per point along a line in the rail;
 `terra-mystica.html` cycles power through three bowls in the rail as you read;
 `gaia-project.html` lights one step of six research tracks per point;

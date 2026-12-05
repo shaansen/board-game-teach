@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lost Ruins of Arnak: Learn It Properly</title>
-<meta name="description" content="Learn what Lost Ruins of Arnak actually is: fourteen points on the five short rounds, the card that is either a ride or a resource, the guardian you woke up, and the research ladder where most of the points live.">
+<title>Lost Ruins of Arnak: Teach It Properly</title>
+<meta name="description" content="How to teach Lost Ruins of Arnak to a table that has never played: a thirteen-step script with setup, what to say, what to show, and how to coach the first round.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bevan&family=Karla:ital,wght@0,400;0,500;0,700;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
@@ -145,6 +145,20 @@ td.n{font-family:var(--mono);color:var(--lantern)}
 .s-lantern{stroke:var(--lantern)}.s-fear{stroke:var(--fear)}.s-lapis{stroke:var(--lapis)}
 .tt{font-family:"Karla",sans-serif;font-size:13px;fill:var(--bone)}
 .ts{font-family:"Courier Prime",monospace;font-size:10.5px;fill:var(--dim);letter-spacing:.06em}
+/* teach beats */
+.beat{margin:22px 0;max-width:62ch;padding:14px 20px 14px 18px;border-left:3px solid}
+.beat > b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.beat p{margin:0 0 10px}
+.beat p:last-child{margin:0}
+.beat ol{margin:0;padding-left:22px}
+.beat ol li{margin:0 0 8px}
+.say{border-color:var(--lantern);background:rgba(240,166,60,.09)}
+.say > b{color:var(--lantern)}
+.say p{color:#FBF5E8}
+.setup{border-color:var(--jade);background:rgba(70,180,140,.07)}
+.setup > b{color:var(--jade)}
+.do{font-family:var(--mono);font-size:.8em;color:var(--jade)}
+td.cue{font-style:italic}
 footer{margin:64px 0 0;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
 a{color:var(--lantern)}
 @media(max-width:620px){body{font-size:17px}.rail-lab{display:none}}
@@ -164,7 +178,7 @@ a{color:var(--lantern)}
       <circle class="rim" cx="20" cy="20" r="15"/>
     </svg>
     <span class="track"><i id="fill"></i></span>
-    <span class="rail-count" id="count">1 / 14</span>
+    <span class="rail-count" id="count">1 / 13</span>
   </div>
 </div>
 
@@ -173,59 +187,60 @@ a{color:var(--lantern)}
 <a class="backlink" href="../">&larr; the shelf</a>
 
 <header class="top">
-  <p class="eyebrow">Learn it properly &middot; 14 points</p>
+  <p class="eyebrow">Teach it properly &middot; 13 steps &middot; about 15 minutes</p>
   <h1><small>Five rounds on an island that is not on any map</small>Lost Ruins of Arnak</h1>
-  <p class="lede">Two games are happening on the table at once. One is a deck of cards you are trying to improve. The other is a small island with a limited number of good spots on it. The reason Arnak works is that the same card pays for both, and it can only pay once.</p>
+  <p class="lede">A script for whoever is teaching: what to say, what to show with the pieces, what to leave until it comes up, and how to coach the first round.</p>
 </header>
 
 <article class="pt">
-  <p class="num"><b>1</b> The big picture</p>
-  <h2>Nobody finishes anything. The moon fills, the ship leaves, and you count.</h2>
+  <p class="num"><b>1</b> Before they sit down</p>
+  <h2>Set up the bird temple side, and leave every player's deck face up for a moment.</h2>
 
-  <p>You are running an expedition onto an uncharted island for one to four players, and the game lasts <strong>five rounds</strong>. Not five rounds or until someone wins: exactly five. There is no race to a finish line, no engine that eventually pays off, no long game. You get five short days and then everyone stops mid-thought and adds up points.</p>
+  <div class="beat setup">
+    <b>Set up</b>
+    <ol>
+      <li><strong>Board:</strong> the bird temple side. Shuffle the level I and level II site tiles face down onto their stacks, and put a random idol face down on each undiscovered site.</li>
+      <li><strong>Guardians:</strong> shuffled into a face-down pile. <strong>Assistants:</strong> shuffled into their stacks beside the research track. Research bonus tiles and temple tiles on their spaces.</li>
+      <li><strong>Card row:</strong> shuffle the item and artifact decks, place the moon staff for round one, and deal the row as the rulebook shows.</li>
+      <li><strong>Two or three players:</strong> put the blocking tiles on the sites the rulebook lists.</li>
+      <li><strong>Each player:</strong> a player board, two archaeologists, both research markers at the bottom of the track, and a six-card deck: two Funding, two Exploration, two Fear.</li>
+      <li><strong>Starting resources by seat:</strong> first player 2 coins; second 1 coin and 1 compass; third 2 coins and 1 compass; fourth 1 coin and 2 compasses.</li>
+    </ol>
+  </div>
 
-  <p>That single fact is the one that should change how you play, because it means Arnak is not really a game about building something. It is a game about <strong>how many useful turns you can extract from a very small number of turns</strong>. Most new players spend rounds one and two setting up an engine that only gets three chances to run.</p>
+  <p>Before shuffling, let everyone look at their six cards face up. Two of them are already Fear, and that sets the tone better than any explanation.</p>
+</article>
 
-  <p>Points arrive from three different places, all running at the same time: the island (digging, idols, monsters), your deck (the cards you buy have points printed on them), and a research ladder up the side of the board where the largest single chunks of score live. None of the three is optional. You do not get to pick a lane.</p>
+<article class="pt">
+  <p class="num"><b>2</b> The pitch</p>
+  <h2>Five rounds, exactly. Say the number twice.</h2>
 
-  <p>There is almost no way to attack another player. You compete purely by <strong>getting somewhere first</strong>, which in Arnak means paying less for the same thing.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Five rounds is fewer than it sounds. <strong>Ask of every purchase: how many times will this actually get used?</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"We're each leading an expedition onto an island that isn't on any map. We dig at sites, discover new ones, fight the odd guardian, build up a deck of cards, and climb this research track toward a lost temple."</p>
+    <p>"The game is <strong>five rounds</strong>. Not 'until someone wins': five, then we count. Points come from the island, from cards we buy, and from how high we climb. Nobody can attack you; you just race to get places first."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>2</b> The shape of a round</p>
-  <h2>Five cards in hand, one meaningful move per turn, and you drop out when you feel like it.</h2>
+  <p class="num"><b>3</b> A round</p>
+  <h2>Five cards, one main action a turn, and you choose when to stop.</h2>
 
-  <p>Everyone draws up to a hand of five. Then you go round the table taking single turns, and on each of your turns you take <strong>one main action</strong> plus as many small free things as you want. When you have nothing left worth doing, you pass, and the rest of the table carries on without you.</p>
-
-  <p>Passing is individual, and that is more interesting than it sounds. If three people pass early, the last player left might take four turns in a row while everyone watches. Rounds do not have a fixed length; they have a length you negotiate with your own hand of cards.</p>
-
-  <p>The other half of the rhythm is the deck. Your cards are tiny at first: six of them, so your opening hand is nearly your whole deck. You never reshuffle in the middle of a round. Whatever you have played is gone until cleanup, so a round is not "what can I do", it is <strong>"how much can I wring out of these five cards before they run out"</strong>.</p>
-
-  <div class="trap">
-    <b>The instinct to unlearn</b>
-    <p>In most games passing is polite, cheap, or clever. Here it is the most expensive thing you can do, because the turns you skip are a fifth of a fifth of the entire game. If your turn looks feeble, take the feeble turn anyway.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>A round ends for you when you say so. <strong>Say so as late as you possibly can.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"At the start of a round you have five cards. We go round taking turns, and each turn you do <strong>one main action</strong>, plus any number of small free ones. When you've nothing left worth doing, you pass, and the rest of us carry on without you."</p>
+    <p>"Cards you've played are gone until the round ends. So the question each round is how much you can squeeze out of five cards. Pass as late as you can; a weak turn beats no turn."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>3</b> The signature tension</p>
-  <h2>Every card is a ride or a resource. Never both.</h2>
+  <p class="num"><b>4</b> Every card has two halves</p>
+  <h2>Hold up one card and cover each half with your thumb.</h2>
 
-  <p>This is the idea Arnak is built around, and if you understand only one thing before your first game, understand this one.</p>
-
-  <p>Look at any card. The top half shows a <strong>travel symbol</strong>: a boot, a jeep, a boat, a plane. The bottom half shows an <strong>effect</strong>: gain two coins, draw a card, something cleverer. When you use the card, you choose one half and throw the other away.</p>
-
-  <p>So that money card in your hand is two coins, or it is a jeep ride into the interior. Not both, and not two coins now and a ride later. This is why a six card hand feels so tight in a game that looks, on paper, generous.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Hold up a starting card, thumb over the bottom.]</span> "The top is <strong>travel</strong>: use it to get somewhere on the island." <span class="do">[Thumb over the top.]</span> "The bottom is an <strong>effect</strong>: this one makes money. When you play a card, you use one half or the other. Never both."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 700 250" role="img" aria-labelledby="c-t c-d">
@@ -259,42 +274,28 @@ a{color:var(--lantern)}
     </svg>
     <figcaption>The same card produces two completely different turns. The question is never "is this card good", it is "which half do I need more today".</figcaption>
   </figure>
+</article>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Arnak's hand management is a series of small amputations. <strong>Every card you spend well costs you the other thing it could have been.</strong></p>
+<article class="pt">
+  <p class="num"><b>5</b> Travel</p>
+  <h2>Four symbols, one substitution rule, and the plane for two coins.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Places cost <strong>boots</strong>, <strong>jeeps</strong>, <strong>boats</strong> or <strong>planes</strong>. Anything pays for a boot. A jeep and a boat can't stand in for each other. A plane pays for anything."</p>
+    <p>"And you can always pay <strong>two coins for a plane</strong>. So you're never really stuck; it's just expensive."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>4</b> Getting there</p>
-  <h2>Boots, jeeps, boats and planes, with one escape hatch you should memorise.</h2>
+  <p class="num"><b>6</b> Digging</p>
+  <h2>Point at one tent site's two spaces. Arriving first is the discount.</h2>
 
-  <p>Everywhere on the island costs a travel symbol to reach, and better places cost fancier rides. The pecking order has one wrinkle in it that catches everybody:</p>
-
-  <ul class="clean">
-    <li>A <strong>plane</strong> pays for anything at all.</li>
-    <li>A <strong>jeep</strong> and a <strong>boat</strong> are peers, and neither substitutes for the other. A jeep does not cross water. A boat does not drive into the jungle.</li>
-    <li>A <strong>boot</strong> is the floor. Anything covers a boot.</li>
-  </ul>
-
-  <p>And then the escape hatch: <strong>two coins hires a pilot</strong>, which counts as a plane, any time, for any cost. It is deliberately a bit expensive and it is the reason you are never truly stuck. New players forget it exists and give up on turns they could have taken.</p>
-
-  <div class="aside">Leftover travel symbols evaporate at the end of your turn. There is no saving half a boat trip for later, which is part of why the island rewards planning a turn ahead rather than a round ahead.</div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>When a site looks unreachable, count your coins before you count your cards. <strong>Two coins is always a plane.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"You have two archaeologists, so at most two digs a round. To dig, pay the travel cost of an empty space, stand there, and take what the site gives." <span class="do">[Point at a site's two spaces.]</span> "Both spaces pay exactly the same. The first one is cheaper. That's the competition: get there first and pay less."</p>
+    <p>"Coins and compasses are your spending money. The rarer three, <strong>tablets</strong>, <strong>arrowheads</strong> and <strong>jewels</strong>, are what turn into points."</p>
   </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>5</b> The island</p>
-  <h2>Digging is the ordinary move, and the only prize for arriving first is a discount.</h2>
-
-  <p>The plain, dependable action is to send one of your two archaeologists out to a site: pay the travel cost, put the figure down, take what the site gives you. Two figures means <strong>two site visits a round at most</strong>, and they stay out there until cleanup.</p>
-
-  <p>Here is the elegant bit. Each site has two spaces, and they pay out <em class="t">exactly the same loot</em>. The difference is the price. The first person there takes the cheap space; the second pays more for identical goods. That is the entire worker placement contest of Arnak, and it is why turn order and tempo matter in a game with no conflict in it.</p>
 
   <figure>
     <svg viewBox="0 0 700 220" role="img" aria-labelledby="s-t s-d">
@@ -324,109 +325,40 @@ a{color:var(--lantern)}
     </svg>
     <figcaption>Two spaces, one reward table. In a game with no combat, this is what competition looks like.</figcaption>
   </figure>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>If a site is central to your plan, go early. <strong>Waiting does not lose you the site, it just taxes you for it.</strong></p>
-  </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>6</b> Two currencies and three treasures</p>
-  <h2>Coins and compasses buy things. Tablets, arrowheads and jewels buy points.</h2>
+  <p class="num"><b>7</b> Discovering</p>
+  <h2>Teach the loud action, and end with the monster.</h2>
 
-  <p>Five resources, and they split cleanly into two groups that behave nothing alike.</p>
-
-  <p>The <strong>everyday pair</strong> flows through your hands every round. Coins buy equipment and hire planes. Compasses buy the stranger cards and pay to push into unexplored country. If you run dry of these, your turns get small.</p>
-
-  <p>The <strong>rare three</strong> mostly come out of the ground: tablets, arrowheads and jewels. They are what the research ladder, the monsters and the temple all demand, and they arrive in ones and twos rather than handfuls. Jewels in particular are the currency of the top of the board.</p>
-
-  <p>Here is the trap dressed up as a strategy: it is entirely possible to play a smooth, pleasant, well funded game in coins and compasses, buy a lovely deck, and finish last. Gold buys stuff. Only the rare three convert into score.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Coins and compasses are logistics. <strong>Tablets, arrowheads and jewels are the scoreboard.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>7</b> Discovery</p>
-  <h2>The loud action: an idol, a new site, a pile of loot, and a monster you just woke up.</h2>
-
-  <p>At the start of the game most of the island is blank. Pushing into it is the most expensive main action available and also the most generous, because one action hands you four things at once: the idol that was sitting there, a brand new site tile flipped face up with its reward paid straight to you, the standing of having been first to a place everyone will now use, and a <strong>guardian</strong> that wakes up on the spot.</p>
-
-  <p>Three of those four are wonderful. The fourth is the bill.</p>
-
-  <p>Discovery is also the only place idols come from, and it is one of the few reliable taps for rare resources. Deeper expeditions cost more and pay more, which is the usual bargain, but the real reason to go is that you are also <strong>writing the board other people will play on</strong>, and you get the cheap space on it first.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Discovery is four rewards and one debt. <strong>Never discover without a plan for the guardian, even if the plan is "ignore it".</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Most of the island is unexplored. To discover a new site, pay the compasses printed here, plus the travel. You get the <strong>idol</strong> sitting there, then flip a new site tile and take its reward right away."</p>
+    <p><span class="do">[Flip a guardian tile and hold it up.]</span> "And you wake one of these, a <strong>guardian</strong>. It sits on the site."</p>
+    <p>"Idols are 3 points each at the end. Or press one into a slot on your board for a one-time boost, but then you lose the points that empty slot was worth."</p>
   </div>
 </article>
 
 <article class="pt">
   <p class="num"><b>8</b> Guardians and fear</p>
-  <h2>The monster does nothing to you. That is what makes it interesting.</h2>
+  <h2>The guardian doesn't attack. Say what it actually costs.</h2>
 
-  <p>A woken guardian sits on its site and waits. It does not attack, chase, block the space, or stop anybody digging. All it does is make one promise: when an archaeologist comes home at the end of the round from a site that still has a guardian on it, that player takes a <strong>fear card</strong>.</p>
-
-  <p>A fear card is worth minus one point and, worse, it is a dead card clogging your little deck next round. Everyone starts with two of them already.</p>
-
-  <p>You can deal with a guardian by paying the price on its tile while standing there, usually in arrowheads and tablets. Doing so is worth a fat <strong>five points</strong> and hands you a one use bonus you can fire off later. That is a swing of six points against just taking the fear card, which sounds like an easy decision until you notice that the arrowheads it wants are the same arrowheads the research ladder wants.</p>
-
-  <div class="trap">
-    <b>The instinct to unlearn</b>
-    <p>You are not obliged to be a hero. Taking the minus one and spending your treasure somewhere better is a perfectly good play, and experienced players make it often. Walking away from a monster is a decision, not a failure.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Fear is the only punishment in the game, and it is small. <strong>Fight the guardian when the price is convenient, not because it is there.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"A guardian does nothing during the round. But at the end of the round, any archaeologist coming home from a site with a guardian still on it brings back a <strong>Fear</strong> card: minus a point, and a dead card in your deck."</p>
+    <p>"Or, as your main action while you're standing there, pay the cost on the tile to overcome it. That's <strong>five points</strong> plus a one-time bonus. Fighting is a choice. Sometimes taking the Fear is fine."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>9</b> Idols</p>
-  <h2>Three points in your pocket, or a favour that costs you the empty space.</h2>
+  <p class="num"><b>9</b> Buying cards</p>
+  <h2>Two kinds of card, two currencies, and a market that shrinks.</h2>
 
-  <p>Every idol you hold is worth three points at the end. Straightforward. But your board also has a short row of <strong>idol slots</strong>, and pressing an idol into a slot lets you take a handy effect printed there, typically the exact resource you are one short of.</p>
-
-  <p>The catch is beautifully mean. Each slot is worth points <em class="t">for being left empty</em>, and they fill up in order, so the ones you use first are the cheap ones and the last is the expensive one. Slotting an idol does not cost you the idol's three points; it costs you the points the hole was worth.</p>
-
-  <p>And an idol in a slot never comes out again. Each slot is one favour for the whole game.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>An idol always scores three. <strong>The slot is where the real price is hiding, so spend one only to unlock something bigger.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"<strong>Items</strong> cost coins and go to the bottom of your deck, so they're usually ready next round. <strong>Artifacts</strong> cost compasses and you can fire them the moment you buy them, for free. Play one again later and it costs a tablet."</p>
+    <p><span class="do">[Point at the moon staff.]</span> "This counts the rounds. At the end of each round it eats the two cards beside it and moves along. So if you want an item, buy it now. And an item bought early gets used every round after."</p>
   </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>10</b> The card row</p>
-  <h2>Items are seeds you plant. Artifacts are fireworks you set off.</h2>
-
-  <p>The shop in the middle of the table sells two kinds of card and they behave in deliberately opposite ways.</p>
-
-  <p><strong>Items</strong> cost coins and go to the <em class="t">bottom of your deck</em>. You will usually see them at the start of the next round. An item is an investment: you pay now and it works for you on every remaining round.</p>
-
-  <p><strong>Artifacts</strong> cost compasses and go off <em class="t">the instant you buy them</em>. Their effects are stronger, and if you want to use one again later from your hand, it will cost you a tablet and your whole main action. An artifact is a burst, not an engine.</p>
-
-  <p>Both have points printed on them, so a well chosen deck is quietly also a pile of score. But notice what the timing does: an item bought on round one gets four uses, and the same item bought on round four gets roughly none.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Items early, artifacts late. <strong>An item's value is mostly the number of rounds left on the clock.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>11</b> The shop is on a timer</p>
-  <h2>The moon staff walks down the card row, eating one card from each side.</h2>
-
-  <p>The thing that counts the rounds sits <em class="t">inside</em> the shop, splitting the artifacts above it from the items below. Every cleanup it eats the two cards touching it, one of each kind, thrown out of the game entirely. Then it slides down a notch, and the row refills from the top with artifacts.</p>
-
-  <p>So the market drifts. Round one is nearly all items, cheap and practical. By the final round it is nearly all artifacts, expensive and dramatic. The island gets stranger the longer you stay.</p>
 
   <figure>
     <svg viewBox="0 0 700 250" role="img" aria-labelledby="m-t m-d">
@@ -462,29 +394,17 @@ a{color:var(--lantern)}
     </svg>
     <figcaption>The shop you are looking at will not be there later, and some of it will not be in the game at all.</figcaption>
   </figure>
-
-  <div class="trap">
-    <b>The instinct to unlearn</b>
-    <p>"I will pick that up next round" is a sentence about a different game. The card you are eyeing may be exiled during cleanup. If an item is right for you, it is right for you now.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The market has a half life. <strong>Items are an early game purchase, always.</strong></p>
-  </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>12</b> The research ladder</p>
-  <h2>First you find it, then you write it down, and the notebook may never go first.</h2>
+  <p class="num"><b>10</b> The research track</p>
+  <h2>Move both markers once, slowly, to show the one rule.</h2>
 
-  <p>Up the side of the board runs a ladder, and you have two markers climbing it: a magnifying glass and a notebook. A research action moves <strong>one marker up one rung</strong>, paying the price printed between where it is and where it is going.</p>
-
-  <p>One rule governs the whole ladder and it never bends: <strong>the notebook can never sit higher than the magnifying glass</strong>. You discover a thing before you record it. The pair leapfrogs upward, glass then notebook, glass then notebook, for the whole game.</p>
-
-  <p>What you get on arrival depends on which marker moved. Glass rungs tend to hand you resources. Notebook rungs tend to hand you <strong>assistants</strong>, people who join the expedition and can be used once per round, and upgrades that make those assistants better. On top of that, the first player to reach a rung takes the bonus tile sitting on it, and nobody else ever can.</p>
-
-  <p>And then the part that decides games: <strong>where your markers finish is worth points by itself</strong>, and the higher rungs are worth a great deal. Two markers climbing steadily beats one marker sprinting, because the notebook is dragging a hard ceiling behind it.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Research is a main action: move one of your two markers up one row and pay the cost between the rows. The <strong>magnifying glass</strong> goes first; the <strong>notebook</strong> follows. The notebook can never be higher than the glass."</p>
+    <p><span class="do">[Move a glass up, then a notebook.]</span> "Each row gives you something, and the first to reach a row takes its bonus tile. Where your markers finish is worth points, a lot near the top. The glass can reach the temple; the earlier you get there, the more it's worth."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 700 260" role="img" aria-labelledby="r-t r-d">
@@ -519,56 +439,71 @@ a{color:var(--lantern)}
     <figcaption>The glass leads, the notebook follows, and both of them are worth points where they stop.</figcaption>
   </figure>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The ladder is the largest reliable block of score in the game, and the bonus tiles go to whoever gets there first. <strong>Start climbing in round one, not round three.</strong></p>
+  <p class="aside">Leave assistants and temple tiles for when someone gets there. The row they're on says what to do.</p>
+</article>
+
+<article class="pt">
+  <p class="num"><b>11</b> Park the rest</p>
+  <h2>Name what's left and when it'll come up.</h2>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Leave out</th><th>Explain it when</th></tr></thead>
+      <tbody>
+        <tr><td>Assistants and their upgrades</td><td class="cue">A notebook reaches an assistant row.</td></tr>
+        <tr><td>Temple tiles</td><td class="cue">Someone's glass reaches the temple.</td></tr>
+        <tr><td>Guardian bonuses</td><td class="cue">The first guardian is overcome.</td></tr>
+        <tr><td>Exiling cards from your deck</td><td class="cue">Someone has an effect that does it; point out that Fear is the best thing to exile.</td></tr>
+        <tr><td>End-of-round cleanup</td><td class="cue">The end of round one. Do it together, slowly.</td></tr>
+      </tbody>
+    </table>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>13</b> The summit</p>
-  <h2>The one place in Arnak where being early is worth more than being efficient.</h2>
+  <p class="num"><b>12</b> Three tips</p>
+  <h2>Give three, then draw five.</h2>
 
-  <p>When your magnifying glass reaches the top rung, you have found the Lost Temple. Everywhere else on the board, arriving first buys you a discount. Here it buys you a bigger number: the earliest arrival takes the most valuable place left, so second and third are worth less for doing the same work. Your notebook cannot follow you up; the summit belongs to the glass alone.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Don't pass early; five rounds is about twenty turns, and every one counts. Start climbing research in round one; it's the biggest block of points. And spend your treasure on points, not comfort: a lovely deck and no tablets usually loses."</p>
+  </div>
 
-  <p>After that, research actions stop being climbing and start being shopping. You spend combinations of the rare treasures on temple tiles, and the best of them demand all three at once, which is exactly as expensive as it sounds.</p>
-
-  <div class="aside">Is the temple a first game plan? It is a wonderful thing to aim at and a terrible thing to chase. It needs a steady supply of tablets and jewels arranged several rounds in advance. Aim at it if your board is feeding you those anyway; do not gut a working expedition for it.</div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The temple rewards the first expedition up the ladder twice over. <strong>Everyone else is paying full price for a souvenir.</strong></p>
+  <div class="trap">
+    <b>The trap for teachers</b>
+    <p>Reading out the market. Twelve cards of text before anyone has taken a turn is how a table glazes over. Let each player read the row on their own turn.</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>14</b> How not to lose your first game</p>
-  <h2>The five habits that cost beginners the most.</h2>
+  <p class="num"><b>13</b> The first round</p>
+  <h2>Coach round one aloud, run the cleanup together, then step back.</h2>
 
-  <p>Arnak is friendly. It will not punish you with monsters or take your things. It will let you lose quietly, in ways you will not notice until the scores go down on paper. These are the five.</p>
+  <p>When you see one of these, a single question usually fixes it:</p>
 
-  <h3>You passed too early</h3>
-  <p>This is the big one and it is almost universal. A turn that produces one tablet is worth more than the elegant turn you did not take. In a five round game you get perhaps twenty turns in total; do not voluntarily hand back three of them because nothing brilliant was available.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>You see</th><th>Ask</th></tr></thead>
+      <tbody>
+        <tr><td>Someone about to pass with cards left</td><td class="cue">"Could any of those get you one tablet?"</td></tr>
+        <tr><td>A card used for both halves</td><td class="cue">"Travel or effect: which one?"</td></tr>
+        <tr><td>Stuck one travel short</td><td class="cue">"Two coins is a plane."</td></tr>
+        <tr><td>Discovering with no plan for the guardian</td><td class="cue">"What does it cost to overcome, and do you have that?"</td></tr>
+        <tr><td>Nobody researching</td><td class="cue">"Who's climbing the track this round?"</td></tr>
+        <tr><td>An item left for later</td><td class="cue">"Will it still be in the row next round?"</td></tr>
+      </tbody>
+    </table>
+  </div>
 
-  <h3>You bought a beautiful deck and no treasure</h3>
-  <p>Coins and compasses feel like progress because they are constantly moving. They buy logistics. The score lives in tablets, arrowheads and jewels, in the two markers on the ladder, and in the idols and guardians on the island. If you finish round three having never climbed the ladder, you are already behind and the board will not tell you.</p>
-
-  <h3>You saved the item you needed</h3>
-  <p>The card row is being eaten from the middle every cleanup. There is no later. Meanwhile an item bought in round one works four more times and an item bought in round four barely works at all, so the early rounds are when your money is worth the most it will ever be worth.</p>
-
-  <h3>You woke something you could not feed</h3>
-  <p>Discovery is the best action in the game right up to the point where you do it on your last turn of a round with no arrowheads in hand. Then it is a monster, a fear card, and a dud in next round's tiny deck. Look at what the guardian will cost before you turn the tile over.</p>
-
-  <h3>You let your deck get fat</h3>
-  <p>You draw five cards a round out of a deck that started at six. Every card you add dilutes that hand, and every fear card you keep is a wasted slot and a lost point. Throwing a fear card out of your deck for good is one of the quietest strong plays available, and new players almost never bother.</p>
+  <p>At the end of round one, do the cleanup step by step: archaeologists home, Fear for guardian sites, played cards to the bottom of the deck, the moon staff eats two cards, and everyone draws five. After that, step back.</p>
 
   <div class="note">
-    <span class="lab">The whole game in one line</span>
-    <p>Five rounds, one main action a turn, and one card that cannot be both a ride and a resource. <strong>Take every turn, climb the ladder early, and spend your treasure on score rather than comfort.</strong></p>
+    <span class="lab">The whole teach in one line</span>
+    <p>Five rounds, one main action a turn, and every card is a ride or a resource. <strong>Show travel, the cheap first space, discovery and its guardian, the shrinking market and the two markers, then run round one's cleanup together.</strong></p>
   </div>
 </article>
 
-<footer>A teaching walkthrough of Lost Ruins of Arnak by Michaela &Scaron;t&aacute;chov&aacute; &amp; Michal &Scaron;t&aacute;ch (Czech Games Edition, 2020). This page teaches what the game is and how it thinks; the rulebook in the box has the exact costs, symbols and edge cases. <a href="../">Back to the shelf</a>.</footer>
+<footer>A teaching guide for Lost Ruins of Arnak by Michaela &Scaron;t&aacute;chov&aacute; &amp; Michal &Scaron;t&aacute;ch (Czech Games Edition, 2020). This page is about how to teach the game; the rulebook in the box has the exact costs, symbols and edge cases. <a href="../">Back to the shelf</a>.</footer>
 
 </div>
 
@@ -589,7 +524,7 @@ a{color:var(--lantern)}
     shade.setAttribute('transform', 'translate(' + (-p * 31).toFixed(2) + ',0)');
     fill.style.width = (p * 100).toFixed(1) + '%';
     count.textContent = n + ' / ' + pts.length;
-    moon.setAttribute('aria-label', 'Point ' + n + ' of ' + pts.length);
+    moon.setAttribute('aria-label', 'Step ' + n + ' of ' + pts.length);
   }
 
   var ticking = false;
