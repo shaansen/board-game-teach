@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fate of the Fellowship: Learn It Properly</title>
-<meta name="description" content="Learn what The Lord of the Rings: Fate of the Fellowship actually is: one hope track that is your life and your dice penalty at once, a war fought largely as a decoy, and two hobbits who must not be looked at.">
+<title>Fate of the Fellowship: Teach It Properly</title>
+<meta name="description" content="How to teach The Lord of the Rings: Fate of the Fellowship to a table that has never played: a thirteen-step script with setup for the introductory game, what to say, what to show, and how to coach the first round.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -140,6 +140,20 @@ table{border-collapse:collapse;width:100%;min-width:460px;font-size:16px}
 th,td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600}
 td.n{font-family:var(--mono);color:var(--gold)}
+/* teach beats */
+.beat{margin:22px 0;max-width:62ch;padding:14px 20px 14px 18px;border-left:3px solid}
+.beat > b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.beat p{margin:0 0 10px}
+.beat p:last-child{margin:0}
+.beat ol{margin:0;padding-left:22px}
+.beat ol li{margin:0 0 8px}
+.say{border-color:var(--gold);background:rgba(201,162,39,.08)}
+.say > b{color:var(--gold)}
+.say p{color:#F6F0E2}
+.setup{border-color:var(--hope);background:rgba(127,182,196,.07)}
+.setup > b{color:var(--hope)}
+.do{font-family:var(--mono);font-size:.8em;color:var(--ember)}
+td.cue{font-style:italic}
 footer{margin:64px 0 0;padding-top:24px;border-top:1px solid var(--hair);color:var(--dim);font-size:15px}
 a{color:var(--ember)}
 @media(max-width:620px){body{font-size:17px}#road{max-width:190px;height:26px}#eye{width:28px}}
@@ -157,7 +171,7 @@ a{color:var(--ember)}
     </svg>
     <span class="rail-lab">the road east</span>
     <svg id="road" viewBox="0 0 320 30" role="img" aria-label="Progress through the briefing" preserveAspectRatio="xMinYMid meet"></svg>
-    <span class="rail-count" id="count">1 / 14</span>
+    <span class="rail-count" id="count">1 / 13</span>
   </div>
 </div>
 
@@ -166,38 +180,51 @@ a{color:var(--ember)}
 <a class="backlink" href="../">&larr; the shelf</a>
 
 <header class="top">
-  <p class="eyebrow">Learn it properly &middot; 14 points</p>
+  <p class="eyebrow">Teach it properly &middot; 13 steps &middot; about 20 minutes</p>
   <h1><small>Cooperative &middot; one to five</small>The Lord of the Rings: Fate of the Fellowship</h1>
-  <p class="lede">Matt Leacock took the bones of Pandemic and replaced the disease with despair. There is a war on the map and it is mostly a decoy. The game you are actually playing is about keeping two hobbits unobserved, and about one number that is your life total and your dice penalty at the same time.</p>
+  <p class="lede">A script for whoever is teaching: what to say, what to show on the map, what to leave until it comes up, and how to coach the first round.</p>
 </header>
 
 <article class="pt">
-  <p class="num"><b>1</b> The big picture</p>
-  <h2>Everyone against the board, and only one way to lose</h2>
+  <p class="num"><b>1</b> Before they sit down</p>
+  <h2>Set up the introductory game, with the rulebook's suggested characters and objectives.</h2>
 
-  <p>One to five players, all on the same side, a couple of hours. Each of you runs <strong>two characters</strong> out of a cast of thirteen, and Frodo and Sam are always in the game whoever else you pick.</p>
+  <p>This setup has a lot of small placements. Do all of it before the table arrives; a first-time player watching thirty troops go out will assume the game is harder than it is.</p>
 
-  <p>You are trying to complete three story objectives and then destroy the Ring. Sauron is trying to do a great many things: burn the havens, march armies, and above all <em>find Frodo</em>. But all of that evil arrives in the same currency. Armies overrun a haven: you lose hope. The Eye settles on Frodo: you lose hope. A search goes badly: you lose hope.</p>
-
-  <p><strong>If hope reaches zero, you have lost.</strong> That is the entire loss condition. Nothing else on the board kills you directly, which means every threat can be translated into the same question: how much hope is this going to cost me, and can I afford it?</p>
-
-  <div class="aside">
-    The designer has said this out loud: an earlier version tracked the Ring corrupting Frodo, and it was replaced, because the struggle between hope and despair is the truer theme of the book. The change is why the game feels like it does. You can be battered and still recover.
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Everything bad in Middle-earth converts into one number. <strong>Learn to price threats in hope and the game becomes legible.</strong></p>
+  <div class="beat setup">
+    <b>Set up</b>
+    <ol>
+      <li><strong>Tracks:</strong> hope and threat rate markers on the spaces marked with a dot.</li>
+      <li><strong>Friendly troops:</strong> Dwarves, Elves, Rohirrim and Gondor on their starting locations as the rulebook lists.</li>
+      <li><strong>Shadow:</strong> put the two special shadow cards (Drums of War and The Wheels of Saruman) in the shadow discard, and shuffle the rest into the shadow deck. Place the 18 starting shadow troops on the red locations, then draw nine shadow cards and add one more troop to each red location shown, ignoring the card text.</li>
+      <li><strong>Nazg&ucirc;l and the Eye:</strong> nine Nazg&ucirc;l in their starting regions, most of them in Mordor. The Eye starts on Eriador.</li>
+      <li><strong>Objectives:</strong> the introductory set, face up: Attain the Blessing of the Elves; Saruman, Your Staff Is Broken; Challenge Sauron; and Destroy the One Ring.</li>
+      <li><strong>Characters:</strong> two each, the rulebook's suggested pairs. Frodo and Sam go with Legolas, and that player goes first. Characters start where their card says.</li>
+      <li><strong>Player deck:</strong> set the Skies Darken cards aside. Shuffle a number of events for your player count into the 48 region cards, and deal starting hands face up (two each at four or five players, three at three, four at one or two). Split the rest into four piles for the introductory game, shuffle one Skies Darken into each, and stack them.</li>
+    </ol>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>2</b> Your turn: four actions here, one action somewhere else</p>
-  <h2>Two characters, and a deliberately unfair split of your attention</h2>
+  <p class="num"><b>2</b> The pitch</p>
+  <h2>We're all on the same side, and there's only one way to lose.</h2>
 
-  <p>On your turn you take <strong>four actions with one of your characters and exactly one action with the other</strong>. Then you draw two player cards. Then the shadow deck answers you.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"We're the Fellowship and its allies, all on one team. Each of you plays two characters. To win, we finish three story objectives, then get Frodo to Mount Doom and destroy the Ring."</p>
+    <p><span class="do">[Point at the hope track.]</span> "There's exactly one way to lose: <strong>hope</strong> runs out. Every bad thing in the game costs hope. So the question all game is: what will this cost us in hope, and can we afford it?"</p>
+  </div>
+</article>
 
-  <p>That four-and-one split is the cleverest small rule in the box. You have two people on a continent-sized map and you can only really be doing one thing. The second character is not a second worker, they are a reminder: somebody is moving one step per turn while the world burns somewhere else.</p>
+<article class="pt">
+  <p class="num"><b>3</b> A turn</p>
+  <h2>Four actions with one character, one with the other. Then the dark answers.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"On your turn, take up to four actions with one of your characters and one with the other. Then draw two player cards. Then flip shadow cards, as many as the threat rate, and they make things worse."</p>
+    <p>"So you can't be everywhere. Every turn, one character is doing the real work."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 760 220" role="img" aria-labelledby="tn-t tn-d">
@@ -232,143 +259,53 @@ a{color:var(--ember)}
     <figcaption>ACT, DRAW, AND THEN LISTEN TO WHAT THE DARK HAS TO SAY ABOUT IT.</figcaption>
   </figure>
 
-  <p>Actions are the ordinary verbs of a war: move along the roads, raise troops, march them, give battle, take a stronghold back, hand a card to someone standing next to you, complete an objective. Most of them are paid for with the icons on your cards.</p>
+  <p class="aside">Mention the hand limit of seven once, and only enforce it when someone hits it.</p>
+</article>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Four actions in one place and one action in another. <strong>The rule is telling you that you cannot be everywhere, so decide early where you are not going.</strong></p>
+<article class="pt">
+  <p class="num"><b>4</b> Cards and symbols</p>
+  <h2>Show one region card, and the token you get for it.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Hold up a region card.]</span> "Each card has a region and a symbol. Most actions cost symbols: <strong>Friendship</strong> to raise troops, <strong>Valor</strong> to take back strongholds, <strong>Stealth</strong> to hide Frodo, <strong>Resistance</strong> to reroll dice."</p>
+    <p>"To turn a card into a symbol, <strong>prepare</strong> at a haven: discard the card, take that symbol's token. And if two of our characters stand together, one can hand the other a card for the region they're in."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>3</b> Your hand is a resource, a clock and a rescue kit at once</p>
-  <h2>Every card you spend on the war is a card Frodo does not get</h2>
+  <p class="num"><b>5</b> The war</p>
+  <h2>Travel, muster, attack, capture. One sentence each.</h2>
 
-  <p>Player cards show regions, and along their edge, icons. The icons are what actions actually cost. Broadly: <strong>valour</strong> for fighting and taking strongholds back, <strong>friendship</strong> for raising troops and allies, <strong>stealth</strong> for hiding the hobbits, and <strong>the Ring</strong> for rerolling dice you cannot live with.</p>
-
-  <p>Three separate pressures live in that one hand of cards.</p>
-
-  <ul class="clean">
-    <li><strong>It is your economy.</strong> Every useful thing you do is paid for out of it.</li>
-    <li><strong>It is the clock.</strong> The player deck is finite. If it cannot give you your two cards, you lose hope for every card it could not deal. The deck running dry is a real, calculable death.</li>
-    <li><strong>It is Frodo's survival.</strong> Stealth icons are the only thing that lets the hobbits move safely, and Ring icons are the only thing that buys a second chance on a bad roll.</li>
-  </ul>
-
-  <p>So the fundamental tension of the game is not "which threat do I answer first". It is <strong>this card, in my hand, right now: war or hobbits?</strong> A veteran group is recognisable by how much of their hand they refuse to spend.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Cards are the whole economy and the hobbits are competing for them. <strong>Every stealth icon you burn on a battle is a search roll you will be making later.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"<strong>Travel</strong> along the paths, taking friendly troops with you. <strong>Muster</strong>: at an allied location, pay one Friendship for a troop. <strong>Attack</strong> where our troops and theirs meet: roll a battle die per troop, up to three."</p>
+    <p>"And <strong>capture</strong>: at a shadow stronghold with our troops and none of theirs, pay three Valor. That's <strong>two hope back</strong>. The war is where hope comes from."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>4</b> The shadow deck, and its two faces</p>
-  <h2>Evil arrives as either a march or a muster, and you can see which is coming</h2>
+  <p class="num"><b>6</b> Frodo and the search</p>
+  <h2>Move Frodo once on the board, and show the choice: pay Stealth or roll.</h2>
 
-  <p>At the end of your turn you flip cards from the shadow deck. The backs come in two kinds, and the back tells you the flavour of the bad news before you read the card.</p>
-
-  <div class="scroll">
-  <table>
-    <thead><tr><th>The back</th><th>What happens</th><th>What it means for you</th></tr></thead>
-    <tbody>
-      <tr><td class="n">March</td><td>Shadow armies advance along the battle lines toward your havens, and fight whatever they meet</td><td>The front moves. Undefended places change hands</td></tr>
-      <tr><td class="n">Muster</td><td>New troops appear at a shadow location, and the Eye and the Nazg&ucirc;l are repositioned, generally toward Frodo</td><td>The hunt tightens. The map gets heavier</td></tr>
-    </tbody>
-  </table>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Whenever Frodo travels, whoever moves him pays one <strong>Stealth</strong>, or he's searched for. <span class="do">[Move Frodo one step and count aloud.]</span> A search rolls a die for every Nazg&ucirc;l in his region and every shadow troop where he's standing, up to seven."</p>
+    <p>"Some faces do nothing. <strong>Weary</strong> costs a hope. <strong>Exposed</strong> costs a hope unless he's in a haven. <strong>Recall</strong> sends a Nazg&ucirc;l home to Mordor. Characters with him can spend Resistance to reroll."</p>
   </div>
 
-  <p>How many you flip is the <strong>threat rate</strong>, and it climbs through the game. It never falls. The early game deals you one or two of these and feels manageable; the late game deals you a fistful every turn and feels like the walls closing in, which is precisely the intended shape of the story.</p>
-
-  <p>There is also the game's version of an epidemic: a card that darkens the skies, raises the threat rate, puts fresh troops out, and shuffles everything already discarded back on top of the deck, so the places that have already suffered are the places about to suffer again.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The threat rate only rises. <strong>A plan that works this turn and takes four more turns to pay off may be a plan for a different, easier game.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>5</b> Hope, the one number</p>
-  <h2>Your life total, spent by every misfortune on the board</h2>
-
-  <p>The hope track sits there and everything drains it. Havens falling costs you hope. The Eye finding Frodo costs you hope, two at a stroke. Search dice come up despair, you lose hope. The deck runs short, you lose hope.</p>
-
-  <p>And it goes back up, which is the part new players underrate. Taking a shadow stronghold back is worth <strong>two hope</strong>. Objectives restore hope. Characters and events restore hope. A group that has been beaten around the map for an hour can still be perfectly healthy, because hope is not damage, it is morale, and morale can be rebuilt.</p>
-
-  <p>This is why the war on the map is worth fighting even though Frodo is the win condition. The war is where hope comes from. You are not defending Gondor for Gondor's sake. You are defending it because losing it is a two-point hit and taking it back is a two-point gift, and those points are the fuel for the thing that actually wins.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Hope is spendable and rebuildable. <strong>Treat it as a budget, not as a health bar you flinch at.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>6</b> Frodo moves, and the world listens</p>
-  <h2>Stealth is a cost, and if you do not pay it you roll for it</h2>
-
-  <p>The hobbits walk east like anyone else, except for one rule: <strong>every time Frodo travels, you should be spending a stealth icon to go unseen.</strong> Pay it and the journey is quiet. Fail to pay it and you trigger a <strong>search</strong>.</p>
-
-  <p>A search is a handful of black dice, and the dice are counted from the situation you have walked into: <strong>one for every shadow troop and every Nazg&ucirc;l in the region you entered, plus one for every point of hope you are missing.</strong> Seven is the ceiling. Each die can come up despair, which costs hope; other faces are survivable, and some send a Nazg&ucirc;l back to Mordor, which is the closest thing the hobbits get to good news.</p>
-
-  <figure>
-    <svg viewBox="0 0 760 250" role="img" aria-labelledby="se-t se-d">
-      <title id="se-t">How a search roll is counted</title>
-      <desc id="se-d">The dice for a search roll are counted from three sources added together: two dice for the two shadow troops in the region, one die for the Nazgul there, and three dice for three points of hope already lost, making six dice out of a maximum of seven.</desc>
-      <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#8E9A93">
-        <text x="20" y="26">TROOPS IN THE REGION</text>
-        <text x="250" y="26">NAZG&#219;L THERE</text>
-        <text x="440" y="26">HOPE YOU HAVE ALREADY LOST</text>
-      </g>
-      <g stroke="#080C0B" stroke-width="2">
-        <rect x="20" y="40" width="34" height="34" rx="5" fill="#8E2F28"/>
-        <rect x="62" y="40" width="34" height="34" rx="5" fill="#8E2F28"/>
-        <rect x="250" y="40" width="34" height="34" rx="5" fill="#1D1512" stroke="#8E9A93"/>
-        <rect x="440" y="40" width="34" height="34" rx="5" fill="#7FB6C4" opacity=".5"/>
-        <rect x="482" y="40" width="34" height="34" rx="5" fill="#7FB6C4" opacity=".5"/>
-        <rect x="524" y="40" width="34" height="34" rx="5" fill="#7FB6C4" opacity=".5"/>
-      </g>
-      <g font-family="Cinzel, serif" font-size="20" fill="#FBF6E9">
-        <text x="112" y="64">+</text>
-        <text x="300" y="64">+</text>
-        <text x="580" y="64">=</text>
-        <text x="614" y="64" fill="#D9612A" font-size="26">6 DICE</text>
-      </g>
-      <text x="614" y="86" font-family="IBM Plex Mono, monospace" font-size="10" fill="#8E9A93">OUT OF A POSSIBLE 7</text>
-      <path d="M20 112 H740" stroke="rgba(233,226,208,.16)" stroke-width="1"/>
-      <text x="20" y="146" font-family="Cinzel, serif" font-size="16" fill="#FBF6E9">The third column is the cruel one.</text>
-      <text x="20" y="176" font-family="Spectral, serif" font-size="16" fill="#E9E2D0">Every point of hope you have already lost makes the next search worse,</text>
-      <text x="20" y="200" font-family="Spectral, serif" font-size="16" fill="#E9E2D0">and a worse search is how you lose the next point of hope.</text>
-      <g stroke="#D9612A" stroke-width="1.6" fill="none">
-        <path d="M470 150 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0" stroke-dasharray="5 5" transform="translate(80,30) scale(.62)"/>
-        <path d="M556 190 l10 -12 l-13 -4" />
-      </g>
-      <text x="600" y="196" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#D9612A">THE SPIRAL</text>
-    </svg>
-    <figcaption>HOPE IS BOTH THE THING YOU ARE PROTECTING AND THE THING PROTECTING YOU.</figcaption>
-  </figure>
-
-  <p>Read that middle term again, because it is the design's sharpest edge. <strong>Hope is not just your life total, it is your dice penalty.</strong> Lose some and every future search is more dangerous, which loses you more. The game has a downward spiral built into its core rule, and half of good play is refusing to enter it.</p>
-
-  <div class="trap">
-    <b>The instinct to unlearn</b>
-    <p>In most co-ops you spend your resources on the emergency in front of you and trust that you will find more. Here, spending your last stealth icon on a battle is how a quiet hobbit walk becomes six dice. Keep stealth in reserve the way you would keep a healing potion, not the way you keep small change.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Pay the stealth or roll the dice. <strong>And the dice get worse precisely when you can least afford them.</strong></p>
-  </div>
+  <p class="aside">Every Stealth spent on the war is a search rolled later. Say that sentence once, and let them feel it.</p>
 </article>
 
 <article class="pt">
   <p class="num"><b>7</b> The Eye</p>
-  <h2>Sauron's attention is a token, and you can move it</h2>
+  <h2>Show the Eye moving to a battle. Fighting is how you look away from Frodo.</h2>
 
-  <p>The Eye of Sauron sits on a region of the map. It is not an army and it does not fight; it represents where the Dark Lord is looking. Shadow cards drag it toward Frodo, and when it arrives somewhere important the consequences are brutal: <strong>if the Eye is already in Frodo's region when Sauron's gaze next sweeps, you lose two hope on the spot</strong>.</p>
-
-  <p>The thing that makes this a great mechanism rather than just a threat is that you can pull the gaze away. <strong>Fighting attracts attention.</strong> A battle in the north, a stronghold stormed, a loud victory somewhere that does not matter: Sauron looks at the noise, and the hobbits are, for a moment, unregarded.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Move the Eye from Frodo's region to a distant battle.]</span> "This is where Sauron is looking. When we attack or capture somewhere, the Eye moves there first. When a Skies Darken card comes up, part of it is <strong>I See You</strong>: if the Eye is already on Frodo's region, we lose two hope; if not, it moves to him."</p>
+    <p>"So a loud battle in the wrong place can be exactly what Frodo needs."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 760 240" role="img" aria-labelledby="ey-t ey-d">
@@ -399,160 +336,104 @@ a{color:var(--ember)}
     </svg>
     <figcaption>SOMETIMES YOU FIGHT A BATTLE YOU DO NOT NEED TO WIN, IN A PLACE YOU DO NOT CARE ABOUT.</figcaption>
   </figure>
+</article>
 
-  <p>Once that clicks, the whole war on the map reads differently. Armies, sieges and heroes are not a second game bolted on to the hobbits' journey. They are the cover story. Half of what the Fellowship does is <strong>be interesting somewhere else</strong>, and Tolkien would recognise the strategy exactly.</p>
+<article class="pt">
+  <p class="num"><b>8</b> The shadow phase</p>
+  <h2>Flip one shadow card for real, and read only the half its back says.</h2>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Attention is a resource you can spend. <strong>The war is loud on purpose.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Flip one and point at the back of the next.]</span> "Shadow cards do one half or the other. A red flag on the back means its top half: armies <strong>advance</strong> and fight. A black banner means the bottom half: <strong>reinforcements</strong> arrive, and the Nazg&ucirc;l and the Eye creep toward Frodo."</p>
+    <p>"If a haven falls to the shadow, that's <strong>three hope</strong>. So the map matters, even though Frodo is the win."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>8</b> The Nazg&ucirc;l</p>
-  <h2>Not an army: a set of dice that follow you around</h2>
+  <p class="num"><b>9</b> The two clocks</p>
+  <h2>Point at the player deck, then the threat track.</h2>
 
-  <p>The Nazg&ucirc;l drift across the map toward wherever Sauron is looking, which is to say toward Frodo. They do not fight your armies in the ordinary way. What they do is <strong>add dice to searches</strong>, and that is a far nastier thing to be.</p>
-
-  <p>One Rider standing in the region you were about to walk into is one more die every time the hobbits move through. Three of them gathered on the road ahead and the road is effectively closed: you would be rolling a fistful of despair to take a single step.</p>
-
-  <p>They can be pushed back to Mordor, by lucky search results and by a few character abilities, and doing so is worth more than it looks, because you are not removing a monster, you are removing dice from every roll you make for the rest of the journey.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Nazg&ucirc;l are not blockers, they are <strong>a tax on every future step the hobbits take</strong>. Clear the road before you walk it.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Hidden in our deck are <strong>Skies Darken</strong> cards. When one comes up, things get worse and the threat rate climbs; we'll read the first one together. The threat rate never goes down."</p>
+    <p>"And if the player deck can't give you your two cards, we lose a hope for each one. So the deck is a clock. Don't spend turns tidying."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>9</b> Thirteen characters, and why the pair matters</p>
-  <h2>You are not picking favourites, you are picking a division of labour</h2>
+  <p class="num"><b>10</b> Objectives and Mount Doom</p>
+  <h2>Read the three objectives aloud, then the ending.</h2>
 
-  <p>Each player takes two characters from the thirteen, and each has a special ability drawn straight from the story: a fighter who wins battles that ought to be lost, a captain who raises troops cheaply, a wanderer who covers ground, a wizard who mends things you thought were broken.</p>
-
-  <p>What makes the choice interesting is that the map has two jobs going at once, and every character leans toward one of them. Somebody has to walk beside the hobbits, feeding them stealth and taking the dangerous steps. Somebody has to hold the west together so the hope track does not bleed out. A team of five great warriors will win every battle and lose the game in Mordor.</p>
-
-  <div class="aside">
-    The usual failure of a first game is emotional casting. You take the characters you love, they all turn out to be soldiers, and by the time you notice, the hobbits are alone at the edge of a very large map with nobody to hand them a card.
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Ask the table one question before anyone picks: <strong>who is going to Mordor, and who is holding the line?</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Read each objective card.]</span> "These three come first. When all three are done, Frodo can try for the Ring: at Mount Doom he spends <strong>five Resistance</strong>, and we make one last roll."</p>
+    <p>"That roll counts the Nazg&ucirc;l and troops there, plus <strong>one extra die for every hope we've lost</strong>. If we finish with at least one hope, we win. So every hope we keep is one fewer die at the end."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>10</b> Objectives: three acts before the ending</p>
-  <h2>The story is shuffled, but its shape is not</h2>
-
-  <p>Before Mount Doom you must complete <strong>three objectives</strong>, drawn from a deck of roughly two dozen. They are episodes from the book: break Isengard, hold a siege, rouse an ally, rescue someone who ought not to be where they are.</p>
-
-  <p>Because they are dealt fresh each time, no two games send you to the same places, which is where the replay value sits. But they always perform the same structural job: they are act breaks. Each one hands you a target, a scramble to hit it, and a reward, usually including hope, which lifts you just before the next wave of darkness pushes you back down.</p>
-
-  <p>Practically, they are also the best pacing tool you have. A group that completes its first objective early is a group with hope in the bank, working on the second while the threat rate is still low. A group that spends the first hour reacting to whatever the shadow deck did last has three objectives still to do in a world that is now twice as dangerous.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Objectives are not side quests, they are the schedule. <strong>Start the first one on turn one, not when the map calms down, because it will not.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>11</b> Mount Doom</p>
-  <h2>The ending is a dice roll, and you spend the whole game buying it down</h2>
-
-  <p>The final objective never changes. Frodo and Sam must reach Mount Doom with <strong>five Ring icons</strong> gathered up, and then make one last search roll. Survive it with at least a point of hope and the Ring goes into the fire.</p>
-
-  <p>The dice on that last roll are counted the way every search is counted, which means <strong>the hope you have left is the difficulty of the ending</strong>. Arrive with the track nearly full and you are rolling a couple of dice and will probably be fine. Arrive scraped down to your last point and you are rolling near the maximum of seven, needing to come through with something still standing.</p>
-
-  <div class="eg">
-    <b>What it looks like</b>
-    <p>Two groups both get the hobbits to the mountain on the same turn with the same five icons.</p>
-    <p>The first spent the game taking strongholds back and finishing objectives early; they roll a small handful of dice and win comfortably.</p>
-    <p class="out">The second let three havens fall to save a turn here and there. They roll nearly seven and lose the game at the very last moment, which is the most Tolkien way to lose imaginable.</p>
-  </div>
-
-  <p>So hope is not something you spend down to zero as cleverly as possible. It is the currency you carry to the ending. Every point you rebuild in Rohan is a point of margin on the final roll.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>You are not racing to Mount Doom, you are <strong>arriving there rich</strong>. The ending is priced in hope.</p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>12</b> The two clocks you are actually playing against</p>
-  <h2>The deck runs out, and the threat rate runs up</h2>
-
-  <p>Nothing in this game gives you unlimited time, and the limits are not dramatic, which is why they sneak up on people. There are two.</p>
-
-  <ul class="clean">
-    <li><strong>The player deck.</strong> Two cards a turn, forever, out of a finite stack. When it cannot pay you, you bleed hope. This is a hard ceiling on how many turns the game contains and you can literally count it.</li>
-    <li><strong>The threat rate.</strong> Every darkening of the skies means more shadow cards per turn, permanently. The same map you were comfortably managing becomes unmanageable without anything visibly changing about your position.</li>
-  </ul>
-
-  <p>Both clocks punish the same behaviour: tidiness. Cleaning up a region that was not going to kill you, shuffling characters into pretty positions, taking the safe turn again. The game is not scored on how neat the map looks. Nothing you do to the map matters except as it feeds the three objectives, the hope track and the road east.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Turns are finite and each one is worse than the last. <strong>A turn that did not advance an objective, restore hope or move the hobbits was probably a wasted turn.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>13</b> What good play actually looks like</p>
-  <h2>Deciding what to lose, on purpose, early</h2>
-
-  <p>Most of the skill in this game is triage, and triage means choosing the thing you are going to let burn. Some havens are worth two hope and a couple of turns to save. Some are worth two hope and nothing else, and the two turns you would spend are worth more than the two hope.</p>
-
-  <p>A good group talks in these terms out loud, early, and keeps a few things straight:</p>
+  <p class="num"><b>11</b> Park the rest</p>
+  <h2>Character abilities and special cards explain themselves.</h2>
 
   <div class="scroll">
-  <table>
-    <thead><tr><th>The habit</th><th>Why it works</th></tr></thead>
-    <tbody>
-      <tr><td>Name the sacrifice</td><td class="n">Agreeing to abandon a corner of the map stops five players half-defending it for an hour</td></tr>
-      <tr><td>Escort the hobbits</td><td class="n">Someone should be near Frodo with cards in hand; stealth icons in the wrong hand are useless</td></tr>
-      <tr><td>Fight loudly, elsewhere</td><td class="n">Battles pull the Eye. Pick the battle whose noise helps the road east</td></tr>
-      <tr><td>Bank hope before you need it</td><td class="n">Hope restored early lowers the difficulty of every search for the rest of the game</td></tr>
-      <tr><td>Count the deck</td><td class="n">Knowing you have eleven turns left changes which plans are real</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <p>Notice that none of these are clever combinations. This is a game about allocation under pressure, and the cleverness lives in what you refuse to do.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>You cannot save Middle-earth. <strong>You can save enough of it, for long enough, for two hobbits to walk out of the story.</strong></p>
+    <table>
+      <thead><tr><th>Leave out</th><th>Explain it when</th></tr></thead>
+      <tbody>
+        <tr><td>Character abilities</td><td class="cue">Each player reads their own two before the first turn.</td></tr>
+        <tr><td>Special paths and their costs</td><td class="cue">Someone wants to use one.</td></tr>
+        <tr><td>Battle dice faces</td><td class="cue">The first attack.</td></tr>
+        <tr><td>Frodo putting on the Ring</td><td class="cue">Frodo's player asks, or is in trouble.</td></tr>
+        <tr><td>Drums of War and The Wheels of Saruman</td><td class="cue">They come out of the shadow deck.</td></tr>
+        <tr><td>Running out of shadow troops</td><td class="cue">The supply gets low.</td></tr>
+      </tbody>
+    </table>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>14</b> How not to lose your first game</p>
-  <h2>The five mistakes that make the last roll unwinnable</h2>
+  <p class="num"><b>12</b> Three tips</p>
+  <h2>Give three, then hand Frodo's player the first turn.</h2>
 
-  <ul class="clean">
-    <li><strong>Spending stealth icons on the war.</strong> They look like ordinary currency and they are not. When Frodo needs to move and nobody has one, the spiral starts.</li>
-    <li><strong>Defending everything.</strong> Every haven you rush to hold is a turn not spent on an objective, and the threat rate is rising the whole time. Pick what you are giving up.</li>
-    <li><strong>Treating hope as a health bar.</strong> It is the difficulty dial of the ending. Rebuilding it in the quiet middle of the game is not housekeeping, it is the single highest-value thing you can do.</li>
-    <li><strong>Leaving the hobbits unescorted.</strong> Cards cannot teleport. Somebody has to be standing next to Frodo to hand him what he needs, and that person has to have set off for Mordor long before it felt urgent.</li>
-    <li><strong>Starting the objectives late.</strong> Three acts and a finale do not fit into the last third of a game that gets harder every turn. Begin the first one immediately, even clumsily.</li>
-  </ul>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Keep Stealth for Frodo; don't spend it on the war. Start an objective on turn one; the world only gets worse. And decide out loud what we're not defending, so we don't all half-defend everything."</p>
+  </div>
 
-  <p>And the single habit worth building: before each of your turns, ask which of the three things your turn is for. Advance an objective, restore hope, or move the hobbits east. If the answer is none of those, look again at the board, because something on it is quietly winning.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The Ring is destroyed by a roll you can make easy or hard. <strong>Everything you do for two hours is an argument about how many dice you will be holding at the end.</strong></p>
+  <div class="trap">
+    <b>The trap for teachers</b>
+    <p>Playing everyone's turn. Co-op teaches go wrong when the expert decides every move. Suggest, ask, point at the hope track, and let each player choose.</p>
   </div>
 </article>
 
-<footer>
-  <p>That is Fate of the Fellowship. Hold the west, be loud in the wrong places, keep the two small ones unobserved, and arrive at the mountain with hope still in the bank.</p>
-  <p><a href="../">&larr; back to the shelf</a></p>
-</footer>
+<article class="pt">
+  <p class="num"><b>13</b> The first turns</p>
+  <h2>Coach out loud through the first full round of the table, and the first Skies Darken.</h2>
+
+  <p>When you see one of these, a single question usually fixes it:</p>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>You see</th><th>Ask</th></tr></thead>
+      <tbody>
+        <tr><td>Stealth being spent on a battle</td><td class="cue">"Who's paying for Frodo's next step?"</td></tr>
+        <tr><td>Frodo walking into Nazg&ucirc;l</td><td class="cue">"How many dice would that be?"</td></tr>
+        <tr><td>Two characters both moving lots</td><td class="cue">"Which one gets the four actions?"</td></tr>
+        <tr><td>Nobody working on an objective</td><td class="cue">"Which objective is closest?"</td></tr>
+        <tr><td>Rushing to every threatened haven</td><td class="cue">"Which haven are we willing to lose?"</td></tr>
+        <tr><td>The Eye sitting on Frodo</td><td class="cue">"Where could we fight to pull it away?"</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>After the first Skies Darken, step back. The rising threat rate will do the rest of the teaching.</p>
+
+  <div class="note">
+    <span class="lab">The whole teach in one line</span>
+    <p>One way to lose: hope. <strong>Four actions and one, cards into symbols, the war that buys hope back, Frodo's Stealth or search, the Eye you can distract, and an ending priced in the hope you kept.</strong></p>
+  </div>
+</article>
+
+<footer>A teaching guide for The Lord of the Rings: Fate of the Fellowship by Matt Leacock (Z-Man Games, 2025). This page is about how to teach the game; the rulebook in the box has the starting troop placements, the difficulty levels and the full card effects. <a href="../">Back to the shelf</a>.</footer>
 
 </div>
 
@@ -600,7 +481,7 @@ a{color:var(--ember)}
     ring.setAttribute('transform', 'translate(' + (x0 + (n - 1) * gap) + ',' + y + ')');
     iris.setAttribute('r', (1.6 + (n - 1) / (pts.length - 1) * 4.4).toFixed(2));
     count.textContent = n + ' / ' + pts.length;
-    svg.setAttribute('aria-label', 'Point ' + n + ' of ' + pts.length);
+    svg.setAttribute('aria-label', 'Step ' + n + ' of ' + pts.length);
   }
 
   var ticking = false;

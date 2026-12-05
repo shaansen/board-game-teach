@@ -20,7 +20,7 @@ your first game.
 | `games/aeons-end.html` | Aeon's End, 12-step teacher's guide |
 | `games/obsession.html` | Obsession, 22 points, complete |
 | `games/paperback.html` | Paperback, 10 points, complete |
-| `games/fate-of-the-fellowship.html` | The Lord of the Rings: Fate of the Fellowship, 14 points, complete |
+| `games/fate-of-the-fellowship.html` | The Lord of the Rings: Fate of the Fellowship, 13-step teacher's guide |
 | `games/harvest.html` | Harvest, 14 points, complete |
 | `games/hollywood-1947.html` | Hollywood 1947, 13-step teacher's guide |
 | `games/three-sisters.html` | Three Sisters, 14 points, complete |
@@ -135,7 +135,7 @@ estate in the rail, one hex per teaching step;
 `terra-mystica.html` cycles power through three bowls in the rail as you read;
 `gaia-project.html` lights one step of six research tracks per point;
 `great-western-trail.html` walks a steer up a line of trail posts toward Kansas City;
-`fate-of-the-fellowship.html` opens the Eye a little wider with every point; `three-sisters.html` pencils an
+`fate-of-the-fellowship.html` opens the Eye a little wider with every teaching step; `three-sisters.html` pencils an
 X into a row of scoresheet boxes with a sprout walking along it; `sleeping-gods-distant-skies.html` flies a
 plane across the horizon while a pocket watch hand comes round.
 
