@@ -22,6 +22,7 @@ your first game.
 | `games/paperback.html` | Paperback, 10 points, complete |
 | `games/fate-of-the-fellowship.html` | The Lord of the Rings: Fate of the Fellowship, 14 points, complete |
 | `games/harvest.html` | Harvest, 14 points, complete |
+| `games/hollywood-1947.html` | Hollywood 1947, 13-step teacher's guide |
 | `games/three-sisters.html` | Three Sisters, 14 points, complete |
 | `games/glass-road.html` | Glass Road, 14 points, complete |
 | `games/great-western-trail.html` | Great Western Trail, 14 points, complete |
@@ -128,6 +129,7 @@ estate in the rail, one hex per teaching step;
 `parks.html` walks a hiker along a trail that turns through the four seasons as you read;
 `wyrmspan.html` lights one cave chamber per point and walks an adventurer along them;
 `harvest.html` ripens a field of seedlings in the rail;
+`hollywood-1947.html` exposes one frame of a filmstrip per teaching step;
 `lost-ruins-of-arnak.html` fills the moon a little further with every point;
 `the-manhattan-project.html` machines one bomb core per point along a line in the rail;
 `terra-mystica.html` cycles power through three bowls in the rail as you read;

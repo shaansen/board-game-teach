@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hollywood 1947: Teach It Properly</title>
+<meta name="description" content="How to teach Hollywood 1947 to a table that has never played: a thirteen-step script with setup, what to say, what to show, and how to run the first movie when you might be a Communist yourself.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;0,6..96,800;1,6..96,600&family=Libre+Franklin:ital,wght@0,400;0,600;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0D0C0B;
+  --deep:#171513;
+  --panel:#211E1B;
+  --silver:#E4DFD3;
+  --dim:#A19A8D;
+  --gold:#E2B24C;
+  --gold-soft:rgba(226,178,76,.12);
+  --patriot:#4C7FC4;
+  --red:#C8443A;
+  --star:#F4D370;
+  --line:rgba(228,223,211,.14);
+  --display:"Bodoni Moda",Didot,Georgia,serif;
+  --body:"Libre Franklin",system-ui,sans-serif;
+  --mono:"Courier Prime","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--silver);font-family:var(--body);font-size:17px;line-height:1.66;
+  -webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(760px 420px at 50% -120px, rgba(244,211,112,.16), transparent 68%),
+    radial-gradient(520px 380px at 100% 30%, rgba(200,68,58,.07), transparent 70%),
+    radial-gradient(520px 380px at 0% 60%, rgba(76,127,196,.07), transparent 70%),
+    linear-gradient(180deg,var(--night),var(--deep) 80%);
+  background-attachment:fixed;
+}
+.wrap{max-width:800px;margin:0 auto;padding:0 22px 90px}
+
+/* ---------- the filmstrip rail ---------- */
+.rail{
+  position:sticky;top:0;z-index:20;background:rgba(13,12,11,.95);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 22px;
+}
+.rail-in{max-width:800px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.rail-lab{
+  font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold);white-space:nowrap;min-width:7.4em;
+}
+.strip{
+  flex:1;min-width:120px;height:26px;display:flex;gap:3px;align-items:center;
+  padding:0 4px;background:#050505;border-radius:2px;position:relative;
+  border-top:4px dotted rgba(228,223,211,.28);border-bottom:4px dotted rgba(228,223,211,.28);
+}
+.strip .fr{
+  flex:1;height:12px;background:#24211D;border-radius:1px;
+  transition:background .3s ease,box-shadow .3s ease;
+}
+.strip .fr.lit{background:var(--star);box-shadow:0 0 7px rgba(244,211,112,.65)}
+.rail-count{font-family:var(--mono);font-size:12px;color:var(--dim);white-space:nowrap}
+
+.backlink{
+  display:inline-block;margin-top:26px;font-family:var(--mono);font-size:12px;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--dim);text-decoration:none;
+  border-bottom:1px solid transparent;
+}
+.backlink:hover{color:var(--gold);border-bottom-color:var(--gold)}
+
+/* ---------- marquee header ---------- */
+header.top{padding:34px 0 44px;border-bottom:1px solid var(--line);text-align:center}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:22px 0 18px}
+.marquee{
+  display:inline-block;padding:22px 34px 18px;border:2px solid var(--gold);border-radius:4px;position:relative;
+  box-shadow:0 0 0 6px var(--night),0 0 0 7px rgba(226,178,76,.4),0 0 40px rgba(226,178,76,.18);
+}
+.marquee::before,.marquee::after{
+  content:"";position:absolute;left:10px;right:10px;height:4px;
+  background:radial-gradient(circle,var(--star) 1.4px,transparent 2px) 0 0/12px 4px repeat-x;
+}
+.marquee::before{top:6px}.marquee::after{bottom:6px}
+h1{
+  font-family:var(--display);font-weight:800;font-size:clamp(46px,10vw,92px);
+  line-height:.95;margin:0;color:#FFF8E6;letter-spacing:.01em;
+}
+h1 small{display:block;font-family:var(--mono);font-weight:400;font-size:.15em;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.lede{font-size:19px;color:var(--dim);max-width:52ch;margin:26px auto 0}
+
+/* ---------- steps ---------- */
+.pt{border-top:1px solid var(--line);padding:44px 0 8px;scroll-margin-top:56px}
+.pt:first-of-type{border-top:none}
+.num{
+  display:inline-flex;align-items:center;gap:12px;margin:0 0 12px;
+  font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);
+}
+.num b{
+  min-width:46px;height:30px;padding:0 8px;display:grid;place-items:center;
+  border:1.5px solid var(--gold);color:var(--gold);font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:.08em;
+}
+h2{
+  font-family:var(--display);font-weight:600;font-size:clamp(28px,5vw,40px);
+  line-height:1.1;margin:0 0 16px;max-width:26ch;color:#FFF8E6;
+}
+.pt > p{max-width:62ch;margin:0 0 16px}
+strong{font-weight:700;color:#FFF8E6}
+
+.beat{margin:22px 0;max-width:62ch;padding:16px 20px 16px 20px;border-left:3px solid}
+.beat > b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.beat p{margin:0 0 12px}
+.beat p:last-child{margin:0}
+.beat ol{margin:0;padding-left:22px}
+.beat ol li{margin:0 0 8px}
+.say{border-color:var(--gold);background:var(--gold-soft)}
+.say > b{color:var(--gold)}
+.say p{font-family:var(--mono);font-size:16.5px;line-height:1.6;color:#FFF8E6}
+.say strong{color:var(--star)}
+.do{font-style:italic;color:var(--dim)}
+.setup{border-color:var(--dim);background:rgba(228,223,211,.05)}
+.setup > b{color:var(--silver)}
+.trap{border-color:var(--red);background:rgba(200,68,58,.10)}
+.trap > b{color:#EC8077}
+.aside{max-width:58ch;margin:22px 0;padding-left:18px;border-left:2px solid var(--line);font-style:italic;color:var(--dim)}
+.note{margin:30px 0 0;padding:18px 22px;max-width:62ch;background:rgba(244,211,112,.08);border:1px solid rgba(226,178,76,.45)}
+.note .lab{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.note p{margin:0}
+.pat{color:#86AEE6;font-weight:700}
+.com{color:#EC8077;font-weight:700}
+
+figure{margin:28px 0;padding:18px;background:rgba(228,223,211,.04);border:1px solid var(--line)}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-family:var(--mono);font-size:12px;color:var(--dim);margin-top:12px;text-align:center;line-height:1.6}
+.scroll{overflow-x:auto;margin:24px 0}
+table{border-collapse:collapse;width:100%;min-width:440px;font-size:16px}
+th,td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);font-weight:400}
+td.n{font-family:var(--mono);color:var(--gold);white-space:nowrap}
+td.cue{font-style:italic;color:#FFF8E6}
+
+/* figure ink */
+.f-panel{fill:var(--panel)}.f-gold{fill:var(--gold)}.f-star{fill:var(--star)}.f-pat{fill:var(--patriot)}.f-red{fill:var(--red)}.f-night{fill:var(--night)}.f-none{fill:none}
+.s-dim{stroke:var(--dim)}.s-gold{stroke:var(--gold)}.s-silver{stroke:var(--silver)}
+.tt{font-family:"Libre Franklin",sans-serif;font-size:14px;fill:var(--silver)}
+.tb{font-family:"Libre Franklin",sans-serif;font-size:14px;font-weight:700;fill:#FFF8E6}
+.ts{font-family:"Courier Prime",monospace;font-size:11.5px;fill:var(--dim);letter-spacing:.06em}
+.tk{font-family:"Courier Prime",monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em}
+
+footer{margin:64px 0 0;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
+a{color:var(--gold)}
+@media(max-width:620px){body{font-size:16.5px}.rail-lab{display:none}.marquee{padding:20px 18px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media print{.rail{display:none}}
+</style>
+</head>
+<body>
+
+<div class="rail">
+  <div class="rail-in">
+    <span class="rail-lab" id="lab">scene 1</span>
+    <span class="strip" id="strip" role="img" aria-label="A strip of film, one frame exposed per step of the teach"></span>
+    <span class="rail-count" id="count">1 / 13</span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<a class="backlink" href="../">&larr; the shelf</a>
+
+<header class="top">
+  <p class="eyebrow">Teach it properly &middot; 13 steps &middot; about 12 minutes</p>
+  <div class="marquee">
+    <h1><small>Now showing</small>Hollywood 1947</h1>
+  </div>
+  <p class="lede">A script for whoever is teaching: what to say, what to show, what to leave until it comes up, and how to run the first movie when you might be a Communist yourself.</p>
+</header>
+
+<article class="pt">
+  <p class="num"><b>01</b> Before they sit down</p>
+  <h2>Set up everything except the loyalties. Deal those after the teach.</h2>
+
+  <p>You might end up a Communist. If you know your loyalty while you teach, your tone will give something away, or the table will think it does. So teach first, then deal loyalties and run the eyes-closed moment.</p>
+
+  <div class="beat setup">
+    <b>Set up</b>
+    <ol>
+      <li><strong>Jobs:</strong> shuffle the nine job cards and deal one face up to each player. The rest go face up in the middle.</li>
+      <li><strong>Dice:</strong> one star die per player. Everyone rolls and leaves the die in front of them.</li>
+      <li><strong>Propaganda:</strong> shuffle the deck and deal three to each player as a hidden hand. The rest is the draw deck.</li>
+      <li><strong>Genres:</strong> shuffle the genre posters face down in the middle.</li>
+      <li><strong>Middle of the table:</strong> the four tokens and the nine filmstrips.</li>
+      <li><strong>Loyalties:</strong> build the loyalty deck for your player count from the table below, shuffle it, and set it aside. Don't deal it yet.</li>
+    </ol>
+  </div>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Players</th><th>Patriot</th><th>Communist</th><th>Rising Star</th></tr></thead>
+      <tbody>
+        <tr><td>4</td><td class="n">2</td><td class="n">1</td><td class="n">1</td></tr>
+        <tr><td>5</td><td class="n">3</td><td class="n">2</td><td class="n">0</td></tr>
+        <tr><td>6</td><td class="n">3</td><td class="n">2</td><td class="n">1</td></tr>
+        <tr><td>7</td><td class="n">4</td><td class="n">2</td><td class="n">1</td></tr>
+        <tr><td>8</td><td class="n">4</td><td class="n">3</td><td class="n">1</td></tr>
+        <tr><td>9</td><td class="n">5</td><td class="n">3</td><td class="n">1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="aside">One to three players use two dice and two jobs each, plus face-down "ghost" cards. Teach the main game first; the adjustments are in the rulebook.</p>
+</article>
+
+<article class="pt">
+  <p class="num"><b>02</b> The pitch</p>
+  <h2>A studio, a red scare, and someone at this table slipping propaganda into the pictures.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"It's 1947. We all work at the same little movie studio. Most of us are loyal <strong>Patriots</strong>. But a few of us are secret <strong>Communists</strong>, sneaking propaganda into our films."</p>
+    <p>"We'll make up to seven movies together. Every movie gets judged: did it come out patriotic, or communist? And the whole time we'll be arguing about who put what in it."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>03</b> Who wins</p>
+  <h2>First team to four movies. Ties go red.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>(Hold up a blue and a red filmstrip.) "Patriots win when <strong>four</strong> of our movies come out patriotic. Communists win when four come out communist, and every tie counts as communist. The moment either team gets to four, the game ends."</p>
+    <p>"With four players, or six or more, one of us is the <strong>Rising Star</strong>, who's on nobody's side. The Rising Star wants it to reach three movies each, then a seventh movie that's a dead heat or won by just one symbol. Then the Rising Star wins alone."</p>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 700 200" role="img" aria-labelledby="sc-t sc-d">
+      <title id="sc-t">The race to four movies</title>
+      <desc id="sc-d">Seven film frames in a row. The first six alternate between patriot blue and communist red, reaching three each. The seventh frame is gold and labelled Rising Star: it wins if that movie is tied or won by only one symbol. Above, a note says the first team to four movies wins, and ties count as communist.</desc>
+      <rect x="20" y="58" width="660" height="92" rx="3" class="f-night"/>
+      <g fill="rgba(228,223,211,.35)">
+        <rect x="30" y="64" width="8" height="6" rx="1"/><rect x="120" y="64" width="8" height="6" rx="1"/><rect x="210" y="64" width="8" height="6" rx="1"/><rect x="300" y="64" width="8" height="6" rx="1"/><rect x="390" y="64" width="8" height="6" rx="1"/><rect x="480" y="64" width="8" height="6" rx="1"/><rect x="570" y="64" width="8" height="6" rx="1"/><rect x="660" y="64" width="8" height="6" rx="1"/>
+        <rect x="30" y="138" width="8" height="6" rx="1"/><rect x="120" y="138" width="8" height="6" rx="1"/><rect x="210" y="138" width="8" height="6" rx="1"/><rect x="300" y="138" width="8" height="6" rx="1"/><rect x="390" y="138" width="8" height="6" rx="1"/><rect x="480" y="138" width="8" height="6" rx="1"/><rect x="570" y="138" width="8" height="6" rx="1"/><rect x="660" y="138" width="8" height="6" rx="1"/>
+      </g>
+      <rect x="44" y="78" width="80" height="52" rx="2" class="f-pat"/>
+      <rect x="134" y="78" width="80" height="52" rx="2" class="f-red"/>
+      <rect x="224" y="78" width="80" height="52" rx="2" class="f-pat"/>
+      <rect x="314" y="78" width="80" height="52" rx="2" class="f-red"/>
+      <rect x="404" y="78" width="80" height="52" rx="2" class="f-red"/>
+      <rect x="494" y="78" width="80" height="52" rx="2" class="f-pat"/>
+      <rect x="584" y="78" width="80" height="52" rx="2" class="f-gold"/>
+      <g class="tk" text-anchor="middle" fill="#FFF8E6">
+        <text x="84" y="109">1</text><text x="174" y="109">2</text><text x="264" y="109">3</text><text x="354" y="109">4</text><text x="444" y="109">5</text><text x="534" y="109">6</text>
+      </g>
+      <text x="624" y="109" class="tk" text-anchor="middle" fill="#0D0C0B">7</text>
+      <text x="20" y="30" class="tb">First team to four movies wins.</text>
+      <text x="20" y="48" class="ts">A TIED MOVIE COUNTS AS COMMUNIST</text>
+      <text x="680" y="176" class="ts" text-anchor="end">3 ALL AFTER SIX? THE SEVENTH IS FOR THE RISING STAR:</text>
+      <text x="680" y="194" class="ts" text-anchor="end" fill="#E2B24C">A TIE OR A ONE-SYMBOL WIN, AND THE STAR WINS ALONE</text>
+    </svg>
+    <figcaption>Most games end before movie seven. The Rising Star is betting that this one won't.</figcaption>
+  </figure>
+</article>
+
+<article class="pt">
+  <p class="num"><b>04</b> How a movie is judged</p>
+  <h2>Teach the reveal before anything else. Every other rule feeds it.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Each round, some propaganda cards go face down into the middle. That pile is the movie. We shuffle it, throw one away at random without looking, and turn the rest face up."</p>
+    <p>(Fan a few propaganda cards face up.) "Count the symbols: <span class="pat">patriot</span> against <span class="com">communist</span>. Some cards have two, some have none. Add the symbol in the corner of this round's genre poster. More patriot symbols, it's a patriotic movie. More communist, or a tie, it's communist."</p>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 700 230" role="img" aria-labelledby="mv-t mv-d">
+      <title id="mv-t">How a movie is made and judged</title>
+      <desc id="mv-d">Four stages from left to right. First, cards go in face down: one from each player whose die shows a star, one for each token spent, and one off the top of the deck. Second, the pile is shuffled. Third, one card is removed at random, which the Editor may look at first. Fourth, the rest are revealed and counted with the genre poster's symbol; the majority wins and a tie goes to the Communists.</desc>
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#A19A8D"/></marker></defs>
+      <g class="f-panel s-dim" stroke-width="1.2">
+        <rect x="14" y="60" width="150" height="120" rx="4"/>
+        <rect x="190" y="60" width="150" height="120" rx="4"/>
+        <rect x="366" y="60" width="150" height="120" rx="4"/>
+        <rect x="542" y="60" width="148" height="120" rx="4" class="s-gold"/>
+      </g>
+      <g class="s-dim" stroke-width="1.6" marker-end="url(#ar)">
+        <path d="M166 120H186"/><path d="M342 120H362"/><path d="M518 120H538"/>
+      </g>
+      <g class="ts">
+        <text x="24" y="50">1 · IN, FACE DOWN</text><text x="200" y="50">2 · SHUFFLE</text><text x="376" y="50">3 · LOSE ONE</text><text x="552" y="50" fill="#E2B24C">4 · REVEAL</text>
+      </g>
+      <g class="tt">
+        <text x="26" y="92">a card per star</text><text x="26" y="116">a card per token</text><text x="26" y="140">one off the deck</text>
+        <text x="202" y="104">nobody knows</text><text x="202" y="128">whose is whose</text>
+        <text x="378" y="104">one discarded,</text><text x="378" y="128">unseen</text><text x="378" y="158" class="ts">(THE EDITOR MAY PEEK)</text>
+        <text x="554" y="100">count symbols</text><text x="554" y="122">plus the poster</text><text x="554" y="152" class="ts" fill="#E2B24C">TIE GOES RED</text>
+      </g>
+      <g>
+        <rect x="216" y="146" width="22" height="30" rx="2" class="f-night s-dim"/><rect x="230" y="140" width="22" height="30" rx="2" class="f-night s-dim"/><rect x="244" y="146" width="22" height="30" rx="2" class="f-night s-dim"/><rect x="258" y="140" width="22" height="30" rx="2" class="f-night s-dim"/>
+      </g>
+      <text x="350" y="212" class="ts" text-anchor="middle">THE RANDOM DISCARD IS WHY NOBODY CAN BE SURE WHAT ANYONE PLAYED</text>
+    </svg>
+    <figcaption>Cards go in hidden, one is lost unseen, and the rest are counted in public. That gap is where the lying lives.</figcaption>
+  </figure>
+</article>
+
+<article class="pt">
+  <p class="num"><b>05</b> Stars put cards in</p>
+  <h2>Point at the dice. A star is a ticket into the movie.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>(Point at a die showing a star.) "At the end of the round, everyone whose die shows a star <strong>must</strong> put one card from their hand into the movie. No star, no card. Then one more goes in blind from the top of the deck."</p>
+    <p>"So the dice decide who gets a say in each movie. And as you'll see, a lot of the game is fighting over the dice."</p>
+  </div>
+
+  <p class="aside">Tokens come in step 7 with the Director. Mention them there: a token lets you add a card even without a star.</p>
+</article>
+
+<article class="pt">
+  <p class="num"><b>06</b> A turn</p>
+  <h2>One action each, in job-number order. Teach the three options.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>(Point at the number on a job card.) "Each round we go round once, starting with the lowest job number and going clockwise. On your turn you do one thing."</p>
+    <p>"<strong>Do your job.</strong> Or <strong>re-roll up to two dice</strong>, anyone's, your own included. Or <strong>swap your job</strong> for one in the middle, but you can't use the new one until next round. Or pass."</p>
+  </div>
+
+  <p class="aside">At nine players there are no spare jobs, so the swap isn't available. Say so if you have nine.</p>
+</article>
+
+<article class="pt">
+  <p class="num"><b>07</b> The jobs</p>
+  <h2>Each player reads their own job aloud, in number order. You add one line of framing.</h2>
+
+  <p>Nine job texts read by the teacher in a row is a lecture. Read by their owners, they stick. Go round in number order and let each player read theirs.</p>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Read us your job, starting from number one." (After each, add the line below if it helps.)</p>
+  </div>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Job</th><th>Your one line after they read it</th></tr></thead>
+      <tbody>
+        <tr><td class="n">1 Screenwriter</td><td>"You choose the poster, so you choose which way the movie leans. You only get to on the first turn of the round."</td></tr>
+        <tr><td class="n">2 Producer</td><td>"You move jobs around, including other people's."</td></tr>
+        <tr><td class="n">3 Director</td><td>"A token lets someone add a card even without a star. Nobody gets one two rounds running."</td></tr>
+        <tr><td class="n">4 Gaffer</td><td>"Three re-rolls, and you can hit the same die twice."</td></tr>
+        <tr><td class="n">5 Cinematographer</td><td>"Wipe someone's hand and make them draw fresh."</td></tr>
+        <tr><td class="n">6 Actress</td><td>"Someone draws two and discards two."</td></tr>
+        <tr><td class="n">7 Actor</td><td>"The same, so there are two of them."</td></tr>
+        <tr><td class="n">8 Composer</td><td>"You choose the card that would have come off the deck. That's a lot of trust."</td></tr>
+        <tr><td class="n">9 Editor</td><td>"You see the card that's thrown away and decide whether it really goes. Say on your turn if you're editing."</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="aside">The Screenwriter rejects one poster secretly. Others may only ask about the symbol in its corner, nothing else on it. Mention it when the Screenwriter acts.</p>
+</article>
+
+<article class="pt">
+  <p class="num"><b>08</b> Talking and lying</p>
+  <h2>Never show a card. Say anything you like.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"You can never show anyone your loyalty or your cards. But you can say anything about them, true or not. After each movie we'll argue about who played what."</p>
+    <p>"Patriots, you're the majority, so you mostly want the truth. Communists and the Rising Star will lie when it helps. Watch whose stories hold up against what got revealed."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>09</b> After the premiere</p>
+  <h2>Two cards that shake the table, then everyone draws back to three.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"If a <strong>Congressional Hearing</strong> card was revealed, everyone re-rolls their die. If a <strong>Shake Up</strong> was revealed, all the jobs get shuffled and dealt out again. Then anyone with fewer than three cards draws back up to three."</p>
+    <p>"Played cards go away face down, off the table. There's no discard pile to dig through."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>10</b> Park the rest</p>
+  <h2>The fiddly job timings explain themselves when they happen.</h2>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Leave out</th><th>Explain it when</th></tr></thead>
+      <tbody>
+        <tr><td>Producer swaps and who can still act</td><td class="cue">The Producer first swaps a job that's been used, or one that hasn't.</td></tr>
+        <tr><td>Director giving themselves a token</td><td class="cue">The Director wants to.</td></tr>
+        <tr><td>Spending more than one token</td><td class="cue">Someone holds two.</td></tr>
+        <tr><td>An Editor who loses the job mid-round</td><td class="cue">It happens; they may still edit.</td></tr>
+        <tr><td>The deck running out</td><td class="cue">It runs out: shuffle the discards into a new deck.</td></tr>
+        <tr><td>Optional variants</td><td class="cue">Game two.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>11</b> Three tips</p>
+  <h2>Give three, then deal the loyalties.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Patriots: remember who had a star in each movie and what they said they played. The reveal will catch the liars, eventually."</p>
+    <p>"Everyone: the re-roll is a weapon. If you don't trust someone, take their star away before the round ends."</p>
+    <p>"Communists and the Rising Star: act like a Patriot. Re-roll, argue, accuse. Being quiet is the easiest thing to spot."</p>
+  </div>
+
+  <div class="beat trap">
+    <b>The trap for teachers</b>
+    <p>Coaching strategy once loyalties are dealt. You might be a Communist, so every hint you give is suspect, or a lie. From here on, answer rules questions only.</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>12</b> Loyalties and the eyes-closed moment</p>
+  <h2>Deal the loyalties, then read this out slowly.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>(Deal one loyalty card face down to each player.) "Look at yours. Don't react. Put it face down."</p>
+    <p>"Everyone close your eyes." (Pause.) "<strong>Communists, open your eyes</strong> and find each other." (Count five seconds.) "Communists, close your eyes." (Pause.) "Everyone open your eyes."</p>
+    <p>"Screenwriter, you're up."</p>
+  </div>
+
+  <p class="aside">Keep your own eyes closed while you speak, whatever your loyalty. The Rising Star never opens their eyes; they're on nobody's side.</p>
+</article>
+
+<article class="pt">
+  <p class="num"><b>13</b> The first movie</p>
+  <h2>Coach the rules, never the suspicion.</h2>
+
+  <p>Walk the first movie's post and premiere slowly: stars put cards in, one card off the deck, shuffle, lose one, reveal, count with the poster. Then stick to rules nudges like these:</p>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>You see</th><th>Say</th></tr></thead>
+      <tbody>
+        <tr><td>Turns starting in the wrong place</td><td class="cue">"Lowest job number goes first."</td></tr>
+        <tr><td>A re-roll of the same die twice</td><td class="cue">"Only the Gaffer can roll one die twice."</td></tr>
+        <tr><td>A star holder trying to skip playing</td><td class="cue">"A star means you must put a card in."</td></tr>
+        <tr><td>The poster left out of the count</td><td class="cue">"Don't forget the poster's symbol."</td></tr>
+        <tr><td>A card held up for others to see</td><td class="cue">"You can say anything, but never show."</td></tr>
+        <tr><td>A tie being called for the Patriots</td><td class="cue">"Ties go to the Communists."</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <span class="lab">The whole teach in one line</span>
+    <p>First to four movies, ties go red. <strong>Teach the reveal first, then stars, the three options and the jobs read by their owners. Deal loyalties last, close everyone's eyes, and coach only the rules.</strong></p>
+  </div>
+</article>
+
+<footer>A teaching guide for Hollywood 1947 (Facade Games). This page is about how to teach the game; the rulebook in the box has the one- to three-player rules, the full job timings and the optional variants. <a href="../">Back to the shelf</a>.</footer>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var pts = Array.prototype.slice.call(document.querySelectorAll('.pt'));
+  var strip = document.getElementById('strip');
+  var lab = document.getElementById('lab');
+  var count = document.getElementById('count');
+  var frames = [];
+  for(var i = 0; i < pts.length; i++){
+    var f = document.createElement('span');
+    f.className = 'fr';
+    strip.appendChild(f);
+    frames.push(f);
+  }
+
+  var at = 0;
+  function paint(n){
+    if(n === at) return;
+    at = n;
+    frames.forEach(function(f, i){ f.classList.toggle('lit', i < n); });
+    lab.textContent = 'scene ' + n;
+    count.textContent = n + ' / ' + pts.length;
+    strip.setAttribute('aria-label', 'Step ' + n + ' of ' + pts.length);
+  }
+
+  var ticking = false;
+  function measure(){
+    ticking = false;
+    var mark = window.innerHeight * 0.45, n = 1;
+    for(var i = 0; i < pts.length; i++){
+      if(pts[i].getBoundingClientRect().top <= mark){ n = i + 1; }
+    }
+    paint(n);
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ ticking = true; window.requestAnimationFrame(measure); }
+  }, {passive:true});
+  window.addEventListener('resize', function(){ at = 0; measure(); });
+  paint(1);
+  measure();
+})();
+</script>
+</body>
+</html>
