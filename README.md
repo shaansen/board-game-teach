@@ -18,7 +18,7 @@ your first game.
 | `games/paperback.html` | Paperback, 11-step teacher's guide |
 | `games/hollywood-1947.html` | Hollywood 1947, 13-step teacher's guide |
 | `games/glass-road.html` | Glass Road, 13-step teacher's guide |
-| `games/parks.html` | PARKS (first edition), 14 points, complete |
+| `games/parks.html` | PARKS (first edition), 13-step teacher's guide |
 | `games/camel-up.html` | Camel Up (second edition), 13-step teacher's guide |
 | `games/castles-of-burgundy.html` | The Castles of Burgundy, 13-step teacher's guide |
 | `games/death-on-the-cards.html` | Agatha Christie's Death on the Cards, 13-step teacher's guide |
