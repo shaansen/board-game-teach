@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Teaching Shelf: board games, explained properly</title>
-<meta name="description" content="Pick a game off the shelf and learn it properly: long-form briefings that teach a board game to someone who has never opened the box.">
+<title>The Teaching Shelf: scripts for teaching board games</title>
+<meta name="description" content="Pick a game off the shelf and teach it properly: step-by-step scripts for whoever is teaching a board game to a table that has never played.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -85,7 +85,7 @@
     <span class="die"><svg viewBox="0 0 24 24"><circle cx="7.5" cy="7.5" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="16.5" cy="16.5" r="2.2"/></svg></span>
   </div>
   <h1>The Teaching <span>Shelf</span></h1>
-  <p class="tagline">Pick one up · learn it properly · go play</p>
+  <p class="tagline">Pick one up · teach it properly · go play</p>
 </header>
 
 <div class="finder">
@@ -98,7 +98,7 @@
     </span>
     <input id="q" type="search" placeholder="Search a game, a mechanism, a mood" autocomplete="off" spellcheck="false">
     <button id="clear" class="finder-clear" type="button" hidden>clear</button>
-    <span class="tally" id="tally" role="status" aria-live="polite">11 briefings</span>
+    <span class="tally" id="tally" role="status" aria-live="polite">11 teaching guides</span>
   </div>
 </div>
 
@@ -206,7 +206,7 @@
 
   function label(n){
     return n === games.length
-      ? games.length + ' briefings'
+      ? games.length + ' teaching guides'
       : n + ' of ' + games.length;
   }
 

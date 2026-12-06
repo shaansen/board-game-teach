@@ -1,10 +1,11 @@
 # The Teaching Shelf
 
-Long-form briefings that teach a board game to someone who has **never played it**.
+Step-by-step scripts for whoever is **teaching** a board game to a table that has
+never played it.
 
-A rulebook tells you what the rules are. These pages tell you what the game *is*: why
-each rule exists, what it feels like at the table, and which instincts will lose you
-your first game.
+A rulebook tells you what the rules are. These pages tell you how to teach them: how
+to set up, what to say and what to show, what to leave until it comes up, and how to
+coach the first round.
 
 **Live site:** https://shaansen.github.io/board-game-teach/
 
@@ -12,7 +13,7 @@ your first game.
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The shelf: the landing page, with a search box that filters the briefings |
+| `index.html` | The shelf: the landing page, with a search box that filters the guides |
 | `games/architects-of-the-west-kingdom.html` | Architects of the West Kingdom, 12-step teacher's guide |
 | `games/aeons-end.html` | Aeon's End, 12-step teacher's guide |
 | `games/paperback.html` | Paperback, 11-step teacher's guide |
@@ -24,7 +25,7 @@ your first game.
 | `games/death-on-the-cards.html` | Agatha Christie's Death on the Cards, 13-step teacher's guide |
 | `games/lost-ruins-of-arnak.html` | Lost Ruins of Arnak, 13-step teacher's guide |
 | `games/the-manhattan-project.html` | The Manhattan Project, 13-step teacher's guide |
-| `games/_template.html` | Starting point for a new briefing |
+| `games/_template.html` | Starting point for a new page |
 | `assets/dossier.css` | Shared layout system, for pages that want one |
 | `assets/library.css` | Styles for the shelf |
 | `.github/workflows/deploy.yml` | Publishes the repo to GitHub Pages on every push to `main` |
