@@ -17,7 +17,7 @@ your first game.
 | `games/aeons-end.html` | Aeon's End, 12-step teacher's guide |
 | `games/paperback.html` | Paperback, 10 points, complete |
 | `games/hollywood-1947.html` | Hollywood 1947, 13-step teacher's guide |
-| `games/glass-road.html` | Glass Road, 14 points, complete |
+| `games/glass-road.html` | Glass Road, 13-step teacher's guide |
 | `games/parks.html` | PARKS (first edition), 14 points, complete |
 | `games/camel-up.html` | Camel Up (second edition), 13-step teacher's guide |
 | `games/castles-of-burgundy.html` | The Castles of Burgundy, 13-step teacher's guide |
