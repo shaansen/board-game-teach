@@ -16,18 +16,12 @@ your first game.
 | `games/architects-of-the-west-kingdom.html` | Architects of the West Kingdom, 12-step teacher's guide |
 | `games/aeons-end.html` | Aeon's End, 12-step teacher's guide |
 | `games/paperback.html` | Paperback, 10 points, complete |
-| `games/harvest.html` | Harvest, 14 points, complete |
 | `games/hollywood-1947.html` | Hollywood 1947, 13-step teacher's guide |
 | `games/glass-road.html` | Glass Road, 14 points, complete |
-| `games/seasons.html` | Seasons, 12 points, complete |
-| `games/taverns-of-tiefenthal.html` | The Taverns of Tiefenthal, 14 points, complete, with the exact rules folded in |
 | `games/parks.html` | PARKS (first edition), 14 points, complete |
-| `games/ra.html` | Ra, 14 points, complete |
-| `games/sleeping-gods-distant-skies.html` | Sleeping Gods: Distant Skies, 14 points, complete |
 | `games/camel-up.html` | Camel Up (second edition), 13-step teacher's guide |
 | `games/castles-of-burgundy.html` | The Castles of Burgundy, 13-step teacher's guide |
 | `games/death-on-the-cards.html` | Agatha Christie's Death on the Cards, 13-step teacher's guide |
-| `games/wyrmspan.html` | Wyrmspan, 14 points, complete |
 | `games/lost-ruins-of-arnak.html` | Lost Ruins of Arnak, 13-step teacher's guide |
 | `games/the-manhattan-project.html` | The Manhattan Project, 14 points, complete |
 | `games/_template.html` | Starting point for a new briefing |
@@ -99,21 +93,15 @@ learned one page can read them all. `_template.html` starts from it.
 **Bring your own.** If the game deserves a different shape on the page, write a
 self-contained page with its own `<style>` block. `aeons-end.html` is a run of glowing breaches in the Void, one per teaching step;
 `paperback.html` is a stack of pulp novels on a shelf; `glass-road.html`
-hands you two working production wheels to spin; `seasons.html` turns a season wheel in the
-rail; `taverns-of-tiefenthal.html` chalks up a bar tab; `castles-of-burgundy.html` fills a honeycomb
+hands you two working production wheels to spin; `castles-of-burgundy.html` fills a honeycomb
 estate in the rail, one hex per teaching step;
 `architects-of-the-west-kingdom.html` sends a worker out of the crew in the rail for every teaching step;
 `camel-up.html` races five camels down the rail, one die per teaching step, stacking as they go;
 `death-on-the-cards.html` burns one card off the draw pile per teaching step until the murderer escapes;
-`ra.html` sends the sun across the sky once per epoch as you read;
 `parks.html` walks a hiker along a trail that turns through the four seasons as you read;
-`wyrmspan.html` lights one cave chamber per point and walks an adventurer along them;
-`harvest.html` ripens a field of seedlings in the rail;
 `hollywood-1947.html` exposes one frame of a filmstrip per teaching step;
 `lost-ruins-of-arnak.html` fills the moon a little further with every teaching step;
-`the-manhattan-project.html` machines one bomb core per point along a line in the rail;
-`sleeping-gods-distant-skies.html` flies a
-plane across the horizon while a pocket watch hand comes round.
+`the-manhattan-project.html` machines one bomb core per point along a line in the rail.
 
 Every page is **one continuous scroll**. Progress indicators that follow the
 reader are welcome, but no page should hide a point behind a click.
