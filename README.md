@@ -15,7 +15,7 @@ your first game.
 | `index.html` | The shelf: the landing page, with a search box that filters the briefings |
 | `games/architects-of-the-west-kingdom.html` | Architects of the West Kingdom, 12-step teacher's guide |
 | `games/aeons-end.html` | Aeon's End, 12-step teacher's guide |
-| `games/paperback.html` | Paperback, 10 points, complete |
+| `games/paperback.html` | Paperback, 11-step teacher's guide |
 | `games/hollywood-1947.html` | Hollywood 1947, 13-step teacher's guide |
 | `games/glass-road.html` | Glass Road, 13-step teacher's guide |
 | `games/parks.html` | PARKS (first edition), 14 points, complete |

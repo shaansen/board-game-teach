@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paperback: A Crash Course for New Authors</title>
-<meta name="description" content="A crash course that teaches Paperback in ten points, for someone who has never opened the box.">
+<title>Paperback: Teach It Properly</title>
+<meta name="description" content="How to teach Paperback to a table that has never played: an eleven-step script with setup, what to say, what to show, and how to coach the first turns.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ultra&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
@@ -157,6 +157,29 @@
   }
   .note p{font-size:17px;margin:0}
 
+  /* ---------- teach beats ---------- */
+  .beat{margin:18px 0;padding:13px 18px 13px 16px;border-left:4px solid}
+  .beat > b{display:block;font-family:var(--type);font-size:10px;letter-spacing:.26em;text-transform:uppercase;margin-bottom:6px}
+  .beat p{margin:0 0 .7em}
+  .beat p:last-child{margin:0}
+  .beat ol{margin:0;padding-left:22px;list-style:decimal}
+  .beat ol li{padding-left:2px;margin-bottom:.5em}
+  .beat ol li::before{display:none}
+  .say{border-color:var(--red);background:rgba(195,58,34,.08)}
+  .say > b{color:var(--red)}
+  .setup{border-color:var(--teal);background:rgba(30,111,99,.08)}
+  .setup > b{color:var(--teal)}
+  .do{font-family:var(--type);font-size:.78em;color:var(--teal)}
+  .aside{font-style:italic;color:var(--text-dim);border-left:3px solid var(--mustard);padding-left:14px}
+  .trap{border:2px solid var(--red);padding:13px 16px;margin:18px 0}
+  .trap b{display:block;font-family:var(--type);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--red);margin-bottom:5px}
+  .trap p{margin:0;font-size:17px}
+  .scroll{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;min-width:420px;font-size:16px}
+  th,td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid rgba(34,28,19,.2);vertical-align:top}
+  th{font-family:var(--type);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--text-dim);font-weight:700}
+  td.cue{font-style:italic}
+
   footer{
     margin-top:40px;text-align:center;
     font-family:var(--type);font-size:10.5px;letter-spacing:.24em;
@@ -182,172 +205,171 @@
   <header>
     <div class="imprint">Fowers Games · 2014 · Word + Deck</div>
     <h1>Paperback</h1>
-    <div class="byline">A crash course for new authors</div>
-    <p class="blurb">You're a struggling pulp novelist. Spell words, get paid, buy better letters, and become famous before anyone else does.</p>
+    <div class="byline">A teaching script for whoever opens the box</div>
+    <p class="blurb">What to say, what to lay on the table, and how to coach the first turns. About ten minutes.</p>
   </header>
 
-  <div class="shelf">Ten points · read in order</div>
+  <div class="shelf">Eleven steps · teach in order</div>
 
   <!-- 01 -->
   <section class="pb">
-    <div class="price">No.<br>01</div>
-    <div class="kicker">The pitch</div>
-    <h2>It's Scrabble and Dominion in a trench coat.</h2>
-    <p>You're helping a writer named Paige Turner crank out cheap paperback novels: westerns, sci-fi, romance, crime. Every turn you spell a word out of the cards in your hand. Better words earn more money. Money buys better cards. Better cards let you spell better words.</p>
-    <p>But money isn't how you win. You win by collecting <strong>Fame</strong> points, printed on the beautiful fake book covers you buy. <span class="hl">Most Fame at the end wins</span>, and everything else in the game is just the machine you build to get there.</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>Spell words → earn cash → buy cards → spell better words → buy book covers → win. Your vocabulary matters, but your shopping matters more.</p>
+    <div class="price">Step<br>01</div>
+    <div class="kicker">Before they sit down</div>
+    <h2>Lay out the offer, the fame piles and the length track. Leave the attack cards in the box.</h2>
+    <div class="beat setup">
+      <b>Set up</b>
+      <ol>
+        <li><strong>Offer:</strong> sort the letter cards by price into face-up piles (the 8, 9 and 10 cent cards share one pile). Turn the top card of each pile except the cheapest beside it, so most piles show two cards to buy.</li>
+        <li><strong>Fame piles:</strong> the four piles of wild fame cards, sorted as the chart on the length track shows.</li>
+        <li><strong>Common cards:</strong> shuffle, deal four face down onto the length track, and turn the top one face up.</li>
+        <li><strong>Each player:</strong> ten cards: T, R, S, L, N and five one-fame wilds. Shuffle and draw five.</li>
+        <li><strong>First game:</strong> no attack cards.</li>
+      </ol>
     </div>
   </section>
 
   <!-- 02 -->
   <section class="pb">
-    <div class="price">No.<br>02</div>
-    <div class="kicker">Your deck</div>
-    <h2>You start with ten cards and not a single vowel.</h2>
-    <p>Everyone begins with the exact same deck: the letters <strong>R, S, T, L, N</strong> plus five <strong>wild cards</strong>. Shuffle it, draw five, and you're an author.</p>
-    <div class="card-row">
-      <span class="tile">R</span><span class="tile">S</span><span class="tile">T</span><span class="tile">L</span><span class="tile">N</span>
-      <span class="tile wild">?</span><span class="tile wild">?</span><span class="tile wild">?</span><span class="tile wild">?</span><span class="tile wild">?</span>
-    </div>
-    <p>Wilds can be <em>any</em> letter you want, including vowels, which is lucky, because you own zero of those. The catch: a wild pays you <strong>0¢</strong>. It fills a slot in your word and hands you nothing.</p>
-    <p>So a hand of five wilds can spell almost anything and earns you almost nothing. That trade-off is the entire game in one sentence.</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>Wilds are flexible but broke. Letters are stiff but pay. You need both, and you'll spend the whole game arguing with yourself about the ratio.</p>
+    <div class="price">Step<br>02</div>
+    <div class="kicker">The pitch</div>
+    <h2>Spell words for money. Buy better letters. Then buy fame.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"We're pulp novelists. Every turn you spell a word from your hand, and the letters in it pay you. Money buys better letters, which spell better words. And these book covers <span class="do">[point at the fame piles]</span> are <strong>fame</strong>. Most fame at the end wins."</p>
+      <p>"Think Scrabble crossed with a deck-building game. Nobody judges your vocabulary; short words are fine."</p>
     </div>
   </section>
 
   <!-- 03 -->
   <section class="pb">
-    <div class="price">No.<br>03</div>
-    <div class="kicker">Your turn</div>
-    <h2>Step one: put five cards down as a word.</h2>
-    <p>Lay the cards you're using face-up in front of you, left to right, spelling a real word. A few ground rules:</p>
-    <ul>
-      <li>You <strong>don't</strong> have to use all five cards. A short, expensive word can beat a long, cheap one.</li>
-      <li>No proper nouns: no names, no places, no brands.</li>
-      <li>Cards you don't use earn you nothing and get discarded anyway.</li>
-    </ul>
-    <p>This is the part that scares people off, and it shouldn't. Unlike Scrabble, you're never staring at a board full of blocked squares. You have five cards, wilds to cover the gaps, and a shared vowel sitting in the middle of the table (that's next).</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>Plurals and endings are your best friends. <em>-S, -ED, -ING, -ER</em> turn a boring 4-letter word into a paying 6-letter one.</p>
+    <div class="price">Step<br>03</div>
+    <div class="kicker">Your deck</div>
+    <h2>Spread your starting ten. No vowels, and five wilds.</h2>
+    <div class="card-row">
+      <span class="tile">R</span><span class="tile">S</span><span class="tile">T</span><span class="tile">L</span><span class="tile">N</span>
+      <span class="tile wild">?</span><span class="tile wild">?</span><span class="tile wild">?</span><span class="tile wild">?</span><span class="tile wild">?</span>
+    </div>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"Everyone starts with these ten: five letters and five <strong>wilds</strong>. A wild can be any letter, vowels included, but it pays nothing. Letters pay, but they're stuck being one letter. That trade is the whole game."</p>
     </div>
   </section>
 
   <!-- 04 -->
   <section class="pb">
-    <div class="price">No.<br>04</div>
-    <div class="kicker">Shared letter</div>
-    <h2>The Common card is a free letter for everybody.</h2>
-    <p>In the middle of the table, one card is face up: the <strong>Common card</strong>, usually a vowel. On your turn you may use it in your word for free, once. You don't pick it up; you just point at it and say you're using it. It stays put for the next player.</p>
-    <p>So really you have six letters to work with, not five. New players constantly forget this and spell four-letter words all game.</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>Look at the Common card first, then build around it. It's free money you already own.</p>
+    <div class="price">Step<br>04</div>
+    <div class="kicker">Your turn</div>
+    <h2>Spell one word with your own hand, face up, out loud.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p><span class="do">[Lay down a word from your hand.]</span> "Make one word from your five cards. You don't have to use them all. No names or places."</p>
+      <p><span class="do">[Point at the face-up common card.]</span> "And this <strong>common card</strong> in the middle is a letter everyone may use, once, without taking it. So you really have six cards to work with."</p>
     </div>
   </section>
 
   <!-- 05 -->
   <section class="pb">
-    <div class="price">No.<br>05</div>
+    <div class="price">Step<br>05</div>
     <div class="kicker">Payday</div>
-    <h2>Only the letters you actually used pay you.</h2>
-    <p>Every card has a small <strong>¢ value</strong> printed on it. Add up the cents on the cards in your word, plus the Common card if you used it, and that total is your money for this turn.</p>
-    <p>Cards left in your hand are worth nothing. Wilds in your word are worth nothing. Rarer, pricier letters are worth more, which is why your starting <em>R-S-T-L-N</em> deck feels so poor so fast.</p>
-    <p>Any money you don't spend this turn <span class="hl">vanishes</span>. There's no saving up between turns, ever.</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>A 7-letter word made of four wilds might pay less than a 3-letter word made of good letters. Count the cents, not the letters.</p>
+    <h2>Add up the cents on the cards you used.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"Each letter shows its value in the corner. Add up the cards in your word, plus the common card if you used it. That's your money. Unused cards pay nothing, and wilds pay nothing."</p>
+      <p>"And money doesn't carry over. Spend it this turn or lose it."</p>
     </div>
   </section>
 
   <!-- 06 -->
   <section class="pb">
-    <div class="price">No.<br>06</div>
+    <div class="price">Step<br>06</div>
     <div class="kicker">Shopping</div>
-    <h2>Spend it all, on as much as it'll cover.</h2>
-    <p>In the middle of the table sits <strong>the Offer</strong>: piles of letter cards sorted by price, from cheap 2¢ letters up to the expensive powerhouses, plus the Fame cards. Spend your money on anything you can afford, and unlike most deck-builders, you can <strong>buy more than one card</strong> as long as the total fits your budget.</p>
-    <p>Everything you buy goes straight into your <strong>discard pile</strong>, not your hand. Then your whole hand and your purchases go to the discard, and you draw five fresh cards. When your deck runs out, shuffle the discard pile into a new deck, new cards included.</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>Eight cents buys one great letter or two decent ones. Two decent ones thicken your deck; one great one sharpens it. Sharper usually wins.</p>
+    <h2>Buy as many cards as your money covers. They go to your discard pile.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"Spend your money on anything in the offer, as many cards as fit. Everything you buy goes into your discard pile, then your word and hand follow, and you draw five. When your deck runs out, shuffle the discards, new cards included."</p>
     </div>
+    <p class="aside">Point out the vowels in the offer. New players who buy one or two early have a much easier game.</p>
   </section>
 
   <!-- 07 -->
   <section class="pb">
-    <div class="price">No.<br>07</div>
-    <div class="kicker">The trap</div>
-    <h2>Fame cards win the game and wreck your deck.</h2>
-    <p>Fame cards are the gorgeous fake novel covers, sold in four piles from cheap ones worth a few points up to prestige covers worth a small fortune. They're the only real way to score.</p>
-    <p>Here's the cruelty: a Fame card in your hand is just another <strong>wild worth 0¢</strong>. Every one you buy makes your future hands a little poorer. Buy too many too early and you'll be spelling beautiful words for two cents each while everyone else buys the good letters.</p>
-    <p>Buy none, though, and you lose with the sharpest deck at the table. <span class="hl">Letters early, Fame late</span> is the classic rhythm, and knowing exactly when to flip is the skill of the whole game.</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>Fame cards are dessert. Eat them too early and you can't finish dinner. Skip them entirely and you starve.</p>
+    <div class="price">Step<br>07</div>
+    <div class="kicker">Powers</div>
+    <h2>Read one card's ability, and say when it works.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p><span class="do">[Hold up a card with an ability.]</span> "Most cards you buy have a power: more money, an extra card next turn, or <strong>trash</strong>, which removes a card from your deck for good. A power only works if the card is <strong>in your word</strong>."</p>
     </div>
   </section>
 
   <!-- 08 -->
   <section class="pb">
-    <div class="price">No.<br>08</div>
-    <div class="kicker">The long shot</div>
-    <h2>Spell a monster word, keep the Common card.</h2>
-    <p>The Common cards sit on a <strong>length track</strong>. If your word is at least as long as the number showing, you keep that Common card permanently: it's worth <strong>5 Fame</strong> and becomes a useful vowel in your deck. Then the next Common card is revealed and the bar goes up:</p>
-    <div class="track">
-      <span>7</span><span>8</span><span>9</span><span>10</span><span class="end">Game end</span>
-    </div>
-    <p>Seven letters out of a five-card hand sounds impossible, which is why double-letter cards exist: some cards show two letters at once, like <strong>ED</strong> or <strong>NG</strong>. They must be used together, in that order, and they count as two letters toward your length.</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>Two double-letter cards plus wilds plus the Common card gets you to eight letters fast. Free Fame, no money spent.</p>
+    <div class="price">Step<br>08</div>
+    <div class="kicker">Fame</div>
+    <h2>Fame wins the game, and fame clogs your hand.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"Fame cards are the only real points. But in your hand, a fame card is just a wild that pays nothing. Buy them too early and your words go broke. Buy none and you lose with a beautiful deck."</p>
+      <p>"Letters early, fame late. Knowing when to switch is the skill."</p>
     </div>
   </section>
 
   <!-- 09 -->
   <section class="pb">
-    <div class="price">No.<br>09</div>
-    <div class="kicker">Powers</div>
-    <h2>Letters have abilities, but only if you use them.</h2>
-    <p>Most bought letters carry a special power printed on them, and it fires only when that card appears in your word. Sitting unused in your hand, it does nothing.</p>
-    <ul>
-      <li><strong>Double letter score</strong>: the Scrabble classic, on a card you own forever.</li>
-      <li><strong>Draw extra cards</strong>: a bigger hand next turn means a longer word.</li>
-      <li><strong>Bonus cents</strong>: flat extra money, sometimes for each wild in your word.</li>
-      <li><strong>Trash a card</strong>: the quiet superstar. It deletes a card from your deck permanently.</li>
-    </ul>
-    <p>Trashing is how good players win. Every junk starting card you throw away means your good cards come around faster. Get rid of a couple of those 0¢ starting wilds early and your whole deck gets richer.</p>
-    <p>There are also <strong>attack</strong> cards that mess with the next player's hand. The rulebook suggests leaving those out of your very first game.</p>
-    <div class="note">
-      <span class="k">In plain words</span>
-      <p>Building a deck is subtraction as much as addition. A thin deck of great cards beats a fat deck with a few great cards in it.</p>
+    <div class="price">Step<br>09</div>
+    <div class="kicker">The long word</div>
+    <h2>Point at the length track: a long enough word takes the common card.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"If your word is long enough for the number on this track, you take the common card into your deck. Then the next one turns up, and it needs a longer word."</p>
+      <p>"Two-letter cards help here. They count as two letters, in the order printed."</p>
     </div>
   </section>
 
   <!-- 10 -->
   <section class="pb">
-    <div class="price">No.<br>10</div>
-    <div class="kicker">Last page</div>
-    <h2>How it ends, and how to be the one holding the trophy.</h2>
-    <p>The game finishes the moment <strong>two Fame piles run empty</strong> or the <strong>last Common card is claimed</strong>. Whoever triggered it finishes their turn, then everyone counts the Fame points across their entire deck: hand, draw pile, discard, all of it. Most Fame is the bestselling author.</p>
-    <p>Five things to remember on your first play:</p>
-    <ul>
-      <li><strong>Buy vowels early.</strong> You start with none, and they unlock every word you want to spell.</li>
-      <li><strong>Trash your junk</strong> before you start buying Fame.</li>
-      <li><strong>Watch the endgame clock.</strong> When Fame piles get low, stop improving your deck and start cashing out: a beautiful deck is worth zero points.</li>
-      <li><strong>Chase the length track</strong> when you can. Common cards are Fame you didn't have to pay for.</li>
-      <li><strong>Don't panic about your vocabulary.</strong> Wilds cover the letters you're missing, and nobody's judging your spelling. Probably.</li>
-    </ul>
-    <div class="note">
-      <span class="k">The one-sentence version</span>
-      <p>Spend the early game making your hand richer, spend the late game turning that money into book covers, and never leave a cent unspent.</p>
+    <div class="price">Step<br>10</div>
+    <div class="kicker">The end</div>
+    <h2>Two empty fame piles, or no common cards left.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"The game ends when <strong>two fame piles</strong> run out, or the <strong>last common card</strong> is taken. Then count the fame on every card in your deck, hand and discards too. Most fame wins; a tie goes to whoever has more common cards."</p>
     </div>
   </section>
 
-  <footer>The end · 10 of 10 · Now go write something · <a href="../">back to the shelf</a></footer>
+  <!-- 11 -->
+  <section class="pb">
+    <div class="price">Step<br>11</div>
+    <div class="kicker">Three tips, and the first turns</div>
+    <h2>Give three tips, then coach the first two turns each.</h2>
+    <div class="beat say">
+      <b>Say</b>
+      <p>"Buy a vowel early. Trash a couple of your starting wilds. And when the fame piles get low, stop improving your deck and buy fame."</p>
+    </div>
+    <div class="trap">
+      <b>The trap for teachers</b>
+      <p>Correcting people's words, or suggesting better ones. It turns a deck-building game into a spelling test. Let them play the word they found.</p>
+    </div>
+    <p>When you see one of these, a single question usually fixes it:</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>You see</th><th>Ask</th></tr></thead>
+        <tbody>
+          <tr><td>A word that ignores the common card</td><td class="cue">"Could the middle card fit in?"</td></tr>
+          <tr><td>A long word made mostly of wilds</td><td class="cue">"How much does that pay?"</td></tr>
+          <tr><td>Money left unspent</td><td class="cue">"Anything for two cents?"</td></tr>
+          <tr><td>Fame bought on turn two</td><td class="cue">"What will that do to your next hand?"</td></tr>
+          <tr><td>A power card left out of the word</td><td class="cue">"Its power only works if it's in the word."</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      <span class="k">The whole teach in one line</span>
+      <p>Spell a word, the letters in it pay, spend it all. <strong>Wilds bend but don't pay; powers fire only in the word; letters early, fame late; long words take the common card.</strong></p>
+    </div>
+  </section>
+
+  <footer>The end · 11 of 11 · Now go teach it · <a href="../">back to the shelf</a></footer>
 
 </div>
 </body>
