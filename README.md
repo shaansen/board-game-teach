@@ -14,26 +14,17 @@ your first game.
 | --- | --- |
 | `index.html` | The shelf: the landing page, with a search box that filters the briefings |
 | `games/architects-of-the-west-kingdom.html` | Architects of the West Kingdom, 12-step teacher's guide |
-| `games/arkham-horror-lcg.html` | Arkham Horror: The Card Game, 13-step teacher's guide |
-| `games/spirit-island.html` | Spirit Island, 12 pieces, complete |
-| `games/troyes.html` | Troyes, 14 chapters, complete |
 | `games/aeons-end.html` | Aeon's End, 12-step teacher's guide |
-| `games/obsession.html` | Obsession, 22 points, complete |
 | `games/paperback.html` | Paperback, 10 points, complete |
-| `games/fate-of-the-fellowship.html` | The Lord of the Rings: Fate of the Fellowship, 13-step teacher's guide |
 | `games/harvest.html` | Harvest, 14 points, complete |
 | `games/hollywood-1947.html` | Hollywood 1947, 13-step teacher's guide |
 | `games/three-sisters.html` | Three Sisters, 14 points, complete |
 | `games/glass-road.html` | Glass Road, 14 points, complete |
-| `games/great-western-trail.html` | Great Western Trail, 14 points, complete |
-| `games/through-the-ages.html` | Through the Ages, 20 points, complete |
 | `games/seasons.html` | Seasons, 12 points, complete |
 | `games/taverns-of-tiefenthal.html` | The Taverns of Tiefenthal, 14 points, complete, with the exact rules folded in |
 | `games/patchwork.html` | Patchwork, 12 points, complete |
 | `games/parks.html` | PARKS (first edition), 14 points, complete |
-| `games/power-grid.html` | Power Grid, 13-step teacher's guide |
 | `games/ra.html` | Ra, 14 points, complete |
-| `games/root.html` | Root, 16 points, complete |
 | `games/sleeping-gods-distant-skies.html` | Sleeping Gods: Distant Skies, 14 points, complete |
 | `games/camel-up.html` | Camel Up (second edition), 13-step teacher's guide |
 | `games/castles-of-burgundy.html` | The Castles of Burgundy, 13-step teacher's guide |
@@ -41,8 +32,6 @@ your first game.
 | `games/wyrmspan.html` | Wyrmspan, 14 points, complete |
 | `games/lost-ruins-of-arnak.html` | Lost Ruins of Arnak, 13-step teacher's guide |
 | `games/the-manhattan-project.html` | The Manhattan Project, 14 points, complete |
-| `games/terra-mystica.html` | Terra Mystica, 14 points, complete |
-| `games/gaia-project.html` | Gaia Project, 13-step teacher's guide |
 | `games/_template.html` | Starting point for a new briefing |
 | `assets/dossier.css` | Shared layout system, for pages that want one |
 | `assets/library.css` | Styles for the shelf |
@@ -55,7 +44,7 @@ browser and it works.
 
 1. `cp games/_template.html games/your-game.html`, or, if the game wants a look of
    its own, write a self-contained page with its own `<style>` block (that's what
-   `spirit-island.html` and `troyes.html` do). Both are fine; see *Two ways to style
+   `aeons-end.html` and `paperback.html` do). Both are fine; see *Two ways to style
    a page* below.
 2. Write it (see the house style below).
 3. Add a card to the shelf in `index.html`. First an emblem `<symbol>` in the icon
@@ -107,23 +96,17 @@ The thing that makes these work is the format, so keep it:
 
 **Share the system.** Load `assets/dossier.css` and override a handful of CSS
 variables, palette and typefaces only. Structure stays identical, so a reader who
-learned one page can read them all. `arkham-horror-lcg.html` works this way.
+learned one page can read them all. `_template.html` starts from it.
 
 **Bring your own.** If the game deserves a different shape on the page, write a
-self-contained page with its own `<style>` block. `spirit-island.html` is a vertical
-spine of numbered entries; `troyes.html` is a parchment chronicle with a cathedral
-progress bar; `aeons-end.html` is a run of glowing breaches in the Void, one per teaching step;
-`obsession.html` is a single card you deal through from a servants' bell board;
+self-contained page with its own `<style>` block. `aeons-end.html` is a run of glowing breaches in the Void, one per teaching step;
 `paperback.html` is a stack of pulp novels on a shelf; `glass-road.html`
-hands you two working production wheels to spin; `through-the-ages.html` fills a
-bank of population cubes as you read; `seasons.html` turns a season wheel in the
-rail; `taverns-of-tiefenthal.html` chalks up a bar tab; `root.html` tints each
-point with the faction it belongs to; `castles-of-burgundy.html` fills a honeycomb
+hands you two working production wheels to spin; `seasons.html` turns a season wheel in the
+rail; `taverns-of-tiefenthal.html` chalks up a bar tab; `castles-of-burgundy.html` fills a honeycomb
 estate in the rail, one hex per teaching step;
 `architects-of-the-west-kingdom.html` sends a worker out of the crew in the rail for every teaching step;
 `camel-up.html` races five camels down the rail, one die per teaching step, stacking as they go;
 `death-on-the-cards.html` burns one card off the draw pile per teaching step until the murderer escapes;
-`power-grid.html` wires up and lights one city per teaching step, with a minute marker for pacing;
 `ra.html` sends the sun across the sky once per epoch as you read;
 `patchwork.html` sews one quilt square into the rail per point;
 `parks.html` walks a hiker along a trail that turns through the four seasons as you read;
@@ -132,10 +115,7 @@ estate in the rail, one hex per teaching step;
 `hollywood-1947.html` exposes one frame of a filmstrip per teaching step;
 `lost-ruins-of-arnak.html` fills the moon a little further with every teaching step;
 `the-manhattan-project.html` machines one bomb core per point along a line in the rail;
-`terra-mystica.html` cycles power through three bowls in the rail as you read;
-`gaia-project.html` lights one step of six research tracks per teaching step;
-`great-western-trail.html` walks a steer up a line of trail posts toward Kansas City;
-`fate-of-the-fellowship.html` opens the Eye a little wider with every teaching step; `three-sisters.html` pencils an
+`three-sisters.html` pencils an
 X into a row of scoresheet boxes with a sprout walking along it; `sleeping-gods-distant-skies.html` flies a
 plane across the horizon while a pocket watch hand comes round.
 
