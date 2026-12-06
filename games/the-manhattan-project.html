@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Manhattan Project: Learn It Properly</title>
-<meta name="description" content="Learn what The Manhattan Project actually is: fourteen points on the two turn game, the private factory nobody can block, the scientists everyone is short of, and the fact that only finished bombs score.">
+<title>The Manhattan Project: Teach It Properly</title>
+<meta name="description" content="How to teach The Manhattan Project to a table that has never played: a thirteen-step script with setup, what to say, what to point at, and how to coach the first turns.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet">
@@ -144,6 +144,20 @@ td.n{font-family:var(--mono);color:var(--amber)}
 .s-blue{stroke:var(--blueprint)}.s-alarm{stroke:var(--alarm)}.s-geiger{stroke:var(--geiger)}
 .tt{font-family:"Barlow",sans-serif;font-size:13px;fill:var(--paper)}
 .ts{font-family:"Share Tech Mono",monospace;font-size:11px;fill:var(--dim);letter-spacing:.06em}
+/* teach beats */
+.beat{margin:22px 0;max-width:62ch;padding:14px 20px 14px 18px;border-left:3px solid;border-radius:0 4px 4px 0}
+.beat > b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.beat p{margin:0 0 10px}
+.beat p:last-child{margin:0}
+.beat ol{margin:0;padding-left:22px}
+.beat ol li{margin:0 0 8px}
+.say{border-color:var(--amber);background:rgba(224,163,58,.10)}
+.say > b{color:var(--amber)}
+.say p{color:#F3F0E8}
+.setup{border-color:var(--blueprint);background:rgba(78,143,184,.10)}
+.setup > b{color:#7FB3D6}
+.do{font-family:var(--mono);font-size:.85em;color:var(--geiger)}
+td.cue{font-style:italic}
 footer{margin:64px 0 0;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
 a{color:var(--amber)}
 @media(max-width:620px){body{font-size:17px}#cores{max-width:200px;height:26px}.rail-lab{display:none}}
@@ -157,7 +171,7 @@ a{color:var(--amber)}
   <div class="rail-in">
     <span class="rail-lab">cores machined</span>
     <svg id="cores" viewBox="0 0 300 30" role="img" aria-label="Progress through the briefing" preserveAspectRatio="xMinYMid meet"></svg>
-    <span class="rail-count" id="count">1 / 14</span>
+    <span class="rail-count" id="count">1 / 13</span>
   </div>
 </div>
 
@@ -166,43 +180,48 @@ a{color:var(--amber)}
 <a class="backlink" href="../">&larr; the shelf</a>
 
 <header class="top">
-  <p class="eyebrow">Learn it properly &middot; 14 points</p>
+  <p class="eyebrow">Teach it properly &middot; 13 steps &middot; about 15 minutes</p>
   <h1><small>Five nations, one race, no rounds</small>The Manhattan Project</h1>
-  <p class="lede">Everything on this board is plumbing except three verbs. You build a bomb, you test a bomb, you load a bomb, and nothing else in the entire game is worth a single point. The skill is noticing how far away from those three verbs you have wandered.</p>
+  <p class="lede">A script for whoever is teaching: what to say, what to point at, what to leave printed on the board, and how to coach the first turns.</p>
 </header>
 
 <article class="pt">
-  <p class="num"><b>1</b> The big picture</p>
-  <h2>A worker placement economy with exactly one thing to spend it on.</h2>
+  <p class="num"><b>1</b> Before they sit down</p>
+  <h2>Set up the market, the bombs and the test counters, and hand out the seat bonuses.</h2>
 
-  <p>Two to five players, an hour and a half or two, and each of you is running a nation's atomic weapons programme. You hire people, you mine and refine, you put up buildings, and you use all of that to finish bombs. Whoever crosses a points threshold first wins on the spot.</p>
-
-  <p>What makes it teach badly and play well is the asymmetry between how much board there is and how few things score. There are mines and universities and reactors and airfields and a market of buildings and two enrichment tracks and a spy track, and none of it is worth anything. <strong>Points come only from building, testing and loading bombs.</strong></p>
-
-  <p>The target moves with the player count, and it is worth knowing before you start because it tells you how long you have: <strong>70 points at two players, 60 at three, 50 at four, 45 at five</strong>. More players means a shorter game, because the board gets crowded and someone gets there faster.</p>
-
-  <p>There is a little aggression available too. You can bomb an opponent's factory and you can have your spies work in it. Both of these are real, and both of them are sideshows compared with the question of whether your own engine is producing finished weapons.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The board is a machine for making bombs and bombs are the only score. <strong>Every turn that does not move a bomb closer is an investment that has to pay off later.</strong></p>
+  <div class="beat setup">
+    <b>Set up</b>
+    <ol>
+      <li><strong>Building market:</strong> the six red-backed starting buildings face up on the first six spaces from $2, and one regular building on the $20 space.</li>
+      <li><strong>Bombs:</strong> shuffle the deck and lay out one more bomb card than there are players.</li>
+      <li><strong>Supply:</strong> yellowcake and the twelve grey contractors (four of each kind) in the general supply.</li>
+      <li><strong>Implosion test counters:</strong> by player count, as the rulebook lists.</li>
+      <li><strong>Each player:</strong> a player board, four labourers, one fighter and one bomber on their tracks, and $10. The second player gets $2 more, the third $4, the fourth $2 and an engineer or scientist, the fifth $4 and an engineer or scientist.</li>
+      <li><strong>Target:</strong> say it now. 70 points at two players, 60 at three, 50 at four, 45 at five.</li>
+    </ol>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>2</b> The turn</p>
-  <h2>There are no rounds. On your turn you either place workers or take them back.</h2>
+  <p class="num"><b>2</b> The pitch</p>
+  <h2>Only bombs score, and the game stops the instant someone hits the target.</h2>
 
-  <p>This is the skeleton and it is startlingly small. Your whole turn is a choice between two things:</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"We each run a nation's bomb programme. We hire people, mine and refine, and buy buildings. But <strong>only bombs score</strong>: building them, testing one, loading them onto planes. Nothing else on this board is worth a point."</p>
+    <p>"The first to reach <strong>[the target]</strong> wins on the spot. No final round, no last turn for anyone else."</p>
+  </div>
+</article>
 
-  <ul class="clean">
-    <li><strong>Place workers</strong>, and take the actions they trigger.</li>
-    <li><strong>Retrieve workers</strong>, pulling every one of your people back home and doing nothing else.</li>
-  </ul>
+<article class="pt">
+  <p class="num"><b>3</b> A turn</p>
+  <h2>Place workers, or take them all back. That's the whole structure.</h2>
 
-  <p>Nobody says "end of round" and nothing refreshes on a schedule. You place until you run low, then you spend a whole turn collecting your staff, then you place again. If your supply of workers is empty you have no choice: you must retrieve.</p>
-
-  <p>That is the entire structure of the game, and it is the thing to teach first at the table, because everything else is detail hanging off it. The interesting consequence is that <strong>you set your own tempo</strong>. A player who places two workers at a time recovers quickly and acts often. A player who empties their whole workforce onto the board gets a huge turn and then a wasted one.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"There are no rounds. On your turn you do one of two things. <strong>Place</strong>: put one worker on the main board, then as many as you like on your own buildings. Or <strong>retrieve</strong>: bring every worker home, and do nothing else."</p>
+    <p>"A retrieve turn makes nothing. So how often you take one is your pace."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 700 220" role="img" aria-labelledby="t-t t-d">
@@ -232,86 +251,39 @@ a{color:var(--amber)}
     </svg>
     <figcaption>Two turn types, and the second one produces nothing. How often you take it is your pace.</figcaption>
   </figure>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Retrieving is the cost of having acted. <strong>The good players are the ones who spend the fewest turns doing nothing.</strong></p>
-  </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>3</b> Public board, private factory</p>
-  <h2>One worker goes where everyone is fighting. The rest go where nobody can touch you.</h2>
+  <p class="num"><b>4</b> Shared board, own buildings</p>
+  <h2>Point at one main board space, then at a building on your own board.</h2>
 
-  <p>A placement turn has two halves and the split between them is the cleverest idea in the game.</p>
-
-  <p>First you may put <strong>a single worker on the shared board</strong>. That is where the raw materials of the world are: labour, university places, mines, money, aircraft, refining. One space, one worker, and whoever got there first has it until they go home. This half of the game is a knife fight over about a dozen spaces.</p>
-
-  <p>Then you may put <strong>as many workers as you like onto your own buildings</strong>, over and over, as long as each building gets the exact staff it asks for. Nobody can block these. They are yours, they are always available, and using them is not rationed.</p>
-
-  <p>So the shared board is where you get things and your own buildings are where you convert things. A player with no buildings is entirely at the mercy of whoever moves before them. A player with a good factory can have an enormous turn without touching the contested board at all.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>The shared board is rented and your buildings are owned. <strong>Buying buildings is how you stop other people deciding what your turn looks like.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>4</b> Buildings</p>
-  <h2>You are not collecting cards. You are installing private action spaces.</h2>
-
-  <p>Buildings come off a market with prices on the slots, you pay cash, and the card goes onto your own board where it becomes a permanent place your workers can stand. Each one prints what it wants and what it gives: put this many of this kind of worker here, get that.</p>
-
-  <p>Two things follow, and both take a game or two to feel properly.</p>
-
-  <p>First, a building is only as good as your ability to staff it. A gorgeous plutonium reactor that wants two engineers is a decoration if you employ labourers. <strong>Buildings and workforce have to be bought as a matched pair</strong>, and buying either one alone is the most common way a first game stalls.</p>
-
-  <p>Second, buildings are compounding and the game is finite. A building bought early runs many times; the same building bought while somebody is loading their last bomb runs never. There is a point in every game after which you should stop shopping and start converting, and noticing that moment is most of the skill.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>A building is a private action space, not a possession. <strong>Buy the workers to run it in the same breath as the building.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Point at the University.]</span> "Main board spaces hold one worker, and you only get to place one there per turn. Whoever is first takes it, and it stays blocked until they retrieve."</p>
+    <p><span class="do">[Point at a starting building in the market.]</span> "Buildings you buy go on your own board. Nobody can block them, and you can fill as many as you can staff. Buildings are how you stop other people deciding your turn."</p>
   </div>
 </article>
 
 <article class="pt">
   <p class="num"><b>5</b> Three kinds of people</p>
-  <h2>Bodies are cheap. Qualifications are the actual bottleneck.</h2>
+  <h2>Hold up a labourer, an engineer, a scientist.</h2>
 
-  <p>You start with a handful of <strong>labourers</strong>: unskilled, plentiful, and welcome almost anywhere. They are the hands that dig ore and haul things about.</p>
-
-  <p>What you are perpetually short of are <strong>engineers and scientists</strong>. They are the ones who staff the interesting buildings, who design bombs, who make refining work. Getting more of them means spending turns on it, and the board never has enough of those spaces to go round.</p>
-
-  <p>Then there are <strong>contractors</strong>, a shared pool of temporary hires that anybody may use. They plug a hole in a turn, and they leave your service the moment you retrieve, so they are a loan, not a workforce.</p>
-
-  <p>This is where the pressure of the whole game concentrates. Almost every plan in Manhattan Project is limited by skilled staff: bomb designs need an engineer and a scientist together, good buildings want specialists, and the two of them are competing for the same people at the same time.</p>
-
-  <div class="trap">
-    <b>The instinct to unlearn</b>
-    <p>In most worker placement games a worker is a worker and more is better. Here a pile of labourers is a pile of people who cannot do the things that score. When you count your workforce, count the qualified ones and treat the rest as logistics.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Labourers move material. <strong>Engineers and scientists move the game, and there are never enough.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"You start with four <strong>labourers</strong>. They go almost anywhere. <strong>Engineers</strong> and <strong>scientists</strong> are the ones you're always short of: refining, designing bombs and the good buildings need them. You hire them at the University."</p>
+    <p>"These grey ones are <strong>contractors</strong>: anyone can hire one for a turn, but they leave when you retrieve."</p>
   </div>
 </article>
 
 <article class="pt">
   <p class="num"><b>6</b> The chain</p>
-  <h2>Money to ore to fissile material to a finished weapon, and every link needs different staff.</h2>
+  <h2>Trace the pipeline left to right on the board.</h2>
 
-  <p>The economy is a pipeline, and seeing it as one pipeline rather than a menu of spaces is the moment the board stops looking busy.</p>
-
-  <ul class="clean">
-    <li><strong>Money</strong> hires people and buys buildings. It is the front of the pipe and it is boring, which is exactly why people neglect it.</li>
-    <li><strong>Yellowcake</strong> is raw ore, dug by unskilled hands. Useless as it stands.</li>
-    <li><strong>Enrichment and reactors</strong> turn ore into the two things bombs actually eat: <strong>enriched uranium</strong> and <strong>plutonium</strong>. Both are tracked on the board and both want skilled staff.</li>
-    <li><strong>Bomb work</strong> spends that fuel, plus the right people, and produces the only points in the game.</li>
-  </ul>
-
-  <p>Every link has a different bottleneck, which is why the pipeline is interesting and why you cannot simply spam the best space. Ore needs bodies. Refining needs specialists. Weapons need both, plus a design in hand, plus fuel of the right kind waiting.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Point along: bank, mine, reactor, enrichment plant.]</span> "Money buys buildings and people. Mines make <strong>yellowcake</strong>. A scientist plus yellowcake makes <strong>plutonium</strong> at the reactor, or <strong>enriched uranium</strong> at the enrichment plant. And fuel plus the right people builds a bomb."</p>
+    <p>"Whichever link you're short of is what sets your speed."</p>
+  </div>
 
   <figure>
     <svg viewBox="0 0 700 200" role="img" aria-labelledby="ch-t ch-d">
@@ -348,174 +320,113 @@ a{color:var(--amber)}
     </svg>
     <figcaption>One pipeline, not a menu. Whichever link you have starved is the one deciding how fast you can score.</figcaption>
   </figure>
+</article>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>You are running a supply chain. <strong>Fix the narrowest link rather than doing more of whatever you are already good at.</strong></p>
+<article class="pt">
+  <p class="num"><b>7</b> Designing bombs</p>
+  <h2>Show the draft: take them all, keep one, pass the rest.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Designing bombs needs an engineer and a scientist together. Take all the face-up bombs, keep one, and pass the rest to your left. The last one comes back to you, so you end with two."</p>
+    <p><span class="do">[Hold up a bomb card.]</span> "Each card says the people and fuel it needs, and its points. Take the bomb your factory can actually finish, not the biggest number."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>7</b> Bomb cards</p>
-  <h2>A bomb design is a contract you sign against your own factory.</h2>
+  <p class="num"><b>8</b> Build, test, load</p>
+  <h2>The only three ways to score. All three can happen any time during your turn.</h2>
 
-  <p>Bombs come as cards you acquire and hold, and each one prints three numbers: the workers it needs, the fuel it needs, and what it is worth. Taking new designs is itself an action, and a demanding one, because it wants an engineer and a scientist together and the designs get passed around the table so everybody sees what everybody else picked up.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"<strong>Build</strong>: place the workers and spend the fuel the card asks for, and score it. <strong>Load</strong>: pay the loading cost and use a bomber for <strong>five more points</strong>. People forget to load. Don't."</p>
+    <p>"<strong>Test</strong> is for plutonium, once in the game for each of us: test one plutonium bomb and score the best test counter left instead. From then on, all your plutonium bombs score their higher value. First to test gets the best counter."</p>
+  </div>
 
-  <p>The right way to think about a bomb in hand is as a commitment. It tells you precisely what your economy has to produce, and until it is built it is worth nothing at all. A hand full of gorgeous, expensive designs is not a strong position; it is a list of promises.</p>
+  <p class="aside">Uranium is the simpler road for a first game. Say so, without making it a rule.</p>
+</article>
 
-  <p>So the choice when drafting is not "which is worth the most points", it is <strong>"which one can my factory actually finish, and when"</strong>. A cheap bomb you can complete twice is better than a beautiful one you are still short of fuel for when somebody else ends the game.</p>
+<article class="pt">
+  <p class="num"><b>9</b> Planes and spies</p>
+  <h2>The two ways to bother someone. One sentence each.</h2>
 
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Designs are debts until they are built. <strong>Take the bomb your pipeline can feed, not the one with the biggest number.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"<strong>Air strikes</strong>: fighters shoot down someone's planes, and bombers damage a building so nobody can use it until it's repaired. You can't bomb someone who still has fighters."</p>
+    <p>"<strong>Espionage</strong>: pay $3 for a spy. On the turn you do it, you may put workers on as many opponents' buildings as you have spies. It's the cheapest factory on the table."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>8</b> The three scoring verbs</p>
-  <h2>Build, test, load. Nothing else on this table is worth a point.</h2>
+  <p class="num"><b>10</b> The end</p>
+  <h2>Say the cliff again. It changes every late decision.</h2>
 
-  <p>These can be done at any moment during a placement turn, in any order, as often as you can pay for them. They are not a space on the board and nobody can stop you, which is why they are so easy to forget in the middle of managing an economy.</p>
-
-  <p><strong>Build</strong> is the main one. Pay the design's costs, lay the card down, score its printed value.</p>
-
-  <p><strong>Test</strong> is the plutonium wrinkle, and it is a once in the game event, not something you do per bomb. Detonate one plutonium weapon you have built and from then on <em class="t">every</em> plutonium bomb you have built or ever will build scores its higher value. That is a retroactive raise on a whole strategy, which is why plutonium players want it early and uranium players can ignore it entirely.</p>
-
-  <p><strong>Load</strong> is the quiet one. Pay a loading cost, commit a bomber, and take <strong>five more points</strong> for putting the weapon on a plane. Five points for admin is a very good rate, and new players habitually finish bombs and never load them.</p>
-
-  <div class="eg">
-    <b>What a big turn looks like</b>
-    <p>Place a worker on the shared board for the last uranium you need. Place four more around your own buildings, refining and hauling. Then, with nobody able to interrupt, build a bomb, load it, and build a second one out of the fuel the buildings just made.</p>
-    <p class="out">one turn, three scoring actions, and then you spend the next turn collecting everybody</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Built is not finished. <strong>A bomb you have not loaded is five points you left on the runway.</strong></p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"The moment anyone reaches the target, it's over. Fuel in your yard and designs in your hand score nothing. When someone gets close, stop building your factory and cash in whatever you can."</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>9</b> Two fuels, two temperaments</p>
-  <h2>Uranium is steady. Plutonium is a bet that pays twice if you commit.</h2>
+  <p class="num"><b>11</b> Park the rest</p>
+  <h2>The rest of the board explains itself when someone stands on it.</h2>
 
-  <p>The two refining paths are genuinely different plans rather than two colours of the same resource.</p>
-
-  <p><strong>Enriched uranium</strong> is the straightforward road. Bombs that eat it are simpler, the route is shorter, and you can be scoring earlier without much of a special setup. It is the right first game plan.</p>
-
-  <p><strong>Plutonium</strong> asks for more infrastructure, more skilled staff and more patience, and pays for it with that one implosion test that upgrades your entire plutonium arsenal at once. It is a strategy with a lever in the middle, and pulling that lever late in a game where you built only one plutonium bomb is a wasted opportunity.</p>
-
-  <p>Mixing the two is possible and usually a trap. Both paths want different buildings and different staff, and half a pipeline twice over is slower than one pipeline done properly.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Pick a fuel and build the factory for it. <strong>Plutonium only makes sense if you intend enough of it to make the test worth pulling.</strong></p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Leave out</th><th>Explain it when</th></tr></thead>
+      <tbody>
+        <tr><td>Each main board space's exact cost</td><td class="cue">Someone reaches for it. It's printed there.</td></tr>
+        <tr><td>Construction and the bribe pile</td><td class="cue">The first building purchase.</td></tr>
+        <tr><td>Repair and its costs</td><td class="cue">The first air strike.</td></tr>
+        <tr><td>Fighter attacks versus bombing runs</td><td class="cue">Someone has planes and a target.</td></tr>
+        <tr><td>Fuel caps of eight</td><td class="cue">Someone gets close.</td></tr>
+      </tbody>
+    </table>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>10</b> The air force</p>
-  <h2>Planes are not a theme. They are a resource with two entirely separate jobs.</h2>
+  <p class="num"><b>12</b> Three tips</p>
+  <h2>Give three, then the first player places.</h2>
 
-  <p>You accumulate <strong>fighters</strong> and <strong>bombers</strong>, and it is easy to treat them as flavour until the first time somebody uses them on you.</p>
-
-  <p>Bombers do two things. They are what loading a bomb consumes, which makes them a scoring resource. They are also what lets you fly an <strong>air strike</strong> at another player's buildings, which damages the building so it cannot be used until it is repaired. Note what it does not do: it does not destroy the building, and it does not harm the workers standing in it, who simply come home as normal.</p>
-
-  <p>Fighters are the answer to that, defending your own factory against people who would rather you stopped refining for a while.</p>
-
-  <p>The reason this stays a sideshow rather than the point of the game is opportunity cost. An air strike is a turn, and a turn spent slowing an opponent is a turn not spent scoring. It is at its best used surgically: against the one building the leader's whole plan runs through, at the moment they most need it.</p>
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Hire engineers and scientists early; labourers can't do the things that score. Buy a building and the people to staff it together. And every turn, ask whether you can build, test or load."</p>
+  </div>
 
   <div class="trap">
-    <b>The instinct to unlearn</b>
-    <p>If the game looks like a fight, you will spend it punching and lose to the person who spent it refining. Air strikes are a brake you apply to the leader, not an engine of your own.</p>
-  </div>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Bombers both load bombs and break factories. <strong>Every strike you fly is a bomb you did not load.</strong></p>
+    <b>The trap for teachers</b>
+    <p>Touring every board space. There are a dozen, and each prints its cost. Teach the turn, the people and the pipeline, and let the board be read when it's used.</p>
   </div>
 </article>
 
 <article class="pt">
-  <p class="num"><b>11</b> Espionage</p>
-  <h2>The cheapest factory on the table belongs to somebody else.</h2>
+  <p class="num"><b>13</b> The first turns</p>
+  <h2>Coach the first trip round the table and the first retrieve, then step back.</h2>
 
-  <p>Spies let you use other players' buildings as though they were your own, and it is the most elegantly nasty idea in the game, because the better their engine is, the better yours becomes.</p>
+  <p>When you see one of these, a single question usually fixes it:</p>
 
-  <p>Two things about it are misread constantly, and both are worth saying plainly at the table.</p>
-
-  <p>First, <strong>it only works on the turn you activate it</strong>. Your spies are permanent, but you cannot raid your neighbours freely forever. You get their use in the turn you commit a worker to espionage, and then it goes quiet again.</p>
-
-  <p>Second, your spy count limits <strong>how many different opponent buildings</strong> you may touch that turn, not how many workers you may place. Within those buildings you are not rationed.</p>
-
-  <p>Strategically it is the counter to being outbuilt. A player who has fallen behind on infrastructure can, instead of spending five turns catching up, simply visit the infrastructure that already exists. It also quietly punishes the table leader for having the nicest toys.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>You see</th><th>Ask</th></tr></thead>
+      <tbody>
+        <tr><td>Placing every worker at once</td><td class="cue">"What will you do next turn?"</td></tr>
+        <tr><td>Buying a building nobody can staff</td><td class="cue">"Who works there?"</td></tr>
+        <tr><td>All labourers, no specialists</td><td class="cue">"Who's going to design your bomb?"</td></tr>
+        <tr><td>A built bomb, not loaded</td><td class="cue">"Do you have a bomber for that?"</td></tr>
+        <tr><td>Fuel for both uranium and plutonium</td><td class="cue">"Which bomb is that fuel for?"</td></tr>
+        <tr><td>Someone close to the target</td><td class="cue">"What can you score right now?"</td></tr>
+      </tbody>
+    </table>
+  </div>
 
   <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Espionage is a one turn tenancy in someone else's factory. <strong>It rewards the player who is behind, so use it before you have rebuilt from scratch.</strong></p>
+    <span class="lab">The whole teach in one line</span>
+    <p>Only bombs score, and the game stops dead at the target. <strong>Place or retrieve; one worker on the board, the rest at home; hire specialists; follow the pipeline; build, test, load.</strong></p>
   </div>
 </article>
 
-<article class="pt">
-  <p class="num"><b>12</b> The ending is a cliff</p>
-  <h2>The game does not finish the round. It stops the instant somebody crosses the line.</h2>
-
-  <p>There is no final round, no equalising turn, no last go around the table. The moment a player's score reaches the target during a scoring action, the game is over and they have won. Nobody else gets to respond. There is no tiebreaker because the situation cannot arise.</p>
-
-  <p>Two consequences, and they should reshape your late game.</p>
-
-  <p>The first is that <strong>banked potential is worthless</strong>. Fuel in your yard, designs in your hand and a magnificent factory all score exactly zero. If someone is within reach of the target, your beautifully prepared two more turns may not exist.</p>
-
-  <p>The second is that the endgame is a visibility problem. Most information here is open, so you can see roughly how close everybody is. The player who works out that the leader can finish next turn, and responds by cashing in whatever is cashable now rather than optimising, comes second instead of fourth. Sometimes they win.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>There is no final round and no warning. <strong>Once anyone is in range, take points now over better points later.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>13</b> What the game is really about</p>
-  <h2>A race between four engines that all want the same scientists.</h2>
-
-  <p>Step back and the whole thing is one tension. You have four things worth doing: acquire buildings, acquire skilled staff, refine fuel, and finish bombs. All four are good. All four compete for the same turns, and three of them compete for the same small pool of qualified people.</p>
-
-  <p>The reason the two turn structure matters so much is that it turns this into a rhythm problem rather than an optimisation problem. Each placement turn, you are asking whether this is a turn that grows the machine or a turn that runs it, and you only get to retrieve so many times before somebody else has hit the target.</p>
-
-  <p>The arc most good games follow is simple, and it is the plan to take into a first game: <strong>buy and staff early, refine in the middle, and spend the last third converting everything you own into built and loaded weapons</strong>. The players who lose are almost never the ones who mismanaged a rule. They are the ones who were still improving their factory when the game ended.</p>
-
-  <div class="note">
-    <span class="lab">Remember this</span>
-    <p>Growing the machine and running the machine use the same turns. <strong>Switch from one to the other earlier than feels comfortable.</strong></p>
-  </div>
-</article>
-
-<article class="pt">
-  <p class="num"><b>14</b> How not to lose your first game</p>
-  <h2>Five habits that cost new players the whole game.</h2>
-
-  <h3>You built an economy and forgot the verbs</h3>
-  <p>This is the big one. The board is so absorbing that people play a full satisfying hour of industry and finish with two bombs. Check every single turn whether building, testing or loading is available to you, because they are free to squeeze in and they are the only points on the table.</p>
-
-  <h3>You hired hands instead of qualifications</h3>
-  <p>Labourers are easy to get and they cannot do the things that score. If you cannot staff a bomb design or your best building, you do not have a worker problem, you have a scientist problem, and the cure is spending turns on the spaces that produce specialists.</p>
-
-  <h3>You emptied your workforce every time</h3>
-  <p>Placing every worker you own feels powerful and then costs you a turn doing absolutely nothing while three people act. Leave yourself the ability to keep acting, especially when someone is closing in on the target, because a retrieve turn at the wrong moment can be the whole game.</p>
-
-  <h3>You went shopping in the last third</h3>
-  <p>A building bought late is a card with no time left to pay you back. Once the leader is within striking range of the threshold, every purchase has to justify itself against simply converting what you already have into a finished weapon.</p>
-
-  <h3>You fought instead of refining</h3>
-  <p>Air strikes and espionage are fun and they make the table loud. They are also turns. Use them when they cripple a specific plan at a specific moment, and the rest of the time remember that nobody has ever won this game by slowing everyone else down enough.</p>
-
-  <div class="note">
-    <span class="lab">The whole game in one line</span>
-    <p>Place or retrieve, grow the factory then run it, and remember there is no final round. <strong>Build, test, load. Everything else is plumbing.</strong></p>
-  </div>
-</article>
-
-<footer>A teaching walkthrough of The Manhattan Project by Brandon Tibbetts (Minion Games, 2012), base game only. This page teaches what the game is and how it thinks; the rulebook in the box has the exact costs, spaces and edge cases. <a href="../">Back to the shelf</a>.</footer>
+<footer>A teaching guide for The Manhattan Project by Brandon Tibbetts (Minion Games, 2012), base game only. This page is about how to teach the game; the rulebook in the box has every space, building and bomb. <a href="../">Back to the shelf</a>.</footer>
 
 </div>
 
@@ -553,7 +464,7 @@ a{color:var(--amber)}
     at = n;
     dots.forEach(function(c, i){ c.classList.toggle('on', i < n); });
     count.textContent = n + ' / ' + pts.length;
-    svg.setAttribute('aria-label', 'Point ' + n + ' of ' + pts.length);
+    svg.setAttribute('aria-label', 'Step ' + n + ' of ' + pts.length);
   }
 
   var ticking = false;
