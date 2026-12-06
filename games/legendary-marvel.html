@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legendary: Teach It Properly</title>
+<meta name="description" content="How to teach Legendary: A Marvel Deck Building Game to a table that has never played: a thirteen-step script with first-game setup, what to say, what to show, and how to coach the first rounds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#101632;
+  --slate-2:#0A0E22;
+  --panel:#1A2248;
+  --paper:#F2EEE2;
+  --dim:#A3ABC8;
+  --blueprint:#5AA9E6;
+  --amber:#F5C518;
+  --geiger:#6FD08C;
+  --alarm:#E23636;
+  --plum:#B07AD8;
+  --line:rgba(242,238,226,.16);
+  --display:"Bangers",Impact,sans-serif;
+  --body:"Barlow",system-ui,sans-serif;
+  --mono:"Share Tech Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--paper);font-family:var(--body);font-size:18px;line-height:1.66;
+  -webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(rgba(242,238,226,.05) 1.2px, transparent 1.3px) 0 0/14px 14px,
+    radial-gradient(820px 500px at 88% -6%, rgba(226,54,54,.22), transparent 60%),
+    linear-gradient(180deg,var(--slate),var(--slate-2) 80%);
+  background-attachment:fixed;
+}
+.wrap{max-width:800px;margin:0 auto;padding:0 22px 90px}
+
+/* ---------- the city rail ---------- */
+.rail{
+  position:sticky;top:0;z-index:20;background:rgba(10,14,34,.95);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 22px;
+}
+.rail-in{max-width:800px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.rail-lab{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+#city{flex:1;min-width:170px;max-width:300px;height:30px}
+#city rect{fill:transparent;stroke:rgba(242,238,226,.3);stroke-width:1.3;transition:fill .35s,stroke .35s}
+#city rect.on{fill:rgba(245,197,24,.2);stroke:var(--amber)}
+#city circle{fill:var(--alarm);stroke:#FFF;stroke-width:1.2;transition:cx .45s ease}
+.rail-count{font-family:var(--mono);font-size:12px;color:var(--amber);white-space:nowrap}
+
+.backlink{
+  display:inline-block;margin-top:26px;font-family:var(--mono);font-size:11px;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--dim);text-decoration:none;
+  border-bottom:1px solid transparent;
+}
+.backlink:hover{color:var(--amber);border-bottom-color:var(--amber)}
+
+header.top{padding:28px 0 42px;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin:22px 0 14px}
+h1{
+  font-family:var(--display);font-weight:400;font-size:clamp(46px,10vw,92px);
+  line-height:.96;letter-spacing:.02em;text-shadow:4px 4px 0 var(--alarm);margin:0 0 8px;color:#FFFDF6;text-transform:uppercase;
+}
+h1 small{display:block;font-family:var(--body);font-size:.17em;font-weight:600;letter-spacing:.24em;
+  color:var(--blueprint);margin-bottom:16px;text-transform:uppercase}
+.lede{font-size:20px;color:var(--dim);max-width:54ch;margin:18px 0 0}
+
+.pt{border-top:1px solid var(--line);padding:44px 0 8px;scroll-margin-top:56px}
+.pt:first-of-type{border-top:none}
+.num{
+  display:inline-flex;align-items:center;gap:12px;margin-bottom:12px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--blueprint);
+}
+.num b{
+  width:34px;height:34px;display:grid;place-items:center;
+  background:var(--amber);color:var(--slate-2);font-family:var(--display);font-weight:400;font-size:21px;
+  clip-path:polygon(0 0,100% 0,100% 74%,74% 100%,0 100%);
+}
+h2{
+  font-family:var(--display);font-weight:400;font-size:clamp(27px,5.2vw,42px);
+  line-height:1.1;letter-spacing:.03em;margin:0 0 16px;max-width:26ch;color:#FFFDF6;
+}
+h3{font-family:var(--display);font-weight:600;font-size:22px;margin:30px 0 6px;color:var(--paper);text-transform:uppercase;letter-spacing:.01em}
+.pt p{max-width:62ch;margin:0 0 16px}
+strong{font-weight:600;color:#FFFDF6}
+em.t{font-style:normal;font-family:var(--mono);font-size:.88em;background:rgba(232,228,217,.10);
+  padding:2px 6px}
+.aside{
+  border-left:3px solid var(--plum);padding:2px 0 2px 18px;margin:24px 0;
+  font-style:italic;color:var(--dim);max-width:58ch;
+}
+.trap{
+  margin:26px 0;border:1px solid rgba(194,75,58,.65);background:rgba(194,75,58,.13);
+  padding:16px 20px;max-width:62ch;
+}
+.trap b{
+  display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  color:#DE7A69;margin-bottom:8px;
+}
+.trap p{margin:0}
+.note{
+  margin:30px 0 0;padding:18px 22px;max-width:62ch;
+  background:rgba(78,143,184,.13);border:1px solid rgba(78,143,184,.6);
+}
+.note .lab{
+  display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  color:#79B6DA;margin-bottom:8px;
+}
+.note p{margin:0}
+ul.clean{list-style:none;padding:0;margin:0 0 16px;max-width:62ch}
+ul.clean li{padding:8px 0 8px 26px;position:relative;border-bottom:1px solid rgba(232,228,217,.10)}
+ul.clean li:last-child{border-bottom:none}
+ul.clean li::before{
+  content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;
+  background:var(--amber);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
+}
+.eg{
+  margin:26px 0;max-width:62ch;border-left:3px solid var(--geiger);
+  background:rgba(143,191,74,.11);padding:16px 20px 16px 18px;
+}
+.eg b{
+  display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  color:#AFD873;margin-bottom:8px;
+}
+.eg p{margin:0 0 10px}
+.eg p:last-child{margin:0}
+.eg .out{font-family:var(--mono);font-size:.92em;color:var(--amber)}
+figure{margin:28px 0;padding:18px;background:rgba(232,228,217,.04);border:1px solid var(--line)}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-family:var(--mono);font-size:11px;color:var(--dim);margin-top:12px;text-align:center;line-height:1.6}
+.scroll{overflow-x:auto;margin:24px 0}
+table{border-collapse:collapse;width:100%;min-width:440px;font-size:16px}
+th,td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:400}
+td.n{font-family:var(--mono);color:var(--amber)}
+/* figure ink */
+.f-paper{fill:var(--paper)}.f-amber{fill:var(--amber)}.f-blue{fill:var(--blueprint)}
+.f-geiger{fill:var(--geiger)}.f-alarm{fill:var(--alarm)}.f-panel{fill:var(--panel)}.f-none{fill:none}
+.s-paper{stroke:var(--paper)}.s-dim{stroke:var(--dim)}.s-amber{stroke:var(--amber)}
+.s-blue{stroke:var(--blueprint)}.s-alarm{stroke:var(--alarm)}.s-geiger{stroke:var(--geiger)}
+.tt{font-family:"Barlow",sans-serif;font-size:13px;fill:var(--paper)}
+.ts{font-family:"Share Tech Mono",monospace;font-size:11px;fill:var(--dim);letter-spacing:.06em}
+/* teach beats */
+.beat{margin:22px 0;max-width:62ch;padding:14px 20px 14px 18px;border-left:3px solid;border-radius:0 4px 4px 0}
+.beat > b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.beat p{margin:0 0 10px}
+.beat p:last-child{margin:0}
+.beat ol{margin:0;padding-left:22px}
+.beat ol li{margin:0 0 8px}
+.say{border-color:var(--amber);background:rgba(224,163,58,.10)}
+.say > b{color:var(--amber)}
+.say p{color:#F3F0E8}
+.setup{border-color:var(--blueprint);background:rgba(78,143,184,.10)}
+.setup > b{color:#7FB3D6}
+.do{font-family:var(--mono);font-size:.85em;color:var(--geiger)}
+td.cue{font-style:italic}
+footer{margin:64px 0 0;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
+a{color:var(--amber)}
+@media(max-width:620px){body{font-size:17px}#city{max-width:200px;height:26px}.rail-lab{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media print{.rail{display:none}}
+</style>
+</head>
+<body>
+
+<div class="rail">
+  <div class="rail-in">
+    <span class="rail-lab" id="where">sewers</span>
+    <svg id="city" viewBox="0 0 300 30" role="img" aria-label="Progress through the guide" preserveAspectRatio="xMinYMid meet"></svg>
+    <span class="rail-count" id="count">1 / 13</span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<a class="backlink" href="../">&larr; the shelf</a>
+
+<header class="top">
+  <p class="eyebrow">Teach it properly &middot; 13 steps &middot; about 12 minutes</p>
+  <h1><small>A Marvel deck building game &middot; one Mastermind, one scheme, five city blocks</small>Legendary</h1>
+  <p class="lede">A script for whoever is teaching: what to say, what to flip, what to leave printed on the cards, and how to coach the first rounds.</p>
+</header>
+
+<article class="pt">
+  <p class="num"><b>1</b> Before they sit down</p>
+  <h2>Build the villain deck and the hero deck, using the rulebook's first game.</h2>
+
+  <p>Setup is the slow part of Legendary, and none of it teaches anything. Have both decks shuffled before anyone arrives.</p>
+
+  <div class="beat setup">
+    <b>Set up</b>
+    <ol>
+      <li><strong>Mastermind:</strong> Red Skull, with his four tactic cards shuffled face down beneath him. <strong>Scheme:</strong> Unleash the Power of the Cosmic Cube.</li>
+      <li><strong>Villain deck:</strong> the scheme twists the scheme asks for, five master strikes, then villain groups, a henchman group and bystanders by player count (table below). Red Skull always leads HYDRA, so HYDRA goes in first; the rulebook lists the other first-game groups. Shuffle.</li>
+      <li><strong>Hero deck:</strong> all fourteen cards each of Spider-Man, Iron Man, Wolverine, Cyclops and Hawkeye (add a sixth hero at five players). Shuffle, and turn five face up into the HQ.</li>
+      <li><strong>Stacks:</strong> S.H.I.E.L.D. Officers, wounds and the remaining bystanders, face up on the board.</li>
+      <li><strong>Each player:</strong> eight S.H.I.E.L.D. Agents and four S.H.I.E.L.D. Troopers. Shuffle, draw six.</li>
+    </ol>
+  </div>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Players</th><th>Villain groups</th><th>Henchman groups</th><th>Bystanders</th></tr></thead>
+      <tbody>
+        <tr><td class="n">2</td><td>2</td><td>1</td><td>2</td></tr>
+        <tr><td class="n">3</td><td>3</td><td>1</td><td>8</td></tr>
+        <tr><td class="n">4</td><td>3</td><td>2</td><td>8</td></tr>
+        <tr><td class="n">5</td><td>4</td><td>2</td><td>12</td></tr>
+      </tbody>
+    </table>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>2</b> The pitch</p>
+  <h2>We fight the Mastermind together. Then one of us is the hero of the day.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Point at Red Skull.]</span> "We're all on one side, recruiting heroes to stop this Mastermind. Beat him <strong>four times</strong> and we all win. <span class="do">[Point at the scheme.]</span> This is his plan; if it finishes first, we all lose."</p>
+    <p>"If we do win, whoever scored the most points along the way is the top hero. So we cooperate, with a little rivalry."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>3</b> Your deck</p>
+  <h2>Show one Agent and one Trooper: the two numbers that run the game.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Hold up an Agent.]</span> "The star is <strong>recruit</strong>: it's money for hiring heroes. <span class="do">[Hold up a Trooper.]</span> The slash is <strong>attack</strong>: it's for fighting villains."</p>
+    <p>"You start with twelve weak cards. Every turn you play six, buy better ones, and they come back around when you reshuffle. Your deck gets stronger as the game goes on."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>4</b> A turn</p>
+  <h2>Three steps: the villains move, you play your hand, you draw six new cards.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"First, flip the top card of the villain deck; something bad happens. Second, play your cards, and spend the stars on heroes and the slashes on villains. Third, discard everything, played or not, and draw six."</p>
+    <p>"Nothing carries over. Stars and slashes you don't use are gone."</p>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 640 150" role="img" aria-labelledby="lgT1 lgD1">
+      <title id="lgT1">The three steps of a turn</title>
+      <desc id="lgD1">Three boxes in a row. First, flip a villain card. Second, play your six cards, spending stars to recruit heroes and slashes to fight. Third, discard everything and draw six.</desc>
+      <g fill="none" stroke-width="1.6">
+        <rect x="10" y="24" width="190" height="96" rx="6" stroke="#E23636" fill="rgba(226,54,54,.12)"/>
+        <rect x="225" y="24" width="190" height="96" rx="6" stroke="#F5C518" fill="rgba(245,197,24,.10)"/>
+        <rect x="440" y="24" width="190" height="96" rx="6" stroke="#5AA9E6" fill="rgba(90,169,230,.10)"/>
+        <path d="M203 72h18M418 72h18" stroke="#A3ABC8"/>
+        <path d="M216 67l6 5-6 5M431 67l6 5-6 5" stroke="#A3ABC8"/>
+      </g>
+      <text class="ts" x="105" y="50" text-anchor="middle">1. THE VILLAINS</text>
+      <text class="tt" x="105" y="76" text-anchor="middle">Flip one villain card</text>
+      <text class="tt" x="105" y="96" text-anchor="middle">and do what it says</text>
+      <text class="ts" x="320" y="50" text-anchor="middle">2. YOUR HAND</text>
+      <text class="tt" x="320" y="76" text-anchor="middle">Stars recruit heroes</text>
+      <text class="tt" x="320" y="96" text-anchor="middle">Slashes fight villains</text>
+      <text class="ts" x="535" y="50" text-anchor="middle">3. CLEAN UP</text>
+      <text class="tt" x="535" y="76" text-anchor="middle">Discard everything</text>
+      <text class="tt" x="535" y="96" text-anchor="middle">Draw six</text>
+    </svg>
+    <figcaption>The bad news always comes first, so you plan your hand around what just appeared.</figcaption>
+  </figure>
+</article>
+
+<article class="pt">
+  <p class="num"><b>5</b> The city</p>
+  <h2>Flip villain cards until three villains have come out, and push them along the city.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Flip a villain into the Sewers, then another.]</span> "A new villain enters at the Sewers. If someone's already there, they get pushed one space along: Bank, Rooftops, Streets, Bridge."</p>
+    <p>"A villain pushed off the Bridge <strong>escapes</strong>. We lose a hero from the HQ, and if they were carrying a bystander, everyone discards a card. So the villains near the Bridge are the urgent ones."</p>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 640 150" role="img" aria-labelledby="lgT2 lgD2">
+      <title id="lgT2">The city</title>
+      <desc id="lgD2">The villain deck on the left feeds five city spaces in a row: Sewers, Bank, Rooftops, Streets and Bridge. Each new villain enters the Sewers and pushes the others one space to the right. A villain pushed past the Bridge escapes.</desc>
+      <g fill="none" stroke-width="1.6">
+        <rect x="14" y="34" width="66" height="86" rx="5" stroke="#F5C518" fill="rgba(245,197,24,.12)"/>
+        <rect x="118" y="40" width="92" height="74" rx="5" stroke="#A3ABC8" fill="rgba(242,238,226,.04)"/><text class="ts" x="164" y="132" text-anchor="middle">SEWERS</text><rect x="218" y="40" width="92" height="74" rx="5" stroke="#A3ABC8" fill="rgba(242,238,226,.04)"/><text class="ts" x="264" y="132" text-anchor="middle">BANK</text><rect x="318" y="40" width="92" height="74" rx="5" stroke="#A3ABC8" fill="rgba(242,238,226,.04)"/><text class="ts" x="364" y="132" text-anchor="middle">ROOFTOPS</text><rect x="418" y="40" width="92" height="74" rx="5" stroke="#A3ABC8" fill="rgba(242,238,226,.04)"/><text class="ts" x="464" y="132" text-anchor="middle">STREETS</text><rect x="518" y="40" width="92" height="74" rx="5" stroke="#E23636" fill="rgba(226,54,54,.14)"/><text class="ts" x="564" y="132" text-anchor="middle">BRIDGE</text>
+        <path d="M84 77h28M618 77h14" stroke="#F5C518"/>
+        <path d="M106 71l7 6-7 6M626 71l7 6-7 6" stroke="#F5C518"/>
+        <circle cx="164" cy="77" r="13" stroke="#E23636" fill="rgba(226,54,54,.5)"/>
+        <circle cx="264" cy="77" r="13" stroke="#E23636" fill="rgba(226,54,54,.5)"/>
+        <circle cx="564" cy="77" r="13" stroke="#E23636" fill="rgba(226,54,54,.5)"/>
+      </g>
+      <text class="ts" x="47" y="72" text-anchor="middle">VILLAIN</text>
+      <text class="ts" x="47" y="88" text-anchor="middle">DECK</text>
+      <text class="ts" x="320" y="22" text-anchor="middle">EACH NEW VILLAIN PUSHES THE LINE ONE SPACE TOWARD THE BRIDGE</text>
+    </svg>
+    <figcaption>A villain only moves when it is pushed. The one on the Bridge escapes with the next push.</figcaption>
+  </figure>
+
+  <p class="aside">Put the demo villains back on top of the deck in order, or just leave them in the city and start from there.</p>
+</article>
+
+<article class="pt">
+  <p class="num"><b>6</b> Recruiting</p>
+  <h2>Buy one hero from the HQ in front of them, and put it in your discard pile.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Point at a hero's cost.]</span> "Spend stars equal to this cost and the hero is yours. It goes to your <strong>discard pile</strong>, not your hand; you'll draw it after your next shuffle. A new hero fills the gap straight away."</p>
+    <p>"If nothing in the HQ suits you, a S.H.I.E.L.D. Officer is always for sale."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>7</b> Fighting</p>
+  <h2>Point at a villain's attack number and its victory points.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Spend slashes equal to a villain's attack and you defeat it. It goes into your <strong>victory pile</strong>, and it's worth the points printed on it. Any bystander it was carrying is rescued: one point each."</p>
+    <p>"Villains can have three kinds of text: <strong>Ambush</strong> happens when they appear, <strong>Fight</strong> when you beat them, <strong>Escape</strong> when they get away. Read it when it happens."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>8</b> Superpowers</p>
+  <h2>Play two hero cards in the right order, so the second one's power lights up.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p><span class="do">[Point at the icon beside a hero's ability.]</span> "Heroes have a class icon and a team. An ability with an icon in front of it only works if you've <strong>already played</strong> another card with that icon this turn."</p>
+    <p>"So the order you play your cards matters, and buying heroes that match is how a deck gets strong."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>9</b> The Mastermind</p>
+  <h2>You can hit him on any turn you have the attack for.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"The Mastermind isn't in the city. Whenever you have attack equal to his number, you can fight him: take one of his <strong>tactic</strong> cards, do what it says, and keep it for points. Four tactics, four hits, and we win."</p>
+    <p>"He's too tough for our starting decks. The first half of the game is getting strong enough."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>10</b> Master strikes and scheme twists</p>
+  <h2>Read two lines aloud: the Mastermind's strike, and the scheme's twist.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Two cards in the villain deck aren't villains. A <strong>master strike</strong>: the Mastermind hits all of us. <span class="do">[Read his Master Strike line.]</span> A <strong>scheme twist</strong>: his plan moves forward. <span class="do">[Read the scheme's Twist and Evil Wins lines.]</span>"</p>
+    <p>"The twists are the clock. Count how many are in the deck, and you know how long we have."</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>11</b> Park the rest</p>
+  <h2>Everything else is printed on a card, and can wait for that card.</h2>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Leave out</th><th>Explain it when</th></tr></thead>
+      <tbody>
+        <tr><td>Wounds, and healing them</td><td class="cue">The first wound. They clog your hand; skip recruiting and fighting for a turn to KO the ones in hand.</td></tr>
+        <tr><td>KO (removing a card from the game)</td><td class="cue">A card says it. Point out that KO-ing starting cards is good.</td></tr>
+        <tr><td>Bystanders captured by the Mastermind</td><td class="cue">A bystander comes up with the city empty.</td></tr>
+        <tr><td>Individual hero and villain text</td><td class="cue">The card is bought, flipped or fought.</td></tr>
+        <tr><td>The villain or hero deck running out</td><td class="cue">It gets thin. The game ends as a draw.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>12</b> Three tips</p>
+  <h2>Give three, then the first player flips a villain card.</h2>
+
+  <div class="beat say">
+    <b>Say</b>
+    <p>"Buy heroes early; fight later. Stick to one or two heroes so their icons match. And watch the Bridge: an escape costs all of us."</p>
+  </div>
+
+  <div class="trap">
+    <b>The trap for teachers</b>
+    <p>Playing other people's hands. Six cards face up is an invitation to say "buy that one". Ask what they're aiming for, and let them choose.</p>
+  </div>
+</article>
+
+<article class="pt">
+  <p class="num"><b>13</b> The first rounds</p>
+  <h2>Coach until everyone has reshuffled once, then step back.</h2>
+
+  <p>When you see one of these, a single question usually fixes it:</p>
+
+  <div class="scroll">
+    <table>
+      <thead><tr><th>You see</th><th>Ask</th></tr></thead>
+      <tbody>
+        <tr><td>Stars left unspent</td><td class="cue">"Could that buy an Officer?"</td></tr>
+        <tr><td>A new hero put into hand</td><td class="cue">"Where do bought cards go?"</td></tr>
+        <tr><td>A superpower played first</td><td class="cue">"What if you played the other card before it?"</td></tr>
+        <tr><td>One hero card from five different heroes</td><td class="cue">"Which icons do you already have?"</td></tr>
+        <tr><td>A villain on the Bridge ignored</td><td class="cue">"What happens if another villain comes out?"</td></tr>
+        <tr><td>Nobody strong enough for the Mastermind</td><td class="cue">"How many twists are left?"</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <span class="lab">The whole teach in one line</span>
+    <p>Hit the Mastermind four times before his scheme finishes. <strong>Flip a villain, play six cards, stars buy heroes, slashes beat villains, matching icons unlock powers, and nothing carries over.</strong></p>
+  </div>
+</article>
+
+<footer>A teaching guide for Legendary: A Marvel Deck Building Game by Devin Low (Upper Deck, 2012), core set. This page is about how to teach the game; the rulebook in the box has the full setup tables and every card. <a href="../">Back to the shelf</a>.</footer>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var pts = Array.prototype.slice.call(document.querySelectorAll('.pt'));
+  var svg = document.getElementById('city');
+  var count = document.getElementById('count');
+  var where = document.getElementById('where');
+  var NS = 'http://www.w3.org/2000/svg';
+  var NAMES = ['sewers', 'bank', 'rooftops', 'streets', 'bridge'];
+
+  /* five city spaces; the villain is pushed along them as you read */
+  var w = 50, gap = 8, x0 = 4, boxes = [];
+  NAMES.forEach(function(_, i){
+    var r = document.createElementNS(NS, 'rect');
+    r.setAttribute('x', x0 + i * (w + gap));
+    r.setAttribute('y', 5);
+    r.setAttribute('width', w);
+    r.setAttribute('height', 20);
+    r.setAttribute('rx', 3);
+    svg.appendChild(r);
+    boxes.push(r);
+  });
+  var villain = document.createElementNS(NS, 'circle');
+  villain.setAttribute('cy', 15);
+  villain.setAttribute('r', 6);
+  villain.setAttribute('cx', x0 + w / 2);
+  svg.appendChild(villain);
+  svg.setAttribute('viewBox', '0 0 ' + (x0 * 2 + NAMES.length * (w + gap) - gap) + ' 30');
+
+  var at = 0;
+  function paint(n){
+    if(n === at) return;
+    at = n;
+    var space = Math.min(NAMES.length - 1, Math.floor((n - 1) * NAMES.length / pts.length));
+    boxes.forEach(function(b, i){ b.classList.toggle('on', i <= space); });
+    villain.setAttribute('cx', x0 + space * (w + gap) + w / 2);
+    where.textContent = NAMES[space];
+    count.textContent = n + ' / ' + pts.length;
+    svg.setAttribute('aria-label', 'Step ' + n + ' of ' + pts.length + ', villain in the ' + NAMES[space]);
+  }
+
+  var ticking = false;
+  function measure(){
+    ticking = false;
+    var mark = window.innerHeight * 0.45, n = 1;
+    for(var i = 0; i < pts.length; i++){
+      if(pts[i].getBoundingClientRect().top <= mark){ n = i + 1; }
+    }
+    paint(n);
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ ticking = true; window.requestAnimationFrame(measure); }
+  }, {passive:true});
+  window.addEventListener('resize', measure);
+  paint(1);
+  measure();
+})();
+</script>
+</body>
+</html>

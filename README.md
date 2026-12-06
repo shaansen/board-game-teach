@@ -23,6 +23,7 @@ coach the first round.
 | `games/camel-up.html` | Camel Up (second edition), 13-step teacher's guide |
 | `games/castles-of-burgundy.html` | The Castles of Burgundy, 13-step teacher's guide |
 | `games/death-on-the-cards.html` | Agatha Christie's Death on the Cards, 13-step teacher's guide |
+| `games/legendary-marvel.html` | Legendary: A Marvel Deck Building Game, 13-step teacher's guide |
 | `games/lost-ruins-of-arnak.html` | Lost Ruins of Arnak, 13-step teacher's guide |
 | `games/the-manhattan-project.html` | The Manhattan Project, 13-step teacher's guide |
 | `games/_template.html` | Starting point for a new page |
@@ -101,6 +102,7 @@ estate in the rail, one hex per teaching step;
 `death-on-the-cards.html` burns one card off the draw pile per teaching step until the murderer escapes;
 `parks.html` walks a hiker along a trail that turns through the four seasons as you read;
 `hollywood-1947.html` exposes one frame of a filmstrip per teaching step;
+`legendary-marvel.html` pushes a villain through the five city spaces as you read;
 `lost-ruins-of-arnak.html` fills the moon a little further with every teaching step;
 `the-manhattan-project.html` machines one bomb core per teaching step along a line in the rail.
 
